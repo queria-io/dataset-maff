@@ -2,5 +2,5 @@
 
 select p.* exclude (source_prefecture_code), f.sha256 as source_sha256
 from {{ ref('stg_field') }} p
-join {{ ref('stg_fude_source_file') }} f on f.prefecture_code = p.source_prefecture_code and f.url is null
-order by p.agricultural_community_code, p.lat, p.lng
+join {{ ref('stg_fude_source_file') }} f on f.prefecture_code = p.source_prefecture_code and f.source_url is null
+order by p.agricultural_community_code, p.latitude, p.longitude

@@ -3,7 +3,7 @@
 select
     prefecture_code,
     file,
-    url,
+    url as source_url,
     page_url,
     sha256,
     bytes,
