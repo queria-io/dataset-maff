@@ -1,10 +1,17 @@
 $schema: https://tabledoc.queria.io/schemas/dataset/v1.json
 name: maff
-title: 農林水産省 筆ポリゴン（農地の区画）
-description: |-
-  農林水産省の筆ポリゴン（2026年度公開）です。全国の田と畑を 1 枚ずつ区画の形で収録し、田か畑か、重心の経緯度、区画が入る農業集落のコードを持ちます。行政事業レビューのシートが関係する計画・通知等として挙げる農林水産省のサイトの PDF も、ページごとの本文を持ちます。
+title:
+  ja: 農林水産省 筆ポリゴン（農地の区画）
+  en: Ministry of Agriculture, Forestry and Fisheries Fude Polygon (Farmland Parcels)
+description:
+  ja: |-
+    農林水産省の筆ポリゴン（2026年度公開）です。全国の田と畑を 1 枚ずつ区画の形で収録し、田か畑か、重心の経緯度、区画が入る農業集落のコードを持ちます。行政事業レビューのシートが関係する計画・通知等として挙げる農林水産省のサイトの PDF も、ページごとの本文を持ちます。
 
-  出典：「筆ポリゴンデータ（2026年度公開）」（農林水産省）。Queria が加工したものです。
+    出典：「筆ポリゴンデータ（2026年度公開）」（農林水産省）。Queria が加工したものです。
+  en: |-
+    The Fude Polygon of the Ministry of Agriculture, Forestry and Fisheries (published in fiscal 2026). It holds every paddy field and upland field in Japan as a parcel shape, with whether the parcel is a paddy or upland field, the longitude and latitude of its centroid, and the code of the farming community it belongs to. It also holds the text of each page of the PDFs on Ministry of Agriculture, Forestry and Fisheries websites that the Administrative Project Review sheets list as related plans and notices.
+
+    Source: "Fude Polygon Data (published in fiscal 2026)" (Ministry of Agriculture, Forestry and Fisheries). Processed by Queria.
 image: cover.png
 topics:
   - 筆ポリゴン
@@ -41,5 +48,5 @@ update_frequency: yearly
 schemas:
   - name: plans
     title: 計画・通知等
-  - name: fude
+  - name: farmland
     title: 筆ポリゴン
