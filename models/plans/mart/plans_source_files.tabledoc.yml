@@ -1,12 +1,22 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 計画・通知等の PDF の元のファイル
-description: |-
-  plans.documents・plans.pages を作った PDF の一覧です。1 行が取得した URL とファイルの 1 組で、取得日時、応答の ETag・Last-Modified と、ファイルの sha256 を持ちます。
+title:
+  ja: 計画・通知等の PDF の元のファイル
+  en: Source files of plan and notice PDFs
+description:
+  ja: |-
+    plans.documents・plans.pages を作るときに使った PDF の一覧です。1 行が取得した URL とファイルの 1 組で、取得日時、応答の ETag・Last-Modified と、ファイルの sha256 を持ちます。
 
-  - plans.pages の sha256 と plans.documents の sha256 がこのテーブルの sha256 を指します
-  - source_url は取得した URL（plans.documents の fetched_url）です。PDF は行政事業レビューのシートから参照されるだけなので、page_url は NULL です
-  - ファイル本体は保存していません。source_url から取得できます
-  - ETag などを記録する前に取得したファイルは、media_type・etag・last_modified が NULL です
+    - plans.pages の sha256 と plans.documents の sha256 は、このテーブルの sha256 に当たります
+    - source_url は取得した URL（plans.documents の fetched_url）です。PDF は行政事業レビューのシートから参照されるだけなので、page_url は NULL です
+    - ファイル本体は保存していません。source_url から取得できます
+    - ETag などを記録する前に取得したファイルは、media_type・etag・last_modified が NULL です
+  en: |-
+    A list of the PDFs used to build plans.documents and plans.pages. Each row is one pair of a retrieved URL and a file, with the retrieval time, the ETag and Last-Modified of the response, and the SHA-256 of the file.
+
+    - sha256 in plans.pages and in plans.documents corresponds to sha256 in this table
+    - source_url is the URL that was retrieved (fetched_url in plans.documents). The PDFs are only referenced from Administrative Project Review sheets, so page_url is NULL
+    - The files themselves are not stored. Download them from source_url
+    - For files retrieved before ETags and similar headers were recorded, media_type, etag, and last_modified are NULL
 primary_key: [source_url, sha256]
 sources: [rssystem]
 columns:
