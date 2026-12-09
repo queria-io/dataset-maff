@@ -27,19 +27,19 @@ columns:
     title: 市区町村コード（5 桁）
     description: 農業集落コードの先頭 5 桁（検査数字なし）
     entity: city
-  - name: lg_code
+  - name: local_government_code
     title: 全国地方公共団体コード
     description: city_code に検査数字を付けた 6 桁
     entity: city
   - name: issue_year
     title: 公開年度
-  - name: lng
+  - name: longitude
     title: 重心の経度
-  - name: lat
+  - name: latitude
     title: 重心の緯度
   - name: geometry
     title: 区画の形
     description: マルチポリゴン（経緯度）
   - name: source_sha256
     title: 元のファイル
-    description: 区画を読んだ zip（都道府県の分割ファイルをつないだもの）の sha256。fude.source_file の sha256 を指す
+    description: 区画を読んだ zip（都道府県の分割ファイルをつないだもの）の sha256。farmland.source_files の sha256 を指す

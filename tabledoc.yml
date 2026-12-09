@@ -48,5 +48,5 @@ update_frequency: yearly
 schemas:
   - name: plans
     title: 計画・通知等
-  - name: fude
+  - name: farmland
     title: 筆ポリゴン

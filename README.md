@@ -12,17 +12,17 @@
 
 | テーブル | 内容 |
 | --- | --- |
-| `fude.field` | 1 行が 1 区画（田か畑の 1 枚）。耕地の種類、農業集落コード、市区町村コード、重心の経緯度、形 |
+| `farmland.fields` | 1 行が 1 区画（田か畑の 1 枚）。耕地の種類、農業集落コード、市区町村コード、重心の経緯度、形 |
 
 ## 使い方
 
 東京都の市区町村ごとの田と畑の面積（ha）:
 
 ```sql
-SELECT lg_code, land_type_name,
+SELECT local_government_code, land_type_name,
        count(*) AS fields,
        round(sum(ST_Area_Spheroid(ST_FlipCoordinates(geometry))) / 1e4) AS hectares
-FROM maff.fude.field
+FROM maff.farmland.fields
 WHERE city_code LIKE '13%'
 GROUP BY ALL
 ORDER BY hectares DESC;

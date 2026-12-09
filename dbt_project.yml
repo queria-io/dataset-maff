@@ -14,10 +14,13 @@ clean-targets:
   - "target"
   - "dbt_packages"
 
+vars:
+  public_names: true
+
 models:
   maff:
     +database: maff
-    fude:
+    farmland:
       # 2,800 万行あるので、raw と stg はテーブルにせず mart の中で展開する
       raw:
         +materialized: ephemeral
@@ -28,11 +31,11 @@ models:
       # 農業集落・市区町村で引くので、行グループを 8,192 行にする（1 区画の形が約 150B で、1 つ 1MB 前後）。
       # 設定はスキーマに付く (dbt は __dbt_tmp に書いてから改名するので、テーブルに付けても効かない)
       # PR のビルド確認（ci/profiles.yml、target ci）は DuckLake でないので付けない
-      +pre-hook: "{{ \"CALL maff.set_option('parquet_row_group_size', 8192, schema => 'fude')\" if target.name != 'ci' else '' }}"
+      +pre-hook: "{{ \"CALL maff.set_option('parquet_row_group_size', 8192, schema => 'farmland')\" if target.name != 'ci' else '' }}"
     plans:
       raw:
-        +materialized: table
+        +materialized: ephemeral
       stg:
-        +materialized: view
+        +materialized: ephemeral
       mart:
         +materialized: table
