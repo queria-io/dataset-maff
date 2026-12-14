@@ -1064,7 +1064,7 @@
    },
    {
     "name": "経営耕地総面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "経営耕地総面積"
@@ -1078,7 +1078,7 @@
    },
    {
     "name": "田_面積計",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "田_面積計"
@@ -1092,7 +1092,7 @@
    },
    {
     "name": "畑（樹園地を除く）_面積計",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "畑（樹園地を除く）_面積計"
@@ -1106,7 +1106,7 @@
    },
    {
     "name": "畑（樹園地を除く）_牧草専用地_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "畑（樹園地を除く）_牧草専用地_面積"
@@ -1120,7 +1120,7 @@
    },
    {
     "name": "樹園地_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "樹園地_面積"
@@ -1134,7 +1134,7 @@
    },
    {
     "name": "田_稲を作った田_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "2005年､2020年、2025年なし",
     "source_name": "田_稲を作った田_面積"
@@ -1148,7 +1148,7 @@
    },
    {
     "name": "田_稲を作った田_二毛作した田_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "2020年、2025年なし",
     "source_name": "田_稲を作った田_二毛作した田_面積"
@@ -1162,7 +1162,7 @@
    },
    {
     "name": "田_稲以外の作物だけを作った田_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "2020年、2025年なし",
     "source_name": "田_稲以外の作物だけを作った田_面積"
@@ -1176,7 +1176,7 @@
    },
    {
     "name": "田_何も作らなかった田_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "2020年、2025年なし",
     "source_name": "田_何も作らなかった田_面積"
@@ -1190,7 +1190,7 @@
    },
    {
     "name": "畑（樹園地を除く）_普通作物を作った畑_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "2020年、2025年なし",
     "source_name": "畑（樹園地を除く）_普通作物を作った畑_面積"
@@ -1204,7 +1204,7 @@
    },
    {
     "name": "畑（樹園地を除く）_飼料用作物だけを作った畑_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "2020年、2025年なし",
     "source_name": "畑（樹園地を除く）_飼料用作物だけを作った畑_面積"
@@ -1218,7 +1218,7 @@
    },
    {
     "name": "畑（樹園地を除く）_何も作らなかった畑_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "2020年、2025年なし",
     "source_name": "畑（樹園地を除く）_何も作らなかった畑_面積"
@@ -1353,105 +1353,105 @@
   "items": [
    {
     "name": "計",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "計"
    },
    {
     "name": "0.3ha未満",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "0.3ha未満"
    },
    {
     "name": "0.3～0.5ha",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "0.3～0.5ha"
    },
    {
     "name": "0.5～1.0",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "0.5～1.0"
    },
    {
     "name": "1.0～1.5",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "1.0～1.5"
    },
    {
     "name": "1.5～2.0",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "1.5～2.0"
    },
    {
     "name": "2.0～3.0",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "2.0～3.0"
    },
    {
     "name": "3.0～5.0",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "3.0～5.0"
    },
    {
     "name": "5.0～10.0",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "5.0～10.0"
    },
    {
     "name": "10.0～20.0",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "10.0～20.0"
    },
    {
     "name": "20.0～30.0",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "20.0～30.0"
    },
    {
     "name": "30.0～50.0",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "30.0～50.0"
    },
    {
     "name": "50.0～100.0",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "50.0～100.0"
    },
    {
     "name": "100.0～150.0",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "2015年以前は100ha以上",
     "source_name": "100.0～150.0"
    },
    {
     "name": "150ha以上",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "150ha以上"
@@ -1473,7 +1473,7 @@
    },
    {
     "name": "計_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "計_面積"
@@ -1487,7 +1487,7 @@
    },
    {
     "name": "田_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "田_面積"
@@ -1501,7 +1501,7 @@
    },
    {
     "name": "畑（樹園地を除く）_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "畑（樹園地を除く）_面積"
@@ -1515,7 +1515,7 @@
    },
    {
     "name": "樹園地_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "樹園地_面積"
@@ -1537,7 +1537,7 @@
    },
    {
     "name": "計_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "計_面積"
@@ -1551,7 +1551,7 @@
    },
    {
     "name": "田_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "田_面積"
@@ -1565,7 +1565,7 @@
    },
    {
     "name": "畑（樹園地を除く）_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "畑（樹園地を除く）_面積"
@@ -1579,7 +1579,7 @@
    },
    {
     "name": "樹園地_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "樹園地_面積"
@@ -2364,126 +2364,126 @@
   "items": [
    {
     "name": "類別作付（栽培）面積_稲",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "類別作付（栽培）面積_稲"
    },
    {
     "name": "類別作付（栽培）面積_麦類",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "類別作付（栽培）面積_麦類"
    },
    {
     "name": "類別作付（栽培）面積_雑穀",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "類別作付（栽培）面積_雑穀"
    },
    {
     "name": "類別作付（栽培）面積_いも類",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "類別作付（栽培）面積_いも類"
    },
    {
     "name": "類別作付（栽培）面積_豆類",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "類別作付（栽培）面積_豆類"
    },
    {
     "name": "類別作付（栽培）面積_工芸農作物",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "類別作付（栽培）面積_工芸農作物"
    },
    {
     "name": "類別作付（栽培）面積_野菜類",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "類別作付（栽培）面積_野菜類"
    },
    {
     "name": "類別作付（栽培）面積_野菜類_露地",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "類別作付（栽培）面積_野菜類_露地"
    },
    {
     "name": "類別作付（栽培）面積_野菜類_施設",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "類別作付（栽培）面積_野菜類_施設"
    },
    {
     "name": "類別作付（栽培）面積_花き類・花木",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "類別作付（栽培）面積_花き類・花木"
    },
    {
     "name": "類別作付（栽培）面積_花き類・花木_露地",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "類別作付（栽培）面積_花き類・花木_露地"
    },
    {
     "name": "類別作付（栽培）面積_花き類・花木_施設",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "類別作付（栽培）面積_花き類・花木_施設"
    },
    {
     "name": "類別作付（栽培）面積_果樹類",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "類別作付（栽培）面積_果樹類"
    },
    {
     "name": "類別作付（栽培）面積_果樹類_露地",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "類別作付（栽培）面積_果樹類_露地"
    },
    {
     "name": "類別作付（栽培）面積_果樹類_施設",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "類別作付（栽培）面積_果樹類_施設"
    },
    {
     "name": "類別作付（栽培）面積_その他の作物",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "類別作付（栽培）面積_その他の作物"
    },
    {
     "name": "類別作付（栽培）面積_その他の作物_露地",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "類別作付（栽培）面積_その他の作物_露地"
    },
    {
     "name": "類別作付（栽培）面積_その他の作物_施設",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "類別作付（栽培）面積_その他の作物_施設"
@@ -2802,7 +2802,7 @@
    },
    {
     "name": "計_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "計_面積"
@@ -2816,7 +2816,7 @@
    },
    {
     "name": "全作業_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "全作業_面積"
@@ -2837,7 +2837,7 @@
    },
    {
     "name": "部分作業_育苗_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "部分作業_育苗_面積"
@@ -2851,7 +2851,7 @@
    },
    {
     "name": "部分作業_耕起・代かき_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "部分作業_耕起・代かき_面積"
@@ -2865,7 +2865,7 @@
    },
    {
     "name": "部分作業_田植_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "部分作業_田植_面積"
@@ -2879,7 +2879,7 @@
    },
    {
     "name": "部分作業_防除_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "部分作業_防除_面積"
@@ -2893,7 +2893,7 @@
    },
    {
     "name": "部分作業_稲刈り・脱穀_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "部分作業_稲刈り・脱穀_面積"
@@ -2907,7 +2907,7 @@
    },
    {
     "name": "部分作業_乾燥・調製_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "部分作業_乾燥・調製_面積"
@@ -2964,7 +2964,7 @@
    },
    {
     "name": "有機農業に取り組んでいる耕地がある_耕地実面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "有機農業に取り組んでいる耕地がある_耕地実面積"
@@ -2978,7 +2978,7 @@
    },
    {
     "name": "有機農業に取り組んでいる耕地がある_牧草地_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "有機農業に取り組んでいる耕地がある_牧草地_面積"
@@ -2992,7 +2992,7 @@
    },
    {
     "name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_耕地実面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_耕地実面積"
@@ -3006,7 +3006,7 @@
    },
    {
     "name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_牧草地_実面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_牧草地_実面積"
@@ -3020,7 +3020,7 @@
    },
    {
     "name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_耕地実面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_耕地実面積"
@@ -3034,7 +3034,7 @@
    },
    {
     "name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_牧草地_実面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_牧草地_実面積"
@@ -3048,7 +3048,7 @@
    },
    {
     "name": "有機農業に取り組んでいる_水稲_作付面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "有機農業に取り組んでいる_水稲_作付面積"
@@ -3062,7 +3062,7 @@
    },
    {
     "name": "有機農業に取り組んでいる_大豆_作付面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "有機農業に取り組んでいる_大豆_作付面積"
@@ -3076,7 +3076,7 @@
    },
    {
     "name": "有機農業に取り組んでいる_茶_栽培面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "有機農業に取り組んでいる_茶_栽培面積"
@@ -3090,7 +3090,7 @@
    },
    {
     "name": "有機農業に取り組んでいる_野菜_作付（栽培）面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "有機農業に取り組んでいる_野菜_作付（栽培）面積"
@@ -3104,7 +3104,7 @@
    },
    {
     "name": "有機農業に取り組んでいる_果樹_作付面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "有機農業に取り組んでいる_果樹_作付面積"
@@ -3118,7 +3118,7 @@
    },
    {
     "name": "有機農業に取り組んでいる_その他_作付（栽培）面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "有機農業に取り組んでいる_その他_作付（栽培）面積"
@@ -4877,98 +4877,98 @@
   "items": [
    {
     "name": "計",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "計"
    },
    {
     "name": "0.3ha",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "0.3ha"
    },
    {
     "name": "0.3～0.5",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "0.3～0.5"
    },
    {
     "name": "0.5～1.0",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "0.5～1.0"
    },
    {
     "name": "1.0～1.5",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "1.0～1.5"
    },
    {
     "name": "1.5～2.0",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "1.5～2.0"
    },
    {
     "name": "2.0～3.0",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "2.0～3.0"
    },
    {
     "name": "3.0～5.0",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "3.0～5.0"
    },
    {
     "name": "5.0～10.0",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "5.0～10.0"
    },
    {
     "name": "10.0～20.0",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "10.0～20.0"
    },
    {
     "name": "20.0～30.0",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "20.0～30.0"
    },
    {
     "name": "30.0～50.0",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "30.0～50.0"
    },
    {
     "name": "50.0～100.0",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "50.0～100.0"
    },
    {
     "name": "100ha以上",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "100ha以上"
@@ -4990,7 +4990,7 @@
    },
    {
     "name": "計_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "計_面積"
@@ -5004,7 +5004,7 @@
    },
    {
     "name": "田_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "田_面積"
@@ -5018,7 +5018,7 @@
    },
    {
     "name": "畑（樹園地を除く）_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "畑（樹園地を除く）_面積"
@@ -5032,7 +5032,7 @@
    },
    {
     "name": "樹園地_面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "樹園地_面積"
@@ -5316,154 +5316,154 @@
   "items": [
    {
     "name": "合計",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "合計"
    },
    {
     "name": "同居後継者がいる_計",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "同居後継者がいる_計"
    },
    {
     "name": "男の同居後継者の自営農業従事日数別_小計",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "男の同居後継者の自営農業従事日数別_小計"
    },
    {
     "name": "男の同居後継者の自営農業従事日数別_従事しなかった",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "男の同居後継者の自営農業従事日数別_従事しなかった"
    },
    {
     "name": "男の同居後継者の自営農業従事日数別_1～29日",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "男の同居後継者の自営農業従事日数別_1～29日"
    },
    {
     "name": "男の同居後継者の自営農業従事日数別_30～59",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "男の同居後継者の自営農業従事日数別_30～59"
    },
    {
     "name": "男の同居後継者の自営農業従事日数別_60～99",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "男の同居後継者の自営農業従事日数別_60～99"
    },
    {
     "name": "男の同居後継者の自営農業従事日数別_100～149",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "男の同居後継者の自営農業従事日数別_100～149"
    },
    {
     "name": "男の同居後継者の自営農業従事日数別_150～199",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "男の同居後継者の自営農業従事日数別_150～199"
    },
    {
     "name": "男の同居後継者の自営農業従事日数別_200～249",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "男の同居後継者の自営農業従事日数別_200～249"
    },
    {
     "name": "男の同居後継者の自営農業従事日数別_250日以上",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "男の同居後継者の自営農業従事日数別_250日以上"
    },
    {
     "name": "女の同居後継者の自営農業従事日数別_小計",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "女の同居後継者の自営農業従事日数別_小計"
    },
    {
     "name": "女の同居後継者の自営農業従事日数別_従事しなかった",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "女の同居後継者の自営農業従事日数別_従事しなかった"
    },
    {
     "name": "女の同居後継者の自営農業従事日数別_1～29日",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "女の同居後継者の自営農業従事日数別_1～29日"
    },
    {
     "name": "女の同居後継者の自営農業従事日数別_30～59",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "女の同居後継者の自営農業従事日数別_30～59"
    },
    {
     "name": "女の同居後継者の自営農業従事日数別_60～99",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "女の同居後継者の自営農業従事日数別_60～99"
    },
    {
     "name": "女の同居後継者の自営農業従事日数別_100～149",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "女の同居後継者の自営農業従事日数別_100～149"
    },
    {
     "name": "女の同居後継者の自営農業従事日数別_150～199",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "女の同居後継者の自営農業従事日数別_150～199"
    },
    {
     "name": "女の同居後継者の自営農業従事日数別_200～249",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "女の同居後継者の自営農業従事日数別_200～249"
    },
    {
     "name": "女の同居後継者の自営農業従事日数別_250日以上",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "女の同居後継者の自営農業従事日数別_250日以上"
    },
    {
     "name": "同居後継者がいない_他出農業後継者がいる",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "同居後継者がいない_他出農業後継者がいる"
    },
    {
     "name": "同居後継者がいない_他出農業後継者がいない",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "同居後継者がいない_他出農業後継者がいない"
@@ -6687,7 +6687,7 @@
    },
    {
     "name": "総農家_経営耕地面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "総農家_経営耕地面積"
@@ -6701,7 +6701,7 @@
    },
    {
     "name": "自給的農家_経営耕地面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "自給的農家_経営耕地面積"
@@ -6723,7 +6723,7 @@
    },
    {
     "name": "総農家_耕作放棄地面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "総農家_耕作放棄地面積"
@@ -6737,7 +6737,7 @@
    },
    {
     "name": "自給的農家_耕作放棄地面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "自給的農家_耕作放棄地面積"
@@ -6751,7 +6751,7 @@
    },
    {
     "name": "土地持ち非農家_耕作放棄地面積",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "a",
     "note": "",
     "source_name": "土地持ち非農家_耕作放棄地面積"
@@ -8436,7 +8436,7 @@
    },
    {
     "name": "計_素材生産量",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "m³",
     "note": "",
     "source_name": "計_素材生産量"
@@ -8450,7 +8450,7 @@
    },
    {
     "name": "保有山林の素材生産量_素材生産量",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "m³",
     "note": "",
     "source_name": "保有山林の素材生産量_素材生産量"
@@ -8464,7 +8464,7 @@
    },
    {
     "name": "受託もしくは立木買いによる素材生産量_素材生産量",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "m³",
     "note": "",
     "source_name": "受託もしくは立木買いによる素材生産量_素材生産量"
@@ -8478,7 +8478,7 @@
    },
    {
     "name": "受託もしくは立木買いによる素材生産量_うち、立木買い_素材生産量",
-    "type": "BIGINT",
+    "type": "DOUBLE",
     "unit": "m³",
     "note": "",
     "source_name": "受託もしくは立木買いによる素材生産量_うち、立木買い_素材生産量"
