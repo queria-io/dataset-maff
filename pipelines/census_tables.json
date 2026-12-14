@@ -1,0 +1,8941 @@
+[
+ {
+  "code": "SA0001",
+  "slug": "management_entities",
+  "title_en": "Agricultural and forestry management entities surveyed",
+  "title_ja": "農林業経営体_調査客体",
+  "items": [
+   {
+    "name": "農林業経営体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "農林業経営体"
+   },
+   {
+    "name": "農林業経営体_個人経営体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "農林業経営体_個人経営体"
+   },
+   {
+    "name": "農林業経営体_団体経営体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "農林業経営体_団体経営体"
+   },
+   {
+    "name": "農林業経営体_団体経営体_法人経営体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "農林業経営体_団体経営体_法人経営体"
+   },
+   {
+    "name": "農業経営体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "農業経営体"
+   },
+   {
+    "name": "農業経営体_個人経営体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "農業経営体_個人経営体"
+   },
+   {
+    "name": "農業経営体_団体経営体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "農業経営体_団体経営体"
+   },
+   {
+    "name": "農業経営体_団体経営体_法人経営体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "農業経営体_団体経営体_法人経営体"
+   },
+   {
+    "name": "林業経営体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "林業経営体"
+   },
+   {
+    "name": "林業経営体_個人経営体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "林業経営体_個人経営体"
+   },
+   {
+    "name": "林業経営体_団体経営体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "林業経営体_団体経営体"
+   },
+   {
+    "name": "林業経営体_団体経営体_法人経営体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "林業経営体_団体経営体_法人経営体"
+   },
+   {
+    "name": "農業と林業を行っている経営体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年、2025年なし",
+    "source_name": "農業と林業を行っている経営体"
+   },
+   {
+    "name": "農業のみを行っている経営体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年、2025年なし",
+    "source_name": "農業のみを行っている経営体"
+   },
+   {
+    "name": "林業のみを行っている経営体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年、2025年なし",
+    "source_name": "林業のみを行っている経営体"
+   },
+   {
+    "name": "農業経営体_家族経営",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年、2025年なし",
+    "source_name": "農業経営体_家族経営"
+   },
+   {
+    "name": "林業経営体_家族経営",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年、2025年なし",
+    "source_name": "林業経営体_家族経営"
+   }
+  ]
+ },
+ {
+  "code": "SA0002",
+  "slug": "management_entities_by_organization",
+  "title_en": "Agricultural and forestry management entities by type of organization",
+  "title_ja": "農林業経営体_組織形態別経営体数",
+  "items": [
+   {
+    "name": "合計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "合計"
+   },
+   {
+    "name": "法人化している_計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_計"
+   },
+   {
+    "name": "法人化している_農事組合法人",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_農事組合法人"
+   },
+   {
+    "name": "法人化している_会社_小計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_会社_小計"
+   },
+   {
+    "name": "法人化している_会社_株式会社",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_会社_株式会社"
+   },
+   {
+    "name": "法人化している_会社_合名・合資会社",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_会社_合名・合資会社"
+   },
+   {
+    "name": "法人化している_会社_合同会社",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2005年なし",
+    "source_name": "法人化している_会社_合同会社"
+   },
+   {
+    "name": "法人化している_会社_相互会社",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_会社_相互会社"
+   },
+   {
+    "name": "法人化している_各種団体_小計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_各種団体_小計"
+   },
+   {
+    "name": "法人化している_各種団体_農協",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_各種団体_農協"
+   },
+   {
+    "name": "法人化している_各種団体_森林組合",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_各種団体_森林組合"
+   },
+   {
+    "name": "法人化している_各種団体_その他の各種団体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_各種団体_その他の各種団体"
+   },
+   {
+    "name": "法人化している_その他の法人",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_その他の法人"
+   },
+   {
+    "name": "地方公共団体・財産区",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "地方公共団体・財産区"
+   },
+   {
+    "name": "法人化していない_計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化していない_計"
+   },
+   {
+    "name": "法人化していない_個人経営体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化していない_個人経営体"
+   },
+   {
+    "name": "法人化していない_任意団体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2025年のみ",
+    "source_name": "法人化していない_任意団体"
+   }
+  ]
+ },
+ {
+  "code": "SA1009",
+  "slug": "farm_entities_by_organization",
+  "title_en": "Agricultural management entities by type of organization",
+  "title_ja": "農業経営体_組織形態別経営体数",
+  "items": [
+   {
+    "name": "合計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "合計"
+   },
+   {
+    "name": "法人化している_計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_計"
+   },
+   {
+    "name": "法人化している_農事組合法人",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_農事組合法人"
+   },
+   {
+    "name": "法人化している_会社_小計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_会社_小計"
+   },
+   {
+    "name": "法人化している_会社_株式会社",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_会社_株式会社"
+   },
+   {
+    "name": "法人化している_会社_合名・合資会社",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_会社_合名・合資会社"
+   },
+   {
+    "name": "法人化している_会社_合同会社",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2005年なし",
+    "source_name": "法人化している_会社_合同会社"
+   },
+   {
+    "name": "法人化している_会社_相互会社",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_会社_相互会社"
+   },
+   {
+    "name": "法人化している_各種団体_小計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_各種団体_小計"
+   },
+   {
+    "name": "法人化している_各種団体_農協",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_各種団体_農協"
+   },
+   {
+    "name": "法人化している_各種団体_森林組合",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_各種団体_森林組合"
+   },
+   {
+    "name": "法人化している_各種団体_その他の各種団体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_各種団体_その他の各種団体"
+   },
+   {
+    "name": "法人化している_その他の法人",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_その他の法人"
+   },
+   {
+    "name": "地方公共団体・財産区",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "地方公共団体・財産区"
+   },
+   {
+    "name": "法人化していない_計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化していない_計"
+   },
+   {
+    "name": "法人化していない_個人経営体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化していない_個人経営体"
+   },
+   {
+    "name": "法人化していない_任意団体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2025年のみ",
+    "source_name": "法人化していない_任意団体"
+   }
+  ]
+ },
+ {
+  "code": "SA1011",
+  "slug": "farm_entities_by_sales",
+  "title_en": "Agricultural management entities by value of agricultural sales",
+  "title_ja": "農業経営体_農産物販売金額規模別経営体数",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "販売なし",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "販売なし"
+   },
+   {
+    "name": "50万円未満",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "50万円未満"
+   },
+   {
+    "name": "50～100",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "50～100"
+   },
+   {
+    "name": "100～300",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "100～300"
+   },
+   {
+    "name": "300～500",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "300～500"
+   },
+   {
+    "name": "500～1000",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "500～1000"
+   },
+   {
+    "name": "1000～3000",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "1000～3000"
+   },
+   {
+    "name": "3000～5000",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "3000～5000"
+   },
+   {
+    "name": "5000万～１億円",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "5000万～１億円"
+   },
+   {
+    "name": "１～２",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2005～2015は１～３",
+    "source_name": "１～２"
+   },
+   {
+    "name": "２～３",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "２～３"
+   },
+   {
+    "name": "３～４",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "３～４"
+   },
+   {
+    "name": "４～５",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2005～2020は３～５",
+    "source_name": "４～５"
+   },
+   {
+    "name": "５億円以上",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "５億円以上"
+   }
+  ]
+ },
+ {
+  "code": "SA1012",
+  "slug": "farm_entities_by_main_sales_sector",
+  "title_en": "Agricultural management entities by sector with the largest sales",
+  "title_ja": "農業経営体_農産物販売金額１位の部門別経営体数",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "稲作",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "稲作"
+   },
+   {
+    "name": "麦類作",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "麦類作"
+   },
+   {
+    "name": "雑穀・いも類・豆類",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "雑穀・いも類・豆類"
+   },
+   {
+    "name": "工芸農作物",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "工芸農作物"
+   },
+   {
+    "name": "露地野菜",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "露地野菜"
+   },
+   {
+    "name": "施設野菜",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "施設野菜"
+   },
+   {
+    "name": "果樹類",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "果樹類"
+   },
+   {
+    "name": "花き・花木",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "花き・花木"
+   },
+   {
+    "name": "その他の作物",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "その他の作物"
+   },
+   {
+    "name": "酪農",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "酪農"
+   },
+   {
+    "name": "肉用牛",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "肉用牛"
+   },
+   {
+    "name": "養豚",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "養豚"
+   },
+   {
+    "name": "養鶏",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "養鶏"
+   },
+   {
+    "name": "養蚕",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2005年なし",
+    "source_name": "養蚕"
+   },
+   {
+    "name": "その他の畜産",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "その他の畜産"
+   }
+  ]
+ },
+ {
+  "code": "SA1014",
+  "slug": "farm_entities_by_farming_type",
+  "title_en": "Agricultural management entities by type of farming organization",
+  "title_ja": "農業経営体_農業経営組織別経営体数",
+  "items": [
+   {
+    "name": "単一経営_計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "単一経営_計"
+   },
+   {
+    "name": "単一経営_稲作",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "単一経営_稲作"
+   },
+   {
+    "name": "単一経営_麦類作",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "単一経営_麦類作"
+   },
+   {
+    "name": "単一経営_雑穀・いも類・豆類",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "単一経営_雑穀・いも類・豆類"
+   },
+   {
+    "name": "単一経営_工芸農作物",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "単一経営_工芸農作物"
+   },
+   {
+    "name": "単一経営_露地野菜",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "単一経営_露地野菜"
+   },
+   {
+    "name": "単一経営_施設野菜",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "単一経営_施設野菜"
+   },
+   {
+    "name": "単一経営_果樹類",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "単一経営_果樹類"
+   },
+   {
+    "name": "単一経営_花き・花木",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "単一経営_花き・花木"
+   },
+   {
+    "name": "単一経営_その他の作物",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "単一経営_その他の作物"
+   },
+   {
+    "name": "単一経営_酪農",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "単一経営_酪農"
+   },
+   {
+    "name": "単一経営_肉用牛",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "単一経営_肉用牛"
+   },
+   {
+    "name": "単一経営_養豚",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "単一経営_養豚"
+   },
+   {
+    "name": "単一経営_養鶏",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "単一経営_養鶏"
+   },
+   {
+    "name": "単一経営_養蚕",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "単一経営_養蚕"
+   },
+   {
+    "name": "単一経営_その他の畜産",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "単一経営_その他の畜産"
+   },
+   {
+    "name": "準単一複合経営_計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_計"
+   },
+   {
+    "name": "準単一複合経営_稲作が主位_小計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_稲作が主位_小計"
+   },
+   {
+    "name": "準単一複合経営_稲作が主位_2位が麦類作",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_稲作が主位_2位が麦類作"
+   },
+   {
+    "name": "準単一複合経営_稲作が主位_2位が雑穀・いも類・豆類",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_稲作が主位_2位が雑穀・いも類・豆類"
+   },
+   {
+    "name": "準単一複合経営_稲作が主位_2位が工芸農作物",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_稲作が主位_2位が工芸農作物"
+   },
+   {
+    "name": "準単一複合経営_稲作が主位_2位が露地野菜",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_稲作が主位_2位が露地野菜"
+   },
+   {
+    "name": "準単一複合経営_稲作が主位_2位が施設野菜",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_稲作が主位_2位が施設野菜"
+   },
+   {
+    "name": "準単一複合経営_稲作が主位_2位が果樹類",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_稲作が主位_2位が果樹類"
+   },
+   {
+    "name": "準単一複合経営_稲作が主位_2位が花き・花木",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_稲作が主位_2位が花き・花木"
+   },
+   {
+    "name": "準単一複合経営_稲作が主位_2位がその他の作物",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_稲作が主位_2位がその他の作物"
+   },
+   {
+    "name": "準単一複合経営_稲作が主位_2位が酪農",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_稲作が主位_2位が酪農"
+   },
+   {
+    "name": "準単一複合経営_稲作が主位_2位が肉用牛",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_稲作が主位_2位が肉用牛"
+   },
+   {
+    "name": "準単一複合経営_稲作が主位_2位が養豚",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_稲作が主位_2位が養豚"
+   },
+   {
+    "name": "準単一複合経営_稲作が主位_2位が養鶏",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_稲作が主位_2位が養鶏"
+   },
+   {
+    "name": "準単一複合経営_稲作が主位_2位が養蚕",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_稲作が主位_2位が養蚕"
+   },
+   {
+    "name": "準単一複合経営_稲作が主位_2位がその他の畜産",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_稲作が主位_2位がその他の畜産"
+   },
+   {
+    "name": "準単一複合経営_麦類作が主位",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2005～2015はその他が主位に含む",
+    "source_name": "準単一複合経営_麦類作が主位"
+   },
+   {
+    "name": "準単一複合経営_雑穀・いも類・豆類が主位",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2005～2015はその他が主位に含む",
+    "source_name": "準単一複合経営_雑穀・いも類・豆類が主位"
+   },
+   {
+    "name": "準単一複合経営_工芸作物が主位",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2005～2015はその他が主位に含む",
+    "source_name": "準単一複合経営_工芸作物が主位"
+   },
+   {
+    "name": "準単一複合経営_露地野菜が主位",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_露地野菜が主位"
+   },
+   {
+    "name": "準単一複合経営_施設野菜が主位",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_施設野菜が主位"
+   },
+   {
+    "name": "準単一複合経営_果樹類が主位",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_果樹類が主位"
+   },
+   {
+    "name": "準単一複合経営_花き・花木が主位",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_花き・花木が主位"
+   },
+   {
+    "name": "準単一複合経営_酪農が主位",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_酪農が主位"
+   },
+   {
+    "name": "準単一複合経営_肉用牛が主位",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_肉用牛が主位"
+   },
+   {
+    "name": "準単一複合経営_養豚が主位",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2005～2015はその他の畜産が主位に含む",
+    "source_name": "準単一複合経営_養豚が主位"
+   },
+   {
+    "name": "準単一複合経営_養鶏が主位",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_養鶏が主位"
+   },
+   {
+    "name": "準単一複合経営_養蚕が主位",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2005年なし",
+    "source_name": "準単一複合経営_養蚕が主位"
+   },
+   {
+    "name": "準単一複合経営_その他の畜産が主位",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_その他の畜産が主位"
+   },
+   {
+    "name": "準単一複合経営_その他が主位",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "準単一複合経営_その他が主位"
+   },
+   {
+    "name": "主位部門の販売金額が６割未満",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "主位部門の販売金額が６割未満"
+   }
+  ]
+ },
+ {
+  "code": "SA1019",
+  "slug": "farm_entities_by_related_business",
+  "title_en": "Agricultural management entities by type of agriculture-related business",
+  "title_ja": "農業経営体_農業生産関連事業を行っている経営体の事業種類別経営体数",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "農業生産関連事業を行っていない",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "農業生産関連事業を行っていない"
+   },
+   {
+    "name": "農業生産関連事業を行っている実経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "農業生産関連事業を行っている実経営体数"
+   },
+   {
+    "name": "事業種類別_農産物の加工",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "事業種類別_農産物の加工"
+   },
+   {
+    "name": "事業種類別_小売業",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年、2025年",
+    "source_name": "事業種類別_小売業"
+   },
+   {
+    "name": "事業種類別_貸農園・体験農園等",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "事業種類別_貸農園・体験農園等"
+   },
+   {
+    "name": "事業種類別_観光農園",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "事業種類別_観光農園"
+   },
+   {
+    "name": "事業種類別_農家民宿",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "事業種類別_農家民宿"
+   },
+   {
+    "name": "事業種類別_農家レストラン",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "事業種類別_農家レストラン"
+   },
+   {
+    "name": "事業種類別_再生可能エネルギー発電",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年、2025年",
+    "source_name": "事業種類別_再生可能エネルギー発電"
+   },
+   {
+    "name": "事業種類別_その他",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "事業種類別_その他"
+   },
+   {
+    "name": "事業種類別_消費者に直接販売",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年なし",
+    "source_name": "事業種類別_消費者に直接販売"
+   },
+   {
+    "name": "事業種類別_海外への輸出",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2005年なし",
+    "source_name": "事業種類別_海外への輸出"
+   }
+  ]
+ },
+ {
+  "code": "SA1024",
+  "slug": "farm_cultivated_land",
+  "title_en": "Cultivated land of agricultural management entities",
+  "title_ja": "農業経営体_経営耕地の状況",
+  "items": [
+   {
+    "name": "経営耕地のある経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "経営耕地のある経営体数"
+   },
+   {
+    "name": "経営耕地総面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "経営耕地総面積"
+   },
+   {
+    "name": "田_田のある経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "田_田のある経営体数"
+   },
+   {
+    "name": "田_面積計",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "田_面積計"
+   },
+   {
+    "name": "畑（樹園地を除く）_畑のある経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "畑（樹園地を除く）_畑のある経営体数"
+   },
+   {
+    "name": "畑（樹園地を除く）_面積計",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "畑（樹園地を除く）_面積計"
+   },
+   {
+    "name": "畑（樹園地を除く）_牧草専用地_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "畑（樹園地を除く）_牧草専用地_経営体数"
+   },
+   {
+    "name": "畑（樹園地を除く）_牧草専用地_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "畑（樹園地を除く）_牧草専用地_面積"
+   },
+   {
+    "name": "樹園地_樹園地のある経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "樹園地_樹園地のある経営体数"
+   },
+   {
+    "name": "樹園地_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "樹園地_面積"
+   },
+   {
+    "name": "田_稲を作った田_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2005年､2020年、2025年なし",
+    "source_name": "田_稲を作った田_経営体数"
+   },
+   {
+    "name": "田_稲を作った田_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "2005年､2020年、2025年なし",
+    "source_name": "田_稲を作った田_面積"
+   },
+   {
+    "name": "田_稲を作った田_二毛作した田_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年、2025年なし",
+    "source_name": "田_稲を作った田_二毛作した田_経営体数"
+   },
+   {
+    "name": "田_稲を作った田_二毛作した田_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "2020年、2025年なし",
+    "source_name": "田_稲を作った田_二毛作した田_面積"
+   },
+   {
+    "name": "田_稲以外の作物だけを作った田_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年、2025年なし",
+    "source_name": "田_稲以外の作物だけを作った田_経営体数"
+   },
+   {
+    "name": "田_稲以外の作物だけを作った田_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "2020年、2025年なし",
+    "source_name": "田_稲以外の作物だけを作った田_面積"
+   },
+   {
+    "name": "田_何も作らなかった田_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年、2025年なし",
+    "source_name": "田_何も作らなかった田_経営体数"
+   },
+   {
+    "name": "田_何も作らなかった田_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "2020年、2025年なし",
+    "source_name": "田_何も作らなかった田_面積"
+   },
+   {
+    "name": "畑（樹園地を除く）_普通作物を作った畑_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年、2025年なし",
+    "source_name": "畑（樹園地を除く）_普通作物を作った畑_経営体数"
+   },
+   {
+    "name": "畑（樹園地を除く）_普通作物を作った畑_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "2020年、2025年なし",
+    "source_name": "畑（樹園地を除く）_普通作物を作った畑_面積"
+   },
+   {
+    "name": "畑（樹園地を除く）_飼料用作物だけを作った畑_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年、2025年なし",
+    "source_name": "畑（樹園地を除く）_飼料用作物だけを作った畑_経営体数"
+   },
+   {
+    "name": "畑（樹園地を除く）_飼料用作物だけを作った畑_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "2020年、2025年なし",
+    "source_name": "畑（樹園地を除く）_飼料用作物だけを作った畑_面積"
+   },
+   {
+    "name": "畑（樹園地を除く）_何も作らなかった畑_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年、2025年なし",
+    "source_name": "畑（樹園地を除く）_何も作らなかった畑_経営体数"
+   },
+   {
+    "name": "畑（樹園地を除く）_何も作らなかった畑_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "2020年、2025年なし",
+    "source_name": "畑（樹園地を除く）_何も作らなかった畑_面積"
+   }
+  ]
+ },
+ {
+  "code": "SA1025",
+  "slug": "farm_entities_by_cultivated_area",
+  "title_en": "Agricultural management entities by size of cultivated land",
+  "title_ja": "農業経営体_経営耕地面積規模別経営体数",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "経営耕地なし",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "経営耕地なし"
+   },
+   {
+    "name": "0.3ha未満",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "0.3ha未満"
+   },
+   {
+    "name": "0.3～0.5ha",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "0.3～0.5ha"
+   },
+   {
+    "name": "0.5～1.0",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "0.5～1.0"
+   },
+   {
+    "name": "1.0～1.5",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "1.0～1.5"
+   },
+   {
+    "name": "1.5～2.0",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "1.5～2.0"
+   },
+   {
+    "name": "2.0～3.0",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "2.0～3.0"
+   },
+   {
+    "name": "3.0～5.0",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "3.0～5.0"
+   },
+   {
+    "name": "5.0～10.0",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "5.0～10.0"
+   },
+   {
+    "name": "10.0～20.0",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "10.0～20.0"
+   },
+   {
+    "name": "20.0～30.0",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "20.0～30.0"
+   },
+   {
+    "name": "30.0～50.0",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "30.0～50.0"
+   },
+   {
+    "name": "50.0～100.0",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "50.0～100.0"
+   },
+   {
+    "name": "100.0～150.0",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2015年以前は100ha以上",
+    "source_name": "100.0～150.0"
+   },
+   {
+    "name": "150ha以上",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "150ha以上"
+   }
+  ]
+ },
+ {
+  "code": "SA1026",
+  "slug": "farm_cultivated_area_by_size",
+  "title_en": "Cultivated land area by size of cultivated land of agricultural management entities",
+  "title_ja": "農業経営体_経営耕地面積規模別面積",
+  "items": [
+   {
+    "name": "計",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "0.3ha未満",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "0.3ha未満"
+   },
+   {
+    "name": "0.3～0.5ha",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "0.3～0.5ha"
+   },
+   {
+    "name": "0.5～1.0",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "0.5～1.0"
+   },
+   {
+    "name": "1.0～1.5",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "1.0～1.5"
+   },
+   {
+    "name": "1.5～2.0",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "1.5～2.0"
+   },
+   {
+    "name": "2.0～3.0",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "2.0～3.0"
+   },
+   {
+    "name": "3.0～5.0",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "3.0～5.0"
+   },
+   {
+    "name": "5.0～10.0",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "5.0～10.0"
+   },
+   {
+    "name": "10.0～20.0",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "10.0～20.0"
+   },
+   {
+    "name": "20.0～30.0",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "20.0～30.0"
+   },
+   {
+    "name": "30.0～50.0",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "30.0～50.0"
+   },
+   {
+    "name": "50.0～100.0",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "50.0～100.0"
+   },
+   {
+    "name": "100.0～150.0",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "2015年以前は100ha以上",
+    "source_name": "100.0～150.0"
+   },
+   {
+    "name": "150ha以上",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "150ha以上"
+   }
+  ]
+ },
+ {
+  "code": "SA1037",
+  "slug": "farm_rented_in_land",
+  "title_en": "Agricultural management entities with rented-in land and its area",
+  "title_ja": "農業経営体_借入耕地のある経営体数と借入耕地面積",
+  "items": [
+   {
+    "name": "計_実経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計_実経営体数"
+   },
+   {
+    "name": "計_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "計_面積"
+   },
+   {
+    "name": "田_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "田_経営体数"
+   },
+   {
+    "name": "田_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "田_面積"
+   },
+   {
+    "name": "畑（樹園地を除く）_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "畑（樹園地を除く）_経営体数"
+   },
+   {
+    "name": "畑（樹園地を除く）_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "畑（樹園地を除く）_面積"
+   },
+   {
+    "name": "樹園地_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "樹園地_経営体数"
+   },
+   {
+    "name": "樹園地_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "樹園地_面積"
+   }
+  ]
+ },
+ {
+  "code": "SA1040",
+  "slug": "farm_rented_out_land",
+  "title_en": "Agricultural management entities with rented-out land and its area",
+  "title_ja": "農業経営体_貸付耕地のある経営体数と貸付耕地面積",
+  "items": [
+   {
+    "name": "計_実経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計_実経営体数"
+   },
+   {
+    "name": "計_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "計_面積"
+   },
+   {
+    "name": "田_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "田_経営体数"
+   },
+   {
+    "name": "田_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "田_面積"
+   },
+   {
+    "name": "畑（樹園地を除く）_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "畑（樹園地を除く）_経営体数"
+   },
+   {
+    "name": "畑（樹園地を除く）_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "畑（樹園地を除く）_面積"
+   },
+   {
+    "name": "樹園地_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "樹園地_経営体数"
+   },
+   {
+    "name": "樹園地_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "樹園地_面積"
+   }
+  ]
+ },
+ {
+  "code": "SA1118",
+  "slug": "farm_entities_by_manager_age",
+  "title_en": "Agricultural management entities by age group of the manager",
+  "title_ja": "農業経営体_経営主年齢階層別の経営体数",
+  "items": [
+   {
+    "name": "男女_計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男女_計"
+   },
+   {
+    "name": "男女_15～19歳",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男女_15～19歳"
+   },
+   {
+    "name": "男女_20～24",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男女_20～24"
+   },
+   {
+    "name": "男女_25～29",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男女_25～29"
+   },
+   {
+    "name": "男女_30～34",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男女_30～34"
+   },
+   {
+    "name": "男女_35～39",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男女_35～39"
+   },
+   {
+    "name": "男女_40～44",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男女_40～44"
+   },
+   {
+    "name": "男女_45～49",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男女_45～49"
+   },
+   {
+    "name": "男女_50～54",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男女_50～54"
+   },
+   {
+    "name": "男女_55～59",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男女_55～59"
+   },
+   {
+    "name": "男女_60～64",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男女_60～64"
+   },
+   {
+    "name": "男女_65～69",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男女_65～69"
+   },
+   {
+    "name": "男女_70～74",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男女_70～74"
+   },
+   {
+    "name": "男女_75～79",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男女_75～79"
+   },
+   {
+    "name": "男女_80～84",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男女_80～84"
+   },
+   {
+    "name": "男女_85歳以上",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男女_85歳以上"
+   },
+   {
+    "name": "男_計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_計"
+   },
+   {
+    "name": "男_15～19歳",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_15～19歳"
+   },
+   {
+    "name": "男_20～24",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_20～24"
+   },
+   {
+    "name": "男_25～29",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_25～29"
+   },
+   {
+    "name": "男_30～34",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_30～34"
+   },
+   {
+    "name": "男_35～39",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_35～39"
+   },
+   {
+    "name": "男_40～44",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_40～44"
+   },
+   {
+    "name": "男_45～49",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_45～49"
+   },
+   {
+    "name": "男_50～54",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_50～54"
+   },
+   {
+    "name": "男_55～59",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_55～59"
+   },
+   {
+    "name": "男_60～64",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_60～64"
+   },
+   {
+    "name": "男_65～69",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_65～69"
+   },
+   {
+    "name": "男_70～74",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_70～74"
+   },
+   {
+    "name": "男_75～79",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_75～79"
+   },
+   {
+    "name": "男_80～84",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_80～84"
+   },
+   {
+    "name": "男_85歳以上",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_85歳以上"
+   },
+   {
+    "name": "女_計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_計"
+   },
+   {
+    "name": "女_15～19歳",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_15～19歳"
+   },
+   {
+    "name": "女_20～24",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_20～24"
+   },
+   {
+    "name": "女_25～29",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_25～29"
+   },
+   {
+    "name": "女_30～34",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_30～34"
+   },
+   {
+    "name": "女_35～39",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_35～39"
+   },
+   {
+    "name": "女_40～44",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_40～44"
+   },
+   {
+    "name": "女_45～49",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_45～49"
+   },
+   {
+    "name": "女_50～54",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_50～54"
+   },
+   {
+    "name": "女_55～59",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_55～59"
+   },
+   {
+    "name": "女_60～64",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_60～64"
+   },
+   {
+    "name": "女_65～69",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_65～69"
+   },
+   {
+    "name": "女_70～74",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_70～74"
+   },
+   {
+    "name": "女_75～79",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_75～79"
+   },
+   {
+    "name": "女_80～84",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_80～84"
+   },
+   {
+    "name": "女_85歳以上",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_85歳以上"
+   }
+  ]
+ },
+ {
+  "code": "SA1053",
+  "slug": "farm_machinery",
+  "title_en": "Agricultural management entities owning farm machinery and the number of machines",
+  "title_ja": "農業経営体_農業用機械の所有経営体数と所有台数",
+  "items": [
+   {
+    "name": "動力田植機_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "動力田植機_経営体数"
+   },
+   {
+    "name": "動力田植機_台数",
+    "type": "BIGINT",
+    "unit": "台",
+    "note": "",
+    "source_name": "動力田植機_台数"
+   },
+   {
+    "name": "トラクター_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "トラクター_経営体数"
+   },
+   {
+    "name": "トラクター_台数",
+    "type": "BIGINT",
+    "unit": "台",
+    "note": "",
+    "source_name": "トラクター_台数"
+   },
+   {
+    "name": "コンバイン_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "コンバイン_経営体数"
+   },
+   {
+    "name": "コンバイン_台数",
+    "type": "BIGINT",
+    "unit": "台",
+    "note": "",
+    "source_name": "コンバイン_台数"
+   }
+  ]
+ },
+ {
+  "code": "SA1054",
+  "slug": "farm_managers_and_officers",
+  "title_en": "Managers and officers of agricultural management entities",
+  "title_ja": "農業経営体_経営者・役員等",
+  "items": [
+   {
+    "name": "計_実経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計_実経営体数"
+   },
+   {
+    "name": "計_人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "計_人数"
+   },
+   {
+    "name": "男_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_経営体数"
+   },
+   {
+    "name": "男_人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_人数"
+   },
+   {
+    "name": "女_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_経営体数"
+   },
+   {
+    "name": "女_人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_人数"
+   }
+  ]
+ },
+ {
+  "code": "SA1055",
+  "slug": "farm_household_members_and_officers",
+  "title_en": "Household members, officers and members of agricultural management entities",
+  "title_ja": "農業経営体_世帯員、役員・構成員（経営主を含む）の状況",
+  "items": [
+   {
+    "name": "計_実経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計_実経営体数"
+   },
+   {
+    "name": "計_人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "計_人数"
+   },
+   {
+    "name": "男_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_経営体数"
+   },
+   {
+    "name": "男_人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_人数"
+   },
+   {
+    "name": "女_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_経営体数"
+   },
+   {
+    "name": "女_人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_人数"
+   }
+  ]
+ },
+ {
+  "code": "SA1059",
+  "slug": "farm_regular_employees",
+  "title_en": "Regular employees of agricultural management entities",
+  "title_ja": "農業経営体_常雇",
+  "items": [
+   {
+    "name": "計_雇い入れた実経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計_雇い入れた実経営体数"
+   },
+   {
+    "name": "計_実人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "計_実人数"
+   },
+   {
+    "name": "計_延べ人日",
+    "type": "BIGINT",
+    "unit": "人日",
+    "note": "",
+    "source_name": "計_延べ人日"
+   },
+   {
+    "name": "男_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_経営体数"
+   },
+   {
+    "name": "男_実人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_実人数"
+   },
+   {
+    "name": "男_延べ人日",
+    "type": "BIGINT",
+    "unit": "人日",
+    "note": "",
+    "source_name": "男_延べ人日"
+   },
+   {
+    "name": "女_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_経営体数"
+   },
+   {
+    "name": "女_実人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_実人数"
+   },
+   {
+    "name": "女_延べ人日",
+    "type": "BIGINT",
+    "unit": "人日",
+    "note": "",
+    "source_name": "女_延べ人日"
+   }
+  ]
+ },
+ {
+  "code": "SA1062",
+  "slug": "farm_temporary_employees",
+  "title_en": "Temporary employees of agricultural management entities",
+  "title_ja": "農業経営体_臨時雇",
+  "items": [
+   {
+    "name": "計_雇い入れた実経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計_雇い入れた実経営体数"
+   },
+   {
+    "name": "計_実人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "計_実人数"
+   },
+   {
+    "name": "計_延べ人日",
+    "type": "BIGINT",
+    "unit": "人日",
+    "note": "",
+    "source_name": "計_延べ人日"
+   },
+   {
+    "name": "男_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_経営体数"
+   },
+   {
+    "name": "男_実人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_実人数"
+   },
+   {
+    "name": "男_延べ人日",
+    "type": "BIGINT",
+    "unit": "人日",
+    "note": "",
+    "source_name": "男_延べ人日"
+   },
+   {
+    "name": "女_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_経営体数"
+   },
+   {
+    "name": "女_実人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_実人数"
+   },
+   {
+    "name": "女_延べ人日",
+    "type": "BIGINT",
+    "unit": "人日",
+    "note": "",
+    "source_name": "女_延べ人日"
+   }
+  ]
+ },
+ {
+  "code": "SA1065",
+  "slug": "farm_entities_by_crop",
+  "title_en": "Agricultural management entities by type of crops planted for sale",
+  "title_ja": "農業経営体_販売目的で作付け（栽培）した作物の類別作付（栽培）経営体数",
+  "items": [
+   {
+    "name": "類別作付（栽培）経営体数_稲",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "類別作付（栽培）経営体数_稲"
+   },
+   {
+    "name": "類別作付（栽培）経営体数_麦類",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "類別作付（栽培）経営体数_麦類"
+   },
+   {
+    "name": "類別作付（栽培）経営体数_雑穀",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "類別作付（栽培）経営体数_雑穀"
+   },
+   {
+    "name": "類別作付（栽培）経営体数_いも類",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "類別作付（栽培）経営体数_いも類"
+   },
+   {
+    "name": "類別作付（栽培）経営体数_豆類",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "類別作付（栽培）経営体数_豆類"
+   },
+   {
+    "name": "類別作付（栽培）経営体数_工芸農作物",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "類別作付（栽培）経営体数_工芸農作物"
+   },
+   {
+    "name": "類別作付（栽培）経営体数_野菜類",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "類別作付（栽培）経営体数_野菜類"
+   },
+   {
+    "name": "類別作付（栽培）経営体数_野菜類_露地",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "類別作付（栽培）経営体数_野菜類_露地"
+   },
+   {
+    "name": "類別作付（栽培）経営体数_野菜類_施設",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "類別作付（栽培）経営体数_野菜類_施設"
+   },
+   {
+    "name": "類別作付（栽培）経営体数_花き類・花木",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "類別作付（栽培）経営体数_花き類・花木"
+   },
+   {
+    "name": "類別作付（栽培）経営体数_花き類・花木_露地",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "類別作付（栽培）経営体数_花き類・花木_露地"
+   },
+   {
+    "name": "類別作付（栽培）経営体数_花き類・花木_施設",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "類別作付（栽培）経営体数_花き類・花木_施設"
+   },
+   {
+    "name": "類別作付（栽培）経営体数_果樹類",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "類別作付（栽培）経営体数_果樹類"
+   },
+   {
+    "name": "類別作付（栽培）経営体数_果樹類_露地",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "類別作付（栽培）経営体数_果樹類_露地"
+   },
+   {
+    "name": "類別作付（栽培）経営体数_果樹類_施設",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "類別作付（栽培）経営体数_果樹類_施設"
+   },
+   {
+    "name": "類別作付（栽培）経営体数_その他の作物",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "類別作付（栽培）経営体数_その他の作物"
+   },
+   {
+    "name": "類別作付（栽培）経営体数_その他の作物_露地",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "類別作付（栽培）経営体数_その他の作物_露地"
+   },
+   {
+    "name": "類別作付（栽培）経営体数_その他の作物_施設",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "類別作付（栽培）経営体数_その他の作物_施設"
+   }
+  ]
+ },
+ {
+  "code": "SA1066",
+  "slug": "farm_crop_area",
+  "title_en": "Planted area by type of crops planted for sale",
+  "title_ja": "農業経営体_販売目的で作付け（栽培）した作物の類別作付（栽培）面積",
+  "items": [
+   {
+    "name": "類別作付（栽培）面積_稲",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "類別作付（栽培）面積_稲"
+   },
+   {
+    "name": "類別作付（栽培）面積_麦類",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "類別作付（栽培）面積_麦類"
+   },
+   {
+    "name": "類別作付（栽培）面積_雑穀",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "類別作付（栽培）面積_雑穀"
+   },
+   {
+    "name": "類別作付（栽培）面積_いも類",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "類別作付（栽培）面積_いも類"
+   },
+   {
+    "name": "類別作付（栽培）面積_豆類",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "類別作付（栽培）面積_豆類"
+   },
+   {
+    "name": "類別作付（栽培）面積_工芸農作物",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "類別作付（栽培）面積_工芸農作物"
+   },
+   {
+    "name": "類別作付（栽培）面積_野菜類",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "類別作付（栽培）面積_野菜類"
+   },
+   {
+    "name": "類別作付（栽培）面積_野菜類_露地",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "類別作付（栽培）面積_野菜類_露地"
+   },
+   {
+    "name": "類別作付（栽培）面積_野菜類_施設",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "類別作付（栽培）面積_野菜類_施設"
+   },
+   {
+    "name": "類別作付（栽培）面積_花き類・花木",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "類別作付（栽培）面積_花き類・花木"
+   },
+   {
+    "name": "類別作付（栽培）面積_花き類・花木_露地",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "類別作付（栽培）面積_花き類・花木_露地"
+   },
+   {
+    "name": "類別作付（栽培）面積_花き類・花木_施設",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "類別作付（栽培）面積_花き類・花木_施設"
+   },
+   {
+    "name": "類別作付（栽培）面積_果樹類",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "類別作付（栽培）面積_果樹類"
+   },
+   {
+    "name": "類別作付（栽培）面積_果樹類_露地",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "類別作付（栽培）面積_果樹類_露地"
+   },
+   {
+    "name": "類別作付（栽培）面積_果樹類_施設",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "類別作付（栽培）面積_果樹類_施設"
+   },
+   {
+    "name": "類別作付（栽培）面積_その他の作物",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "類別作付（栽培）面積_その他の作物"
+   },
+   {
+    "name": "類別作付（栽培）面積_その他の作物_露地",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "類別作付（栽培）面積_その他の作物_露地"
+   },
+   {
+    "name": "類別作付（栽培）面積_その他の作物_施設",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "類別作付（栽培）面積_その他の作物_施設"
+   }
+  ]
+ },
+ {
+  "code": "SA1067",
+  "slug": "farm_entities_by_rice_area",
+  "title_en": "Agricultural management entities by size of paddy rice planted for sale",
+  "title_ja": "農業経営体_販売目的の水稲作付面積規模別経営体数",
+  "items": [
+   {
+    "name": "作付経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "作付経営体数"
+   },
+   {
+    "name": "0.1ha未満",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "0.1ha未満"
+   },
+   {
+    "name": "0.1～0.3",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "0.1～0.3"
+   },
+   {
+    "name": "0.3～0.5",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "0.3～0.5"
+   },
+   {
+    "name": "0.5～1.0",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "0.5～1.0"
+   },
+   {
+    "name": "1.0～1.5",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "1.0～1.5"
+   },
+   {
+    "name": "1.5～2.0",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "1.5～2.0"
+   },
+   {
+    "name": "2.0～3.0",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "2.0～3.0"
+   },
+   {
+    "name": "3.0～5.0",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "3.0～5.0"
+   },
+   {
+    "name": "5.0～7.5",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "5.0～7.5"
+   },
+   {
+    "name": "7.5～10.0",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "7.5～10.0"
+   },
+   {
+    "name": "10.0～15.0",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "10.0～15.0"
+   },
+   {
+    "name": "15.0ha以上",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "15.0ha以上"
+   }
+  ]
+ },
+ {
+  "code": "SA1090",
+  "slug": "farm_livestock",
+  "title_en": "Agricultural management entities raising livestock for sale and the number of animals",
+  "title_ja": "農業経営体_家畜等を販売目的で飼養している経営体数と飼養頭羽数",
+  "items": [
+   {
+    "name": "乳用牛_飼養経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "乳用牛_飼養経営体数"
+   },
+   {
+    "name": "乳用牛_飼養頭数",
+    "type": "BIGINT",
+    "unit": "頭",
+    "note": "",
+    "source_name": "乳用牛_飼養頭数"
+   },
+   {
+    "name": "肉用牛_飼養実経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "肉用牛_飼養実経営体数"
+   },
+   {
+    "name": "肉用牛_飼養頭数",
+    "type": "BIGINT",
+    "unit": "頭",
+    "note": "",
+    "source_name": "肉用牛_飼養頭数"
+   },
+   {
+    "name": "肉用牛_肥育中の牛_飼養経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "肉用牛_肥育中の牛_飼養経営体数"
+   },
+   {
+    "name": "肉用牛_肥育中の牛_飼養頭数",
+    "type": "BIGINT",
+    "unit": "頭",
+    "note": "",
+    "source_name": "肉用牛_肥育中の牛_飼養頭数"
+   },
+   {
+    "name": "肉用牛_売る予定の子牛_飼養経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "肉用牛_売る予定の子牛_飼養経営体数"
+   },
+   {
+    "name": "肉用牛_売る予定の子牛_飼養頭数",
+    "type": "BIGINT",
+    "unit": "頭",
+    "note": "",
+    "source_name": "肉用牛_売る予定の子牛_飼養頭数"
+   },
+   {
+    "name": "豚_飼養経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "豚_飼養経営体数"
+   },
+   {
+    "name": "豚_飼養頭数",
+    "type": "BIGINT",
+    "unit": "頭",
+    "note": "",
+    "source_name": "豚_飼養頭数"
+   },
+   {
+    "name": "採卵鶏_飼養経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "採卵鶏_飼養経営体数"
+   },
+   {
+    "name": "採卵鶏_飼養羽数",
+    "type": "BIGINT",
+    "unit": "羽",
+    "note": "",
+    "source_name": "採卵鶏_飼養羽数"
+   },
+   {
+    "name": "ブロイラー_出荷した経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "ブロイラー_出荷した経営体数"
+   },
+   {
+    "name": "ブロイラー_出荷羽数",
+    "type": "BIGINT",
+    "unit": "羽",
+    "note": "",
+    "source_name": "ブロイラー_出荷羽数"
+   }
+  ]
+ },
+ {
+  "code": "SA1107",
+  "slug": "farm_contracted_work_by_sector",
+  "title_en": "Agricultural management entities that took on contracted farm work, by sector",
+  "title_ja": "農業経営体_農作業を受託した経営体の事業部門別経営体数",
+  "items": [
+   {
+    "name": "実経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "実経営体数"
+   },
+   {
+    "name": "耕種部門の作業を受託した経営体数_実経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "耕種部門の作業を受託した経営体数_実経営体数"
+   },
+   {
+    "name": "耕種部門の作業を受託した経営体数_水稲作",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "耕種部門の作業を受託した経営体数_水稲作"
+   },
+   {
+    "name": "耕種部門の作業を受託した経営体数_麦作",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "耕種部門の作業を受託した経営体数_麦作"
+   },
+   {
+    "name": "耕種部門の作業を受託した経営体数_大豆作",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "耕種部門の作業を受託した経営体数_大豆作"
+   },
+   {
+    "name": "耕種部門の作業を受託した経営体数_野菜作",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "耕種部門の作業を受託した経営体数_野菜作"
+   },
+   {
+    "name": "耕種部門の作業を受託した経営体数_果樹作",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "耕種部門の作業を受託した経営体数_果樹作"
+   },
+   {
+    "name": "耕種部門の作業を受託した経営体数_飼料用作物作",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "耕種部門の作業を受託した経営体数_飼料用作物作"
+   },
+   {
+    "name": "耕種部門の作業を受託した経営体数_工芸農作物作",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "耕種部門の作業を受託した経営体数_工芸農作物作"
+   },
+   {
+    "name": "耕種部門の作業を受託した経営体数_その他の作物作",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "耕種部門の作業を受託した経営体数_その他の作物作"
+   },
+   {
+    "name": "畜産部門の作業を受託した経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "畜産部門の作業を受託した経営体数"
+   },
+   {
+    "name": "畜産部門の作業を受託した経営体数_酪農ヘルパー",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "畜産部門の作業を受託した経営体数_酪農ヘルパー"
+   }
+  ]
+ },
+ {
+  "code": "SA1111",
+  "slug": "farm_contracted_rice_work",
+  "title_en": "Agricultural management entities by type of contracted paddy rice work and its area",
+  "title_ja": "農業経営体_水稲作受託作業種類別経営体数と受託作業面積",
+  "items": [
+   {
+    "name": "計_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計_経営体数"
+   },
+   {
+    "name": "計_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "計_面積"
+   },
+   {
+    "name": "全作業_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "全作業_経営体数"
+   },
+   {
+    "name": "全作業_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "全作業_面積"
+   },
+   {
+    "name": "部分作業_実経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "部分作業_実経営体数"
+   },
+   {
+    "name": "部分作業_育苗_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "部分作業_育苗_経営体数"
+   },
+   {
+    "name": "部分作業_育苗_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "部分作業_育苗_面積"
+   },
+   {
+    "name": "部分作業_耕起・代かき_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "部分作業_耕起・代かき_経営体数"
+   },
+   {
+    "name": "部分作業_耕起・代かき_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "部分作業_耕起・代かき_面積"
+   },
+   {
+    "name": "部分作業_田植_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "部分作業_田植_経営体数"
+   },
+   {
+    "name": "部分作業_田植_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "部分作業_田植_面積"
+   },
+   {
+    "name": "部分作業_防除_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "部分作業_防除_経営体数"
+   },
+   {
+    "name": "部分作業_防除_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "部分作業_防除_面積"
+   },
+   {
+    "name": "部分作業_稲刈り・脱穀_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "部分作業_稲刈り・脱穀_経営体数"
+   },
+   {
+    "name": "部分作業_稲刈り・脱穀_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "部分作業_稲刈り・脱穀_面積"
+   },
+   {
+    "name": "部分作業_乾燥・調製_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "部分作業_乾燥・調製_経営体数"
+   },
+   {
+    "name": "部分作業_乾燥・調製_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "部分作業_乾燥・調製_面積"
+   }
+  ]
+ },
+ {
+  "code": "SA1112",
+  "slug": "farm_organic",
+  "title_en": "Agricultural management entities practicing organic farming, by crop, and their planted area",
+  "title_ja": "農業経営体_有機農業に取り組んでいる経営体の取組品目別作付（栽培）経営体数と作付（栽培）面積",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "有機農業に取り組んでいない",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "有機農業に取り組んでいない"
+   },
+   {
+    "name": "有機農業に取り組んでいる_小計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる_小計"
+   },
+   {
+    "name": "有機農業に取り組んでいる_有機JAS認証を受けている",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる_有機JAS認証を受けている"
+   },
+   {
+    "name": "有機農業に取り組んでいる_有機JAS認証を受けていない",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる_有機JAS認証を受けていない"
+   },
+   {
+    "name": "有機農業に取り組んでいる耕地がある_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる耕地がある_経営体数"
+   },
+   {
+    "name": "有機農業に取り組んでいる耕地がある_耕地実面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる耕地がある_耕地実面積"
+   },
+   {
+    "name": "有機農業に取り組んでいる耕地がある_牧草地_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる耕地がある_牧草地_経営体数"
+   },
+   {
+    "name": "有機農業に取り組んでいる耕地がある_牧草地_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる耕地がある_牧草地_面積"
+   },
+   {
+    "name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_経営体数"
+   },
+   {
+    "name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_耕地実面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_耕地実面積"
+   },
+   {
+    "name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_牧草地_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_牧草地_経営体数"
+   },
+   {
+    "name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_牧草地_実面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_牧草地_実面積"
+   },
+   {
+    "name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_経営体数"
+   },
+   {
+    "name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_耕地実面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_耕地実面積"
+   },
+   {
+    "name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_牧草地_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_牧草地_経営体数"
+   },
+   {
+    "name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_牧草地_実面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_牧草地_実面積"
+   },
+   {
+    "name": "有機農業に取り組んでいる_水稲_作付経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる_水稲_作付経営体数"
+   },
+   {
+    "name": "有機農業に取り組んでいる_水稲_作付面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる_水稲_作付面積"
+   },
+   {
+    "name": "有機農業に取り組んでいる_大豆_作付経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる_大豆_作付経営体数"
+   },
+   {
+    "name": "有機農業に取り組んでいる_大豆_作付面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる_大豆_作付面積"
+   },
+   {
+    "name": "有機農業に取り組んでいる_茶_栽培経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる_茶_栽培経営体数"
+   },
+   {
+    "name": "有機農業に取り組んでいる_茶_栽培面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる_茶_栽培面積"
+   },
+   {
+    "name": "有機農業に取り組んでいる_野菜_作付（栽培）経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる_野菜_作付（栽培）経営体数"
+   },
+   {
+    "name": "有機農業に取り組んでいる_野菜_作付（栽培）面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる_野菜_作付（栽培）面積"
+   },
+   {
+    "name": "有機農業に取り組んでいる_果樹_作付経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる_果樹_作付経営体数"
+   },
+   {
+    "name": "有機農業に取り組んでいる_果樹_作付面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる_果樹_作付面積"
+   },
+   {
+    "name": "有機農業に取り組んでいる_その他_作付（栽培）経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる_その他_作付（栽培）経営体数"
+   },
+   {
+    "name": "有機農業に取り組んでいる_その他_作付（栽培）面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "有機農業に取り組んでいる_その他_作付（栽培）面積"
+   }
+  ]
+ },
+ {
+  "code": "SA1113",
+  "slug": "farm_blue_return",
+  "title_en": "Agricultural management entities filing blue tax returns",
+  "title_ja": "農業経営体_青色申告を行っている経営体数",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "青色申告を行っていない",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "青色申告を行っていない"
+   },
+   {
+    "name": "青色申告を行っている_小計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "青色申告を行っている_小計"
+   },
+   {
+    "name": "青色申告を行っている_正規の簿記",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "青色申告を行っている_正規の簿記"
+   },
+   {
+    "name": "青色申告を行っている_簡易簿記",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "青色申告を行っている_簡易簿記"
+   },
+   {
+    "name": "青色申告を行っている_現金主義",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "青色申告を行っている_現金主義"
+   }
+  ]
+ },
+ {
+  "code": "SA1114",
+  "slug": "farm_data_use",
+  "title_en": "Agricultural management entities using data in farming",
+  "title_ja": "農業経営体_データを活用した農業を行っている経営体数",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "データを活用した農業を行っていない",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "データを活用した農業を行っていない"
+   },
+   {
+    "name": "データを活用した農業を行っている_小計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "データを活用した農業を行っている_小計"
+   },
+   {
+    "name": "気象・市況等のデータを見て農業",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年なし",
+    "source_name": "気象・市況等のデータを見て農業"
+   },
+   {
+    "name": "農作業履歴等のデータをパソコン等で記録",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年なし",
+    "source_name": "農作業履歴等のデータをパソコン等で記録"
+   },
+   {
+    "name": "機器・センサーを用いて生育状況等のデータを計測・取得し分析",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年なし",
+    "source_name": "機器・センサーを用いて生育状況等のデータを計測・取得し分析"
+   },
+   {
+    "name": "データ分析を活用した営農上のサービスやサポートを利用",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年なし",
+    "source_name": "データ分析を活用した営農上のサービスやサポートを利用"
+   },
+   {
+    "name": "データを活用した農業を行っている_データを取得して活用",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2025年なし",
+    "source_name": "データを活用した農業を行っている_データを取得して活用"
+   },
+   {
+    "name": "データを活用した農業を行っている_データを取得・記録して活用",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2025年なし",
+    "source_name": "データを活用した農業を行っている_データを取得・記録して活用"
+   },
+   {
+    "name": "データを活用した農業を行っている_データを取得・分析して活用",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2025年なし",
+    "source_name": "データを活用した農業を行っている_データを取得・分析して活用"
+   }
+  ]
+ },
+ {
+  "code": "SA1115",
+  "slug": "farm_entities_by_successor",
+  "title_en": "Agricultural management entities by status of securing a successor",
+  "title_ja": "農業経営体_農業後継者の確保状況別経営体数",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "後継者を確保している_小計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年なし",
+    "source_name": "後継者を確保している_小計"
+   },
+   {
+    "name": "後継者を確保している_親族",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年なし",
+    "source_name": "後継者を確保している_親族"
+   },
+   {
+    "name": "後継者を確保している_親族以外の経営内部の人材",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年なし",
+    "source_name": "後継者を確保している_親族以外の経営内部の人材"
+   },
+   {
+    "name": "後継者を確保している_経営外部の人材",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年なし",
+    "source_name": "後継者を確保している_経営外部の人材"
+   },
+   {
+    "name": "5年以内に後継者に引き継ぐ意向がある_小計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年なし",
+    "source_name": "5年以内に後継者に引き継ぐ意向がある_小計"
+   },
+   {
+    "name": "5年以内に後継者に引き継ぐ意向がある_後継者を確保していない",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年なし",
+    "source_name": "5年以内に後継者に引き継ぐ意向がある_後継者を確保していない"
+   },
+   {
+    "name": "5年以内に後継者に引き継ぐ意向がある_後継者を確保している_小計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "5年以内に後継者に引き継ぐ意向がある_後継者を確保している_小計"
+   },
+   {
+    "name": "5年以内に後継者に引き継ぐ意向がある_後継者を確保している_親族",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "5年以内に後継者に引き継ぐ意向がある_後継者を確保している_親族"
+   },
+   {
+    "name": "5年以内に後継者に引き継ぐ意向がある_後継者を確保している_親族以外の経営内部の人材",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "5年以内に後継者に引き継ぐ意向がある_後継者を確保している_親族以外の経営内部の人材"
+   },
+   {
+    "name": "5年以内に後継者に引き継ぐ意向がある_後継者を確保している_経営外部の人材",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "5年以内に後継者に引き継ぐ意向がある_後継者を確保している_経営外部の人材"
+   },
+   {
+    "name": "5年以内に後継者に引き継ぐ意向がない_小計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "5年以内に後継者に引き継ぐ意向がない_小計"
+   },
+   {
+    "name": "5年以内に後継者に引き継ぐ意向がない_後継者を確保していない",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年なし",
+    "source_name": "5年以内に後継者に引き継ぐ意向がない_後継者を確保していない"
+   },
+   {
+    "name": "5年以内に後継者に引き継ぐ意向がない_後継者を確保している_小計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年なし",
+    "source_name": "5年以内に後継者に引き継ぐ意向がない_後継者を確保している_小計"
+   },
+   {
+    "name": "5年以内に後継者に引き継ぐ意向がない_後継者を確保している_親族",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年なし",
+    "source_name": "5年以内に後継者に引き継ぐ意向がない_後継者を確保している_親族"
+   },
+   {
+    "name": "5年以内に後継者に引き継ぐ意向がない_後継者を確保している_親族以外の経営内部の人材",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年なし",
+    "source_name": "5年以内に後継者に引き継ぐ意向がない_後継者を確保している_親族以外の経営内部の人材"
+   },
+   {
+    "name": "5年以内に後継者に引き継ぐ意向がない_後継者を確保している_経営外部の人材",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年なし",
+    "source_name": "5年以内に後継者に引き継ぐ意向がない_後継者を確保している_経営外部の人材"
+   },
+   {
+    "name": "後継者を確保していない",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "後継者を確保していない"
+   }
+  ]
+ },
+ {
+  "code": "SA1116",
+  "slug": "farm_exports",
+  "title_en": "Agricultural management entities exporting agricultural products",
+  "title_ja": "農業経営体_農産物の輸出を行っている経営体数",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_計"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_販売金額又は数量を把握している_販売金額割合_小計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_販売金額又は数量を把握している_販売金額割合_小計"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_販売金額又は数量を把握している_販売金額割合_１割未満",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_販売金額又は数量を把握している_販売金額割合_１割未満"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_販売金額又は数量を把握している_販売金額割合_１～２",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_販売金額又は数量を把握している_販売金額割合_１～２"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_販売金額又は数量を把握している_販売金額割合_２～３",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_販売金額又は数量を把握している_販売金額割合_２～３"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_販売金額又は数量を把握している_販売金額割合_３～４",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_販売金額又は数量を把握している_販売金額割合_３～４"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_販売金額又は数量を把握している_販売金額割合_４～５",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_販売金額又は数量を把握している_販売金額割合_４～５"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_販売金額又は数量を把握している_販売金額割合_５～６",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_販売金額又は数量を把握している_販売金額割合_５～６"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_販売金額又は数量を把握している_販売金額割合_６～８",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_販売金額又は数量を把握している_販売金額割合_６～８"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_販売金額又は数量を把握している_販売金額割合_８割以上",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_販売金額又は数量を把握している_販売金額割合_８割以上"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_販売金額も数量も把握していない",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_販売金額も数量も把握していない"
+   },
+   {
+    "name": "海外向けに出荷していない",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷していない"
+   }
+  ]
+ },
+ {
+  "code": "SA1117",
+  "slug": "farm_processed_exports",
+  "title_en": "Agricultural management entities exporting processed products of agriculture-related businesses",
+  "title_ja": "農業生産関連事業の加工品等の輸出を行っている経営体数",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_計"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_売上金額又は数量を把握している_売上金額割合_小計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_売上金額又は数量を把握している_売上金額割合_小計"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_売上金額又は数量を把握している_売上金額割合_１割未満",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_売上金額又は数量を把握している_売上金額割合_１割未満"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_売上金額又は数量を把握している_売上金額割合_１～２",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_売上金額又は数量を把握している_売上金額割合_１～２"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_売上金額又は数量を把握している_売上金額割合_２～３",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_売上金額又は数量を把握している_売上金額割合_２～３"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_売上金額又は数量を把握している_売上金額割合_３～４",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_売上金額又は数量を把握している_売上金額割合_３～４"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_売上金額又は数量を把握している_売上金額割合_４～５",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_売上金額又は数量を把握している_売上金額割合_４～５"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_売上金額又は数量を把握している_売上金額割合_５～６",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_売上金額又は数量を把握している_売上金額割合_５～６"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_売上金額又は数量を把握している_売上金額割合_６～８",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_売上金額又は数量を把握している_売上金額割合_６～８"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_売上金額又は数量を把握している_売上金額割合_８割以上",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_売上金額又は数量を把握している_売上金額割合_８割以上"
+   },
+   {
+    "name": "海外向けに出荷（輸出）している_売上金額も数量も把握していない",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷（輸出）している_売上金額も数量も把握していない"
+   },
+   {
+    "name": "海外向けに出荷していない",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "海外向けに出荷していない"
+   }
+  ]
+ },
+ {
+  "code": "SA4001",
+  "slug": "individual_entities_by_income_dependence",
+  "title_en": "Individual management entities by dependence on agricultural income",
+  "title_ja": "個人経営体_農業所得依存度別経営体数（旧主副業別経営体数）",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "農業所得主経営体_小計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年なし",
+    "source_name": "農業所得主経営体_小計"
+   },
+   {
+    "name": "農業所得主経営体_主業経営体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "農業所得主経営体_主業経営体"
+   },
+   {
+    "name": "農業所得主経営体_主業経営体_65歳未満の農業専従者がいる",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "農業所得主経営体_主業経営体_65歳未満の農業専従者がいる"
+   },
+   {
+    "name": "農業所得主経営体_主業経営体以外",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年なし",
+    "source_name": "農業所得主経営体_主業経営体以外"
+   },
+   {
+    "name": "農外所得主経営体_小計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年なし",
+    "source_name": "農外所得主経営体_小計"
+   },
+   {
+    "name": "農外所得主経営体_準主業経営体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "農外所得主経営体_準主業経営体"
+   },
+   {
+    "name": "農外所得主経営体_準主業経営体_65歳未満の農業専従者がいる",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "農外所得主経営体_準主業経営体_65歳未満の農業専従者がいる"
+   },
+   {
+    "name": "農外所得主経営体_準主業経営体以外",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2020年なし",
+    "source_name": "農外所得主経営体_準主業経営体以外"
+   },
+   {
+    "name": "副業的経営体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "副業的経営体"
+   }
+  ]
+ },
+ {
+  "code": "SA4002",
+  "slug": "individual_workers_by_age",
+  "title_en": "Farm workers of individual management entities by age group",
+  "title_ja": "個人経営体_年齢階層別の農業従事者数",
+  "items": [
+   {
+    "name": "男女_計",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_計"
+   },
+   {
+    "name": "男女_15～19歳",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_15～19歳"
+   },
+   {
+    "name": "男女_20～24",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_20～24"
+   },
+   {
+    "name": "男女_25～29",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_25～29"
+   },
+   {
+    "name": "男女_30～34",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_30～34"
+   },
+   {
+    "name": "男女_35～39",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_35～39"
+   },
+   {
+    "name": "男女_40～44",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_40～44"
+   },
+   {
+    "name": "男女_45～49",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_45～49"
+   },
+   {
+    "name": "男女_50～54",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_50～54"
+   },
+   {
+    "name": "男女_55～59",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_55～59"
+   },
+   {
+    "name": "男女_60～64",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_60～64"
+   },
+   {
+    "name": "男女_65～69",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_65～69"
+   },
+   {
+    "name": "男女_70～74",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_70～74"
+   },
+   {
+    "name": "男女_75～79",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_75～79"
+   },
+   {
+    "name": "男女_80～84",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_80～84"
+   },
+   {
+    "name": "男女_85歳以上",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_85歳以上"
+   },
+   {
+    "name": "男_計",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_計"
+   },
+   {
+    "name": "男_15～19歳",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_15～19歳"
+   },
+   {
+    "name": "男_20～24",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_20～24"
+   },
+   {
+    "name": "男_25～29",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_25～29"
+   },
+   {
+    "name": "男_30～34",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_30～34"
+   },
+   {
+    "name": "男_35～39",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_35～39"
+   },
+   {
+    "name": "男_40～44",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_40～44"
+   },
+   {
+    "name": "男_45～49",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_45～49"
+   },
+   {
+    "name": "男_50～54",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_50～54"
+   },
+   {
+    "name": "男_55～59",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_55～59"
+   },
+   {
+    "name": "男_60～64",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_60～64"
+   },
+   {
+    "name": "男_65～69",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_65～69"
+   },
+   {
+    "name": "男_70～74",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_70～74"
+   },
+   {
+    "name": "男_75～79",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_75～79"
+   },
+   {
+    "name": "男_80～84",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_80～84"
+   },
+   {
+    "name": "男_85歳以上",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_85歳以上"
+   },
+   {
+    "name": "女_計",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_計"
+   },
+   {
+    "name": "女_15～19歳",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_15～19歳"
+   },
+   {
+    "name": "女_20～24",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_20～24"
+   },
+   {
+    "name": "女_25～29",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_25～29"
+   },
+   {
+    "name": "女_30～34",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_30～34"
+   },
+   {
+    "name": "女_35～39",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_35～39"
+   },
+   {
+    "name": "女_40～44",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_40～44"
+   },
+   {
+    "name": "女_45～49",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_45～49"
+   },
+   {
+    "name": "女_50～54",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_50～54"
+   },
+   {
+    "name": "女_55～59",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_55～59"
+   },
+   {
+    "name": "女_60～64",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_60～64"
+   },
+   {
+    "name": "女_65～69",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_65～69"
+   },
+   {
+    "name": "女_70～74",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_70～74"
+   },
+   {
+    "name": "女_75～79",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_75～79"
+   },
+   {
+    "name": "女_80～84",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_80～84"
+   },
+   {
+    "name": "女_85歳以上",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_85歳以上"
+   }
+  ]
+ },
+ {
+  "code": "SA4003",
+  "slug": "individual_core_workers_by_age",
+  "title_en": "Core farm workers of individual management entities by age group",
+  "title_ja": "個人経営体_年齢階層別の基幹的農業従事者数",
+  "items": [
+   {
+    "name": "男女_計",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_計"
+   },
+   {
+    "name": "男女_15～19歳",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_15～19歳"
+   },
+   {
+    "name": "男女_20～24",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_20～24"
+   },
+   {
+    "name": "男女_25～29",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_25～29"
+   },
+   {
+    "name": "男女_30～34",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_30～34"
+   },
+   {
+    "name": "男女_35～39",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_35～39"
+   },
+   {
+    "name": "男女_40～44",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_40～44"
+   },
+   {
+    "name": "男女_45～49",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_45～49"
+   },
+   {
+    "name": "男女_50～54",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_50～54"
+   },
+   {
+    "name": "男女_55～59",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_55～59"
+   },
+   {
+    "name": "男女_60～64",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_60～64"
+   },
+   {
+    "name": "男女_65～69",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_65～69"
+   },
+   {
+    "name": "男女_70～74",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_70～74"
+   },
+   {
+    "name": "男女_75～79",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_75～79"
+   },
+   {
+    "name": "男女_80～84",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_80～84"
+   },
+   {
+    "name": "男女_85歳以上",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_85歳以上"
+   },
+   {
+    "name": "男_計",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_計"
+   },
+   {
+    "name": "男_15～19歳",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_15～19歳"
+   },
+   {
+    "name": "男_20～24",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_20～24"
+   },
+   {
+    "name": "男_25～29",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_25～29"
+   },
+   {
+    "name": "男_30～34",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_30～34"
+   },
+   {
+    "name": "男_35～39",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_35～39"
+   },
+   {
+    "name": "男_40～44",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_40～44"
+   },
+   {
+    "name": "男_45～49",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_45～49"
+   },
+   {
+    "name": "男_50～54",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_50～54"
+   },
+   {
+    "name": "男_55～59",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_55～59"
+   },
+   {
+    "name": "男_60～64",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_60～64"
+   },
+   {
+    "name": "男_65～69",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_65～69"
+   },
+   {
+    "name": "男_70～74",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_70～74"
+   },
+   {
+    "name": "男_75～79",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_75～79"
+   },
+   {
+    "name": "男_80～84",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_80～84"
+   },
+   {
+    "name": "男_85歳以上",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_85歳以上"
+   },
+   {
+    "name": "女_計",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_計"
+   },
+   {
+    "name": "女_15～19歳",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_15～19歳"
+   },
+   {
+    "name": "女_20～24",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_20～24"
+   },
+   {
+    "name": "女_25～29",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_25～29"
+   },
+   {
+    "name": "女_30～34",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_30～34"
+   },
+   {
+    "name": "女_35～39",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_35～39"
+   },
+   {
+    "name": "女_40～44",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_40～44"
+   },
+   {
+    "name": "女_45～49",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_45～49"
+   },
+   {
+    "name": "女_50～54",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_50～54"
+   },
+   {
+    "name": "女_55～59",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_55～59"
+   },
+   {
+    "name": "女_60～64",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_60～64"
+   },
+   {
+    "name": "女_65～69",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_65～69"
+   },
+   {
+    "name": "女_70～74",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_70～74"
+   },
+   {
+    "name": "女_75～79",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_75～79"
+   },
+   {
+    "name": "女_80～84",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_80～84"
+   },
+   {
+    "name": "女_85歳以上",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_85歳以上"
+   }
+  ]
+ },
+ {
+  "code": "SA4004",
+  "slug": "individual_average_age",
+  "title_en": "Average age in individual management entities",
+  "title_ja": "個人経営体_平均年齢",
+  "items": [
+   {
+    "name": "農業従事者_男女計の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "農業従事者_男女計の平均年齢"
+   },
+   {
+    "name": "農業従事者_男の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "農業従事者_男の平均年齢"
+   },
+   {
+    "name": "農業従事者_女の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "農業従事者_女の平均年齢"
+   },
+   {
+    "name": "基幹的農業従事者_男女計の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "基幹的農業従事者_男女計の平均年齢"
+   },
+   {
+    "name": "基幹的農業従事者_男の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "基幹的農業従事者_男の平均年齢"
+   },
+   {
+    "name": "基幹的農業従事者_女の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "基幹的農業従事者_女の平均年齢"
+   },
+   {
+    "name": "自営農業従事日数が150日以上の人_男女計の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "自営農業従事日数が150日以上の人_男女計の平均年齢"
+   },
+   {
+    "name": "自営農業従事日数が150日以上の人_男の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "自営農業従事日数が150日以上の人_男の平均年齢"
+   },
+   {
+    "name": "自営農業従事日数が150日以上の人_女の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "自営農業従事日数が150日以上の人_女の平均年齢"
+   }
+  ]
+ },
+ {
+  "code": "SA4005",
+  "slug": "individual_regular_employees",
+  "title_en": "Regular employees of individual management entities",
+  "title_ja": "個人経営体_常雇",
+  "items": [
+   {
+    "name": "計_雇い入れた実経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計_雇い入れた実経営体数"
+   },
+   {
+    "name": "計_実人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "計_実人数"
+   },
+   {
+    "name": "計_延べ人日",
+    "type": "BIGINT",
+    "unit": "人日",
+    "note": "",
+    "source_name": "計_延べ人日"
+   },
+   {
+    "name": "男_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_経営体数"
+   },
+   {
+    "name": "男_実人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_実人数"
+   },
+   {
+    "name": "男_延べ人日",
+    "type": "BIGINT",
+    "unit": "人日",
+    "note": "",
+    "source_name": "男_延べ人日"
+   },
+   {
+    "name": "女_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_経営体数"
+   },
+   {
+    "name": "女_実人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_実人数"
+   },
+   {
+    "name": "女_延べ人日",
+    "type": "BIGINT",
+    "unit": "人日",
+    "note": "",
+    "source_name": "女_延べ人日"
+   }
+  ]
+ },
+ {
+  "code": "SA4006",
+  "slug": "individual_temporary_employees",
+  "title_en": "Temporary employees of individual management entities",
+  "title_ja": "個人経営体_臨時雇",
+  "items": [
+   {
+    "name": "計_雇い入れた実経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計_雇い入れた実経営体数"
+   },
+   {
+    "name": "計_実人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "計_実人数"
+   },
+   {
+    "name": "計_延べ人日",
+    "type": "BIGINT",
+    "unit": "人日",
+    "note": "",
+    "source_name": "計_延べ人日"
+   },
+   {
+    "name": "男_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_経営体数"
+   },
+   {
+    "name": "男_実人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_実人数"
+   },
+   {
+    "name": "男_延べ人日",
+    "type": "BIGINT",
+    "unit": "人日",
+    "note": "",
+    "source_name": "男_延べ人日"
+   },
+   {
+    "name": "女_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_経営体数"
+   },
+   {
+    "name": "女_実人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_実人数"
+   },
+   {
+    "name": "女_延べ人日",
+    "type": "BIGINT",
+    "unit": "人日",
+    "note": "",
+    "source_name": "女_延べ人日"
+   }
+  ]
+ },
+ {
+  "code": "SA6001",
+  "slug": "organization_officers",
+  "title_en": "Officers and members of organized management entities",
+  "title_ja": "団体経営体_役員・構成員（経営主を含む）の状況",
+  "items": [
+   {
+    "name": "計_実経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計_実経営体数"
+   },
+   {
+    "name": "計_人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "計_人数"
+   },
+   {
+    "name": "男_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_経営体数"
+   },
+   {
+    "name": "男_人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_人数"
+   },
+   {
+    "name": "女_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_経営体数"
+   },
+   {
+    "name": "女_人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_人数"
+   }
+  ]
+ },
+ {
+  "code": "SA6002",
+  "slug": "organization_regular_employees",
+  "title_en": "Regular employees of organized management entities",
+  "title_ja": "団体経営体_常雇",
+  "items": [
+   {
+    "name": "計_雇い入れた実経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計_雇い入れた実経営体数"
+   },
+   {
+    "name": "計_実人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "計_実人数"
+   },
+   {
+    "name": "計_延べ人日",
+    "type": "BIGINT",
+    "unit": "人日",
+    "note": "",
+    "source_name": "計_延べ人日"
+   },
+   {
+    "name": "男_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_経営体数"
+   },
+   {
+    "name": "男_実人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_実人数"
+   },
+   {
+    "name": "男_延べ人日",
+    "type": "BIGINT",
+    "unit": "人日",
+    "note": "",
+    "source_name": "男_延べ人日"
+   },
+   {
+    "name": "女_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_経営体数"
+   },
+   {
+    "name": "女_実人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_実人数"
+   },
+   {
+    "name": "女_延べ人日",
+    "type": "BIGINT",
+    "unit": "人日",
+    "note": "",
+    "source_name": "女_延べ人日"
+   }
+  ]
+ },
+ {
+  "code": "SA6003",
+  "slug": "organization_temporary_employees",
+  "title_en": "Temporary employees of organized management entities",
+  "title_ja": "団体経営体_臨時雇",
+  "items": [
+   {
+    "name": "計_雇い入れた実経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計_雇い入れた実経営体数"
+   },
+   {
+    "name": "計_実人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "計_実人数"
+   },
+   {
+    "name": "計_延べ人日",
+    "type": "BIGINT",
+    "unit": "人日",
+    "note": "",
+    "source_name": "計_延べ人日"
+   },
+   {
+    "name": "男_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "男_経営体数"
+   },
+   {
+    "name": "男_実人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_実人数"
+   },
+   {
+    "name": "男_延べ人日",
+    "type": "BIGINT",
+    "unit": "人日",
+    "note": "",
+    "source_name": "男_延べ人日"
+   },
+   {
+    "name": "女_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "女_経営体数"
+   },
+   {
+    "name": "女_実人数",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_実人数"
+   },
+   {
+    "name": "女_延べ人日",
+    "type": "BIGINT",
+    "unit": "人日",
+    "note": "",
+    "source_name": "女_延べ人日"
+   }
+  ]
+ },
+ {
+  "code": "SA3025",
+  "slug": "commercial_farms_by_cultivated_area",
+  "title_en": "Commercial farm households by size of cultivated land",
+  "title_ja": "販売農家_経営耕地面積規模別農家数",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "経営耕地なし",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "経営耕地なし"
+   },
+   {
+    "name": "0.3ha未満",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "0.3ha未満"
+   },
+   {
+    "name": "0.3～0.5",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "0.3～0.5"
+   },
+   {
+    "name": "0.5～1.0",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "0.5～1.0"
+   },
+   {
+    "name": "1.0～1.5",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "1.0～1.5"
+   },
+   {
+    "name": "1.5～2.0",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "1.5～2.0"
+   },
+   {
+    "name": "2.0～3.0",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "2.0～3.0"
+   },
+   {
+    "name": "3.0～5.0",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "3.0～5.0"
+   },
+   {
+    "name": "5.0～10.0",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "5.0～10.0"
+   },
+   {
+    "name": "10.0～20.0",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "10.0～20.0"
+   },
+   {
+    "name": "20.0～30.0",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "20.0～30.0"
+   },
+   {
+    "name": "30.0～50.0",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "30.0～50.0"
+   },
+   {
+    "name": "50.0～100.0",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "50.0～100.0"
+   },
+   {
+    "name": "100ha以上",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "100ha以上"
+   }
+  ]
+ },
+ {
+  "code": "SA3026",
+  "slug": "commercial_farms_cultivated_area_by_size",
+  "title_en": "Cultivated land area by size of cultivated land of commercial farm households",
+  "title_ja": "販売農家_経営耕地面積規模別面積",
+  "items": [
+   {
+    "name": "計",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "0.3ha",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "0.3ha"
+   },
+   {
+    "name": "0.3～0.5",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "0.3～0.5"
+   },
+   {
+    "name": "0.5～1.0",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "0.5～1.0"
+   },
+   {
+    "name": "1.0～1.5",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "1.0～1.5"
+   },
+   {
+    "name": "1.5～2.0",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "1.5～2.0"
+   },
+   {
+    "name": "2.0～3.0",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "2.0～3.0"
+   },
+   {
+    "name": "3.0～5.0",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "3.0～5.0"
+   },
+   {
+    "name": "5.0～10.0",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "5.0～10.0"
+   },
+   {
+    "name": "10.0～20.0",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "10.0～20.0"
+   },
+   {
+    "name": "20.0～30.0",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "20.0～30.0"
+   },
+   {
+    "name": "30.0～50.0",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "30.0～50.0"
+   },
+   {
+    "name": "50.0～100.0",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "50.0～100.0"
+   },
+   {
+    "name": "100ha以上",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "100ha以上"
+   }
+  ]
+ },
+ {
+  "code": "SA3043",
+  "slug": "commercial_farms_abandoned_land",
+  "title_en": "Commercial farm households with abandoned cultivated land and its area",
+  "title_ja": "販売農家_耕作放棄地のある農家数と耕作放棄地面積",
+  "items": [
+   {
+    "name": "計_実農家数",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "計_実農家数"
+   },
+   {
+    "name": "計_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "計_面積"
+   },
+   {
+    "name": "田_農家数",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "田_農家数"
+   },
+   {
+    "name": "田_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "田_面積"
+   },
+   {
+    "name": "畑（樹園地を除く）_農家数",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "畑（樹園地を除く）_農家数"
+   },
+   {
+    "name": "畑（樹園地を除く）_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "畑（樹園地を除く）_面積"
+   },
+   {
+    "name": "樹園地_農家数",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "樹園地_農家数"
+   },
+   {
+    "name": "樹園地_面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "樹園地_面積"
+   }
+  ]
+ },
+ {
+  "code": "SA3114",
+  "slug": "commercial_farms_by_main_side_job",
+  "title_en": "Commercial farm households by main or side business",
+  "title_ja": "販売農家_主副業別農家数",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "主業農家",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "主業農家"
+   },
+   {
+    "name": "主業農家_65歳未満の農業専従者がいる",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "主業農家_65歳未満の農業専従者がいる"
+   },
+   {
+    "name": "準主業農家",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "準主業農家"
+   },
+   {
+    "name": "準主業農家_65歳未満の農業専従者がいる",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "準主業農家_65歳未満の農業専従者がいる"
+   },
+   {
+    "name": "副業的農家",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "副業的農家"
+   }
+  ]
+ },
+ {
+  "code": "SA3115",
+  "slug": "commercial_farms_by_full_part_time",
+  "title_en": "Commercial farm households by full-time or part-time farming",
+  "title_ja": "販売農家_専兼業別農家数",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "専業農家",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "専業農家"
+   },
+   {
+    "name": "専業農家_男子生産年齢人口がいる",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "専業農家_男子生産年齢人口がいる"
+   },
+   {
+    "name": "専業農家_女子生産年齢人口がいる",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "専業農家_女子生産年齢人口がいる"
+   },
+   {
+    "name": "兼業農家",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "兼業農家"
+   },
+   {
+    "name": "第１種兼業農家",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "第１種兼業農家"
+   },
+   {
+    "name": "第２種兼業農家",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "第２種兼業農家"
+   }
+  ]
+ },
+ {
+  "code": "SA3119",
+  "slug": "commercial_farms_by_successor",
+  "title_en": "Commercial farm households by presence of a successor",
+  "title_ja": "販売農家_後継者の有無別農家数",
+  "items": [
+   {
+    "name": "合計",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "合計"
+   },
+   {
+    "name": "同居後継者がいる_計",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "同居後継者がいる_計"
+   },
+   {
+    "name": "男の同居後継者の自営農業従事日数別_小計",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "男の同居後継者の自営農業従事日数別_小計"
+   },
+   {
+    "name": "男の同居後継者の自営農業従事日数別_従事しなかった",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "男の同居後継者の自営農業従事日数別_従事しなかった"
+   },
+   {
+    "name": "男の同居後継者の自営農業従事日数別_1～29日",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "男の同居後継者の自営農業従事日数別_1～29日"
+   },
+   {
+    "name": "男の同居後継者の自営農業従事日数別_30～59",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "男の同居後継者の自営農業従事日数別_30～59"
+   },
+   {
+    "name": "男の同居後継者の自営農業従事日数別_60～99",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "男の同居後継者の自営農業従事日数別_60～99"
+   },
+   {
+    "name": "男の同居後継者の自営農業従事日数別_100～149",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "男の同居後継者の自営農業従事日数別_100～149"
+   },
+   {
+    "name": "男の同居後継者の自営農業従事日数別_150～199",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "男の同居後継者の自営農業従事日数別_150～199"
+   },
+   {
+    "name": "男の同居後継者の自営農業従事日数別_200～249",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "男の同居後継者の自営農業従事日数別_200～249"
+   },
+   {
+    "name": "男の同居後継者の自営農業従事日数別_250日以上",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "男の同居後継者の自営農業従事日数別_250日以上"
+   },
+   {
+    "name": "女の同居後継者の自営農業従事日数別_小計",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "女の同居後継者の自営農業従事日数別_小計"
+   },
+   {
+    "name": "女の同居後継者の自営農業従事日数別_従事しなかった",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "女の同居後継者の自営農業従事日数別_従事しなかった"
+   },
+   {
+    "name": "女の同居後継者の自営農業従事日数別_1～29日",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "女の同居後継者の自営農業従事日数別_1～29日"
+   },
+   {
+    "name": "女の同居後継者の自営農業従事日数別_30～59",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "女の同居後継者の自営農業従事日数別_30～59"
+   },
+   {
+    "name": "女の同居後継者の自営農業従事日数別_60～99",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "女の同居後継者の自営農業従事日数別_60～99"
+   },
+   {
+    "name": "女の同居後継者の自営農業従事日数別_100～149",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "女の同居後継者の自営農業従事日数別_100～149"
+   },
+   {
+    "name": "女の同居後継者の自営農業従事日数別_150～199",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "女の同居後継者の自営農業従事日数別_150～199"
+   },
+   {
+    "name": "女の同居後継者の自営農業従事日数別_200～249",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "女の同居後継者の自営農業従事日数別_200～249"
+   },
+   {
+    "name": "女の同居後継者の自営農業従事日数別_250日以上",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "女の同居後継者の自営農業従事日数別_250日以上"
+   },
+   {
+    "name": "同居後継者がいない_他出農業後継者がいる",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "同居後継者がいない_他出農業後継者がいる"
+   },
+   {
+    "name": "同居後継者がいない_他出農業後継者がいない",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "同居後継者がいない_他出農業後継者がいない"
+   }
+  ]
+ },
+ {
+  "code": "SA3120",
+  "slug": "commercial_farms_cultivated_area_by_successor",
+  "title_en": "Cultivated land area of commercial farm households by presence of a successor",
+  "title_ja": "販売農家_後継者の有無別経営耕地面積",
+  "items": [
+   {
+    "name": "合計",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "合計"
+   },
+   {
+    "name": "同居後継者がいる_計",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "同居後継者がいる_計"
+   },
+   {
+    "name": "男の同居後継者の自営農業従事日数別_小計",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "男の同居後継者の自営農業従事日数別_小計"
+   },
+   {
+    "name": "男の同居後継者の自営農業従事日数別_従事しなかった",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "男の同居後継者の自営農業従事日数別_従事しなかった"
+   },
+   {
+    "name": "男の同居後継者の自営農業従事日数別_1～29日",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "男の同居後継者の自営農業従事日数別_1～29日"
+   },
+   {
+    "name": "男の同居後継者の自営農業従事日数別_30～59",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "男の同居後継者の自営農業従事日数別_30～59"
+   },
+   {
+    "name": "男の同居後継者の自営農業従事日数別_60～99",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "男の同居後継者の自営農業従事日数別_60～99"
+   },
+   {
+    "name": "男の同居後継者の自営農業従事日数別_100～149",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "男の同居後継者の自営農業従事日数別_100～149"
+   },
+   {
+    "name": "男の同居後継者の自営農業従事日数別_150～199",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "男の同居後継者の自営農業従事日数別_150～199"
+   },
+   {
+    "name": "男の同居後継者の自営農業従事日数別_200～249",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "男の同居後継者の自営農業従事日数別_200～249"
+   },
+   {
+    "name": "男の同居後継者の自営農業従事日数別_250日以上",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "男の同居後継者の自営農業従事日数別_250日以上"
+   },
+   {
+    "name": "女の同居後継者の自営農業従事日数別_小計",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "女の同居後継者の自営農業従事日数別_小計"
+   },
+   {
+    "name": "女の同居後継者の自営農業従事日数別_従事しなかった",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "女の同居後継者の自営農業従事日数別_従事しなかった"
+   },
+   {
+    "name": "女の同居後継者の自営農業従事日数別_1～29日",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "女の同居後継者の自営農業従事日数別_1～29日"
+   },
+   {
+    "name": "女の同居後継者の自営農業従事日数別_30～59",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "女の同居後継者の自営農業従事日数別_30～59"
+   },
+   {
+    "name": "女の同居後継者の自営農業従事日数別_60～99",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "女の同居後継者の自営農業従事日数別_60～99"
+   },
+   {
+    "name": "女の同居後継者の自営農業従事日数別_100～149",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "女の同居後継者の自営農業従事日数別_100～149"
+   },
+   {
+    "name": "女の同居後継者の自営農業従事日数別_150～199",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "女の同居後継者の自営農業従事日数別_150～199"
+   },
+   {
+    "name": "女の同居後継者の自営農業従事日数別_200～249",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "女の同居後継者の自営農業従事日数別_200～249"
+   },
+   {
+    "name": "女の同居後継者の自営農業従事日数別_250日以上",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "女の同居後継者の自営農業従事日数別_250日以上"
+   },
+   {
+    "name": "同居後継者がいない_他出農業後継者がいる",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "同居後継者がいない_他出農業後継者がいる"
+   },
+   {
+    "name": "同居後継者がいない_他出農業後継者がいない",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "同居後継者がいない_他出農業後継者がいない"
+   }
+  ]
+ },
+ {
+  "code": "SA3131",
+  "slug": "commercial_farms_workers_by_age",
+  "title_en": "Farm workers of commercial farm households by age group",
+  "title_ja": "販売農家_年齢階層別の農業従事者数",
+  "items": [
+   {
+    "name": "男女_計",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_計"
+   },
+   {
+    "name": "男女_15～19歳",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_15～19歳"
+   },
+   {
+    "name": "男女_20～24",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_20～24"
+   },
+   {
+    "name": "男女_25～29",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_25～29"
+   },
+   {
+    "name": "男女_30～34",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_30～34"
+   },
+   {
+    "name": "男女_35～39",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_35～39"
+   },
+   {
+    "name": "男女_40～44",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_40～44"
+   },
+   {
+    "name": "男女_45～49",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_45～49"
+   },
+   {
+    "name": "男女_50～54",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_50～54"
+   },
+   {
+    "name": "男女_55～59",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_55～59"
+   },
+   {
+    "name": "男女_60～64",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_60～64"
+   },
+   {
+    "name": "男女_65～69",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_65～69"
+   },
+   {
+    "name": "男女_70～74",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_70～74"
+   },
+   {
+    "name": "男女_75～79",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は75歳以上",
+    "source_name": "男女_75～79"
+   },
+   {
+    "name": "男女_80～84",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は区分なし",
+    "source_name": "男女_80～84"
+   },
+   {
+    "name": "男女_85歳以上",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は区分なし",
+    "source_name": "男女_85歳以上"
+   },
+   {
+    "name": "男_計",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_計"
+   },
+   {
+    "name": "男_15～19歳",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_15～19歳"
+   },
+   {
+    "name": "男_20～24",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_20～24"
+   },
+   {
+    "name": "男_25～29",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_25～29"
+   },
+   {
+    "name": "男_30～34",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_30～34"
+   },
+   {
+    "name": "男_35～39",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_35～39"
+   },
+   {
+    "name": "男_40～44",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_40～44"
+   },
+   {
+    "name": "男_45～49",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_45～49"
+   },
+   {
+    "name": "男_50～54",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_50～54"
+   },
+   {
+    "name": "男_55～59",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_55～59"
+   },
+   {
+    "name": "男_60～64",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_60～64"
+   },
+   {
+    "name": "男_65～69",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_65～69"
+   },
+   {
+    "name": "男_70～74",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_70～74"
+   },
+   {
+    "name": "男_75～79",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は75歳以上",
+    "source_name": "男_75～79"
+   },
+   {
+    "name": "男_80～84",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は区分なし",
+    "source_name": "男_80～84"
+   },
+   {
+    "name": "男_85歳以上",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は区分なし",
+    "source_name": "男_85歳以上"
+   },
+   {
+    "name": "女_計",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_計"
+   },
+   {
+    "name": "女_15～19歳",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_15～19歳"
+   },
+   {
+    "name": "女_20～24",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_20～24"
+   },
+   {
+    "name": "女_25～29",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_25～29"
+   },
+   {
+    "name": "女_30～34",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_30～34"
+   },
+   {
+    "name": "女_35～39",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_35～39"
+   },
+   {
+    "name": "女_40～44",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_40～44"
+   },
+   {
+    "name": "女_45～49",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_45～49"
+   },
+   {
+    "name": "女_50～54",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_50～54"
+   },
+   {
+    "name": "女_55～59",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_55～59"
+   },
+   {
+    "name": "女_60～64",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_60～64"
+   },
+   {
+    "name": "女_65～69",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_65～69"
+   },
+   {
+    "name": "女_70～74",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_70～74"
+   },
+   {
+    "name": "女_75～79",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は75歳以上",
+    "source_name": "女_75～79"
+   },
+   {
+    "name": "女_80～84",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は区分なし",
+    "source_name": "女_80～84"
+   },
+   {
+    "name": "女_85歳以上",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は区分なし",
+    "source_name": "女_85歳以上"
+   }
+  ]
+ },
+ {
+  "code": "SA3133",
+  "slug": "commercial_farms_farming_population_by_age",
+  "title_en": "Farming population of commercial farm households by age group",
+  "title_ja": "販売農家_年齢階層別の農業就業人口",
+  "items": [
+   {
+    "name": "男女_計",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_計"
+   },
+   {
+    "name": "男女_15～19歳",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_15～19歳"
+   },
+   {
+    "name": "男女_20～24",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_20～24"
+   },
+   {
+    "name": "男女_25～29",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_25～29"
+   },
+   {
+    "name": "男女_30～34",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_30～34"
+   },
+   {
+    "name": "男女_35～39",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_35～39"
+   },
+   {
+    "name": "男女_40～44",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_40～44"
+   },
+   {
+    "name": "男女_45～49",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_45～49"
+   },
+   {
+    "name": "男女_50～54",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_50～54"
+   },
+   {
+    "name": "男女_55～59",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_55～59"
+   },
+   {
+    "name": "男女_60～64",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_60～64"
+   },
+   {
+    "name": "男女_65～69",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_65～69"
+   },
+   {
+    "name": "男女_70～74",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_70～74"
+   },
+   {
+    "name": "男女_75～79",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は75歳以上",
+    "source_name": "男女_75～79"
+   },
+   {
+    "name": "男女_80～84",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は区分なし",
+    "source_name": "男女_80～84"
+   },
+   {
+    "name": "男女_85歳以上",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は区分なし",
+    "source_name": "男女_85歳以上"
+   },
+   {
+    "name": "男_計",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_計"
+   },
+   {
+    "name": "男_15～19歳",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_15～19歳"
+   },
+   {
+    "name": "男_20～24",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_20～24"
+   },
+   {
+    "name": "男_25～29",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_25～29"
+   },
+   {
+    "name": "男_30～34",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_30～34"
+   },
+   {
+    "name": "男_35～39",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_35～39"
+   },
+   {
+    "name": "男_40～44",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_40～44"
+   },
+   {
+    "name": "男_45～49",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_45～49"
+   },
+   {
+    "name": "男_50～54",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_50～54"
+   },
+   {
+    "name": "男_55～59",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_55～59"
+   },
+   {
+    "name": "男_60～64",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_60～64"
+   },
+   {
+    "name": "男_65～69",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_65～69"
+   },
+   {
+    "name": "男_70～74",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_70～74"
+   },
+   {
+    "name": "男_75～79",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は75歳以上",
+    "source_name": "男_75～79"
+   },
+   {
+    "name": "男_80～84",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は区分なし",
+    "source_name": "男_80～84"
+   },
+   {
+    "name": "男_85歳以上",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は区分なし",
+    "source_name": "男_85歳以上"
+   },
+   {
+    "name": "女_計",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_計"
+   },
+   {
+    "name": "女_15～19歳",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_15～19歳"
+   },
+   {
+    "name": "女_20～24",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_20～24"
+   },
+   {
+    "name": "女_25～29",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_25～29"
+   },
+   {
+    "name": "女_30～34",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_30～34"
+   },
+   {
+    "name": "女_35～39",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_35～39"
+   },
+   {
+    "name": "女_40～44",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_40～44"
+   },
+   {
+    "name": "女_45～49",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_45～49"
+   },
+   {
+    "name": "女_50～54",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_50～54"
+   },
+   {
+    "name": "女_55～59",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_55～59"
+   },
+   {
+    "name": "女_60～64",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_60～64"
+   },
+   {
+    "name": "女_65～69",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_65～69"
+   },
+   {
+    "name": "女_70～74",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_70～74"
+   },
+   {
+    "name": "女_75～79",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は75歳以上",
+    "source_name": "女_75～79"
+   },
+   {
+    "name": "女_80～84",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は区分なし",
+    "source_name": "女_80～84"
+   },
+   {
+    "name": "女_85歳以上",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は区分なし",
+    "source_name": "女_85歳以上"
+   }
+  ]
+ },
+ {
+  "code": "SA3135",
+  "slug": "commercial_farms_core_workers_by_age",
+  "title_en": "Core farm workers of commercial farm households by age group",
+  "title_ja": "販売農家_年齢階層別の基幹的農業従事者数",
+  "items": [
+   {
+    "name": "男女_計",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_計"
+   },
+   {
+    "name": "男女_15～19歳",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_15～19歳"
+   },
+   {
+    "name": "男女_20～24",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_20～24"
+   },
+   {
+    "name": "男女_25～29",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_25～29"
+   },
+   {
+    "name": "男女_30～34",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_30～34"
+   },
+   {
+    "name": "男女_35～39",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_35～39"
+   },
+   {
+    "name": "男女_40～44",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_40～44"
+   },
+   {
+    "name": "男女_45～49",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_45～49"
+   },
+   {
+    "name": "男女_50～54",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_50～54"
+   },
+   {
+    "name": "男女_55～59",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_55～59"
+   },
+   {
+    "name": "男女_60～64",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_60～64"
+   },
+   {
+    "name": "男女_65～69",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_65～69"
+   },
+   {
+    "name": "男女_70～74",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男女_70～74"
+   },
+   {
+    "name": "男女_75～79",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は75歳以上",
+    "source_name": "男女_75～79"
+   },
+   {
+    "name": "男女_80～84",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は区分なし",
+    "source_name": "男女_80～84"
+   },
+   {
+    "name": "男女_85歳以上",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は区分なし",
+    "source_name": "男女_85歳以上"
+   },
+   {
+    "name": "男_計",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_計"
+   },
+   {
+    "name": "男_15～19歳",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_15～19歳"
+   },
+   {
+    "name": "男_20～24",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_20～24"
+   },
+   {
+    "name": "男_25～29",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_25～29"
+   },
+   {
+    "name": "男_30～34",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_30～34"
+   },
+   {
+    "name": "男_35～39",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_35～39"
+   },
+   {
+    "name": "男_40～44",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_40～44"
+   },
+   {
+    "name": "男_45～49",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_45～49"
+   },
+   {
+    "name": "男_50～54",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_50～54"
+   },
+   {
+    "name": "男_55～59",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_55～59"
+   },
+   {
+    "name": "男_60～64",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_60～64"
+   },
+   {
+    "name": "男_65～69",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_65～69"
+   },
+   {
+    "name": "男_70～74",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "男_70～74"
+   },
+   {
+    "name": "男_75～79",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は75歳以上",
+    "source_name": "男_75～79"
+   },
+   {
+    "name": "男_80～84",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は区分なし",
+    "source_name": "男_80～84"
+   },
+   {
+    "name": "男_85歳以上",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は区分なし",
+    "source_name": "男_85歳以上"
+   },
+   {
+    "name": "女_計",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_計"
+   },
+   {
+    "name": "女_15～19歳",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_15～19歳"
+   },
+   {
+    "name": "女_20～24",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_20～24"
+   },
+   {
+    "name": "女_25～29",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_25～29"
+   },
+   {
+    "name": "女_30～34",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_30～34"
+   },
+   {
+    "name": "女_35～39",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_35～39"
+   },
+   {
+    "name": "女_40～44",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_40～44"
+   },
+   {
+    "name": "女_45～49",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_45～49"
+   },
+   {
+    "name": "女_50～54",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_50～54"
+   },
+   {
+    "name": "女_55～59",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_55～59"
+   },
+   {
+    "name": "女_60～64",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_60～64"
+   },
+   {
+    "name": "女_65～69",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_65～69"
+   },
+   {
+    "name": "女_70～74",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "",
+    "source_name": "女_70～74"
+   },
+   {
+    "name": "女_75～79",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は75歳以上",
+    "source_name": "女_75～79"
+   },
+   {
+    "name": "女_80～84",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は区分なし",
+    "source_name": "女_80～84"
+   },
+   {
+    "name": "女_85歳以上",
+    "type": "BIGINT",
+    "unit": "人",
+    "note": "2005年は区分なし",
+    "source_name": "女_85歳以上"
+   }
+  ]
+ },
+ {
+  "code": "SA3137",
+  "slug": "commercial_farms_average_age",
+  "title_en": "Average age in commercial farm households",
+  "title_ja": "販売農家_平均年齢",
+  "items": [
+   {
+    "name": "経営者_男女計の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "経営者_男女計の平均年齢"
+   },
+   {
+    "name": "経営者_男の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "経営者_男の平均年齢"
+   },
+   {
+    "name": "経営者_女の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "経営者_女の平均年齢"
+   },
+   {
+    "name": "同居後継者_男女計の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "同居後継者_男女計の平均年齢"
+   },
+   {
+    "name": "同居後継者_男の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "同居後継者_男の平均年齢"
+   },
+   {
+    "name": "同居後継者_女の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "同居後継者_女の平均年齢"
+   },
+   {
+    "name": "農業従事者_男女計の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "農業従事者_男女計の平均年齢"
+   },
+   {
+    "name": "農業従事者_男の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "農業従事者_男の平均年齢"
+   },
+   {
+    "name": "農業従事者_女の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "農業従事者_女の平均年齢"
+   },
+   {
+    "name": "農業就業人口_男女計の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "農業就業人口_男女計の平均年齢"
+   },
+   {
+    "name": "農業就業人口_男の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "農業就業人口_男の平均年齢"
+   },
+   {
+    "name": "農業就業人口_女の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "農業就業人口_女の平均年齢"
+   },
+   {
+    "name": "基幹的農業従事者_男女計の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "基幹的農業従事者_男女計の平均年齢"
+   },
+   {
+    "name": "基幹的農業従事者_男の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "基幹的農業従事者_男の平均年齢"
+   },
+   {
+    "name": "基幹的農業従事者_女の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "基幹的農業従事者_女の平均年齢"
+   },
+   {
+    "name": "自営農業従事日数が150日以上の人_男女計の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "自営農業従事日数が150日以上の人_男女計の平均年齢"
+   },
+   {
+    "name": "自営農業従事日数が150日以上の人_男の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "自営農業従事日数が150日以上の人_男の平均年齢"
+   },
+   {
+    "name": "自営農業従事日数が150日以上の人_女の平均年齢",
+    "type": "DOUBLE",
+    "unit": "歳",
+    "note": "",
+    "source_name": "自営農業従事日数が150日以上の人_女の平均年齢"
+   }
+  ]
+ },
+ {
+  "code": "SA5194",
+  "slug": "farm_households",
+  "title_en": "Total farm households",
+  "title_ja": "総農家等_総農家数等",
+  "items": [
+   {
+    "name": "総農家",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "総農家"
+   },
+   {
+    "name": "販売農家",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "販売農家"
+   },
+   {
+    "name": "自給的農家",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "自給的農家"
+   },
+   {
+    "name": "土地持ち非農家",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "2020年、2025年なし",
+    "source_name": "土地持ち非農家"
+   }
+  ]
+ },
+ {
+  "code": "SA5200",
+  "slug": "farm_households_cultivated_land",
+  "title_en": "Farm households with cultivated land and its area (all and self-sufficient farm households)",
+  "title_ja": "総農家等_経営耕地のある農家数と経営耕地面積(総農家、自給的農家）",
+  "items": [
+   {
+    "name": "総農家_経営耕地のある農家数",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "総農家_経営耕地のある農家数"
+   },
+   {
+    "name": "総農家_経営耕地面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "総農家_経営耕地面積"
+   },
+   {
+    "name": "自給的農家_経営耕地のある農家数",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "自給的農家_経営耕地のある農家数"
+   },
+   {
+    "name": "自給的農家_経営耕地面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "自給的農家_経営耕地面積"
+   }
+  ]
+ },
+ {
+  "code": "SA5201",
+  "slug": "farm_households_abandoned_land",
+  "title_en": "Households with abandoned cultivated land and its area (all, self-sufficient and land-owning non-farm households)",
+  "title_ja": "総農家等_耕作放棄地のある農家(世帯)数と耕作放棄地面積（総農家、自給的農家、土地持ち非農家）",
+  "items": [
+   {
+    "name": "総農家_耕作放棄地のある農家数",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "総農家_耕作放棄地のある農家数"
+   },
+   {
+    "name": "総農家_耕作放棄地面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "総農家_耕作放棄地面積"
+   },
+   {
+    "name": "自給的農家_耕作放棄地のある農家数",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "自給的農家_耕作放棄地のある農家数"
+   },
+   {
+    "name": "自給的農家_耕作放棄地面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "自給的農家_耕作放棄地面積"
+   },
+   {
+    "name": "土地持ち非農家_耕作放棄地のある世帯数",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "土地持ち非農家_耕作放棄地のある世帯数"
+   },
+   {
+    "name": "土地持ち非農家_耕作放棄地面積",
+    "type": "DOUBLE",
+    "unit": "a",
+    "note": "",
+    "source_name": "土地持ち非農家_耕作放棄地面積"
+   }
+  ]
+ },
+ {
+  "code": "SA7001",
+  "slug": "community_time_to_did",
+  "title_en": "Agricultural communities by travel time to the nearest densely inhabited district",
+  "title_ja": "地域調査_DIDまでの所要時間",
+  "items": [
+   {
+    "name": "徒歩_計",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "徒歩_計"
+   },
+   {
+    "name": "徒歩_15分未満",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "徒歩_15分未満"
+   },
+   {
+    "name": "徒歩_15分～30分",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "徒歩_15分～30分"
+   },
+   {
+    "name": "徒歩_30分以上",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "徒歩_30分以上"
+   },
+   {
+    "name": "徒歩_計測不能",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "2020年、2025年",
+    "source_name": "徒歩_計測不能"
+   },
+   {
+    "name": "自動車_計",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "自動車_計"
+   },
+   {
+    "name": "自動車_15分未満",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "自動車_15分未満"
+   },
+   {
+    "name": "自動車_15分～30分",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "自動車_15分～30分"
+   },
+   {
+    "name": "自動車_30分～1時間",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "自動車_30分～1時間"
+   },
+   {
+    "name": "自動車_1時間～1時間半",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "自動車_1時間～1時間半"
+   },
+   {
+    "name": "自動車_1時間半以上",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "自動車_1時間半以上"
+   },
+   {
+    "name": "自動車_計測不能",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "2020年、2025年",
+    "source_name": "自動車_計測不能"
+   },
+   {
+    "name": "公共交通機関_計",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "公共交通機関_計"
+   },
+   {
+    "name": "公共交通機関_15分未満",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "公共交通機関_15分未満"
+   },
+   {
+    "name": "公共交通機関_15分～30分",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "公共交通機関_15分～30分"
+   },
+   {
+    "name": "公共交通機関_30分～1時間",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "公共交通機関_30分～1時間"
+   },
+   {
+    "name": "公共交通機関_1時間～1時間半",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "公共交通機関_1時間～1時間半"
+   },
+   {
+    "name": "公共交通機関_1時間半以上",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "公共交通機関_1時間半以上"
+   },
+   {
+    "name": "公共交通機関_計測不能",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "2020年、2025年",
+    "source_name": "公共交通機関_計測不能"
+   },
+   {
+    "name": "フラグ",
+    "type": "VARCHAR",
+    "unit": "",
+    "note": "2025年のみ",
+    "source_name": "フラグ"
+   },
+   {
+    "name": "交通手段の区別なし_計",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "計",
+    "description": "2005〜2015 年の表の値。この年の表は交通手段（徒歩・自動車・公共交通機関）の区別が無い"
+   },
+   {
+    "name": "交通手段の区別なし_15分未満",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "15分未満",
+    "description": "2005〜2015 年の表の値。この年の表は交通手段（徒歩・自動車・公共交通機関）の区別が無い"
+   },
+   {
+    "name": "交通手段の区別なし_15分～30分",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "15分～30分",
+    "description": "2005〜2015 年の表の値。この年の表は交通手段（徒歩・自動車・公共交通機関）の区別が無い"
+   },
+   {
+    "name": "交通手段の区別なし_30分～1時間",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "30分～1時間",
+    "description": "2005〜2015 年の表の値。この年の表は交通手段（徒歩・自動車・公共交通機関）の区別が無い"
+   },
+   {
+    "name": "交通手段の区別なし_1時間～1時間半",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "1時間～1時間半",
+    "description": "2005〜2015 年の表の値。この年の表は交通手段（徒歩・自動車・公共交通機関）の区別が無い"
+   },
+   {
+    "name": "交通手段の区別なし_1時間半以上",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "1時間半以上",
+    "description": "2005〜2015 年の表の値。この年の表は交通手段（徒歩・自動車・公共交通機関）の区別が無い"
+   },
+   {
+    "name": "交通手段の区別なし_計測不能",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "計測不能",
+    "description": "2005〜2015 年の表の値。この年の表は交通手段（徒歩・自動車・公共交通機関）の区別が無い"
+   }
+  ]
+ },
+ {
+  "code": "SA7002",
+  "slug": "community_cultivated_area",
+  "title_en": "Cultivated land area of agricultural communities",
+  "title_ja": "地域調査_耕地面積",
+  "items": [
+   {
+    "name": "耕地面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "耕地面積"
+   },
+   {
+    "name": "田面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "田面積"
+   },
+   {
+    "name": "畑面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "畑面積"
+   },
+   {
+    "name": "樹園地面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "2020年、2025年は畑に含まれる",
+    "source_name": "樹園地面積"
+   },
+   {
+    "name": "フラグ",
+    "type": "VARCHAR",
+    "unit": "",
+    "note": "2025年のみ",
+    "source_name": "フラグ"
+   }
+  ]
+ },
+ {
+  "code": "SA7003",
+  "slug": "community_meetings",
+  "title_en": "Meetings held in agricultural communities",
+  "title_ja": "地域調査_寄り合いの開催状況",
+  "items": [
+   {
+    "name": "寄り合いがある_計",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "寄り合いがある_計"
+   },
+   {
+    "name": "寄り合いがある_1～2回",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "寄り合いがある_1～2回"
+   },
+   {
+    "name": "寄り合いがある_3～5回",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "寄り合いがある_3～5回"
+   },
+   {
+    "name": "寄り合いがある_6～11回",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "寄り合いがある_6～11回"
+   },
+   {
+    "name": "寄り合いがある_12～23回",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "寄り合いがある_12～23回"
+   },
+   {
+    "name": "寄り合いがある_24回以上",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "寄り合いがある_24回以上"
+   },
+   {
+    "name": "寄り合いの議題_農業生産にかかる事項",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "寄り合いの議題_農業生産にかかる事項"
+   },
+   {
+    "name": "寄り合いの議題_農道・農業用用排水路・ため池の管理",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "寄り合いの議題_農道・農業用用排水路・ため池の管理"
+   },
+   {
+    "name": "寄り合いの議題_集落共有財産・共用施設の管理",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "寄り合いの議題_集落共有財産・共用施設の管理"
+   },
+   {
+    "name": "寄り合いの議題_環境美化・自然環境の保全",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "寄り合いの議題_環境美化・自然環境の保全"
+   },
+   {
+    "name": "寄り合いの議題_農業集落行事（祭り・イベント等）の計画・推進",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "寄り合いの議題_農業集落行事（祭り・イベント等）の計画・推進"
+   },
+   {
+    "name": "寄り合いの議題_農業集落内の福祉・厚生",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "寄り合いの議題_農業集落内の福祉・厚生"
+   },
+   {
+    "name": "寄り合いの議題_定住を推進する取組",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "2020年、2025年",
+    "source_name": "寄り合いの議題_定住を推進する取組"
+   },
+   {
+    "name": "寄り合いの議題_グリーン・ツーリズムの取組",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "2020年、2025年",
+    "source_name": "寄り合いの議題_グリーン・ツーリズムの取組"
+   },
+   {
+    "name": "寄り合いの議題_６次産業化への取組",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "2020年、2025年",
+    "source_name": "寄り合いの議題_６次産業化への取組"
+   },
+   {
+    "name": "寄り合いの議題_再生可能エネルギーへの取組",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "2020年、2025年",
+    "source_name": "寄り合いの議題_再生可能エネルギーへの取組"
+   },
+   {
+    "name": "寄り合いの議題_その他",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "2020年、2025年",
+    "source_name": "寄り合いの議題_その他"
+   },
+   {
+    "name": "寄り合いを開催しなかった",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "2020年、2025年",
+    "source_name": "寄り合いを開催しなかった"
+   },
+   {
+    "name": "寄り合いの開催回数",
+    "type": "BIGINT",
+    "unit": "回",
+    "note": "2020年、2025年なし",
+    "source_name": "寄り合いの開催回数"
+   },
+   {
+    "name": "フラグ",
+    "type": "VARCHAR",
+    "unit": "",
+    "note": "2025年のみ",
+    "source_name": "フラグ"
+   }
+  ]
+ },
+ {
+  "code": "SA7007",
+  "slug": "community_activities",
+  "title_en": "Community activities carried out in agricultural communities",
+  "title_ja": "地域調査_行っている地域活動",
+  "items": [
+   {
+    "name": "いずれかの活動を行っている",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "いずれかの活動を行っている"
+   },
+   {
+    "name": "環境美化・自然環境の保全",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "環境美化・自然環境の保全"
+   },
+   {
+    "name": "農業集落行事（祭り・イベントなど）の実施",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "農業集落行事（祭り・イベントなど）の実施"
+   },
+   {
+    "name": "農業集落内の福祉・厚生",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "農業集落内の福祉・厚生"
+   },
+   {
+    "name": "定住を推進する取組",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "定住を推進する取組"
+   },
+   {
+    "name": "グリーン・ツーリズムの取組",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "グリーン・ツーリズムの取組"
+   },
+   {
+    "name": "６次産業化への取組",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "６次産業化への取組"
+   },
+   {
+    "name": "再生可能エネルギーへの取組",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "再生可能エネルギーへの取組"
+   },
+   {
+    "name": "いずれの活動も行っていない",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "いずれの活動も行っていない"
+   },
+   {
+    "name": "フラグ",
+    "type": "VARCHAR",
+    "unit": "",
+    "note": "2025年のみ",
+    "source_name": "フラグ"
+   }
+  ]
+ },
+ {
+  "code": "SA7004",
+  "slug": "community_farming_associations",
+  "title_en": "Presence of farming associations in agricultural communities",
+  "title_ja": "地域調査_実行組合の有無",
+  "items": [
+   {
+    "name": "実行組合がある",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "実行組合がある"
+   },
+   {
+    "name": "実行組合がない",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "実行組合がない"
+   },
+   {
+    "name": "フラグ",
+    "type": "VARCHAR",
+    "unit": "",
+    "note": "2025年のみ",
+    "source_name": "フラグ"
+   }
+  ]
+ },
+ {
+  "code": "SA7008",
+  "slug": "community_activities_with_partners",
+  "title_en": "Community activities with city residents, NPOs, schools and companies",
+  "title_ja": "地域調査_都市住民、ＮＰＯ・学校・企業と連携して活動",
+  "items": [
+   {
+    "name": "いずれかの活動で都市住民との交流を行っている",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "いずれかの活動で都市住民との交流を行っている"
+   },
+   {
+    "name": "都市住民_環境美化・自然環境の保全",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "環境美化・自然環境の保全"
+   },
+   {
+    "name": "都市住民_農業集落行事（祭り・イベントなど）の実施",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "農業集落行事（祭り・イベントなど）の実施"
+   },
+   {
+    "name": "都市住民_農業集落内の福祉・厚生",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "農業集落内の福祉・厚生"
+   },
+   {
+    "name": "都市住民_定住を推進する取組",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "定住を推進する取組"
+   },
+   {
+    "name": "都市住民_グリーン・ツーリズムの取組",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "グリーン・ツーリズムの取組"
+   },
+   {
+    "name": "都市住民_６次産業化への取組",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "６次産業化への取組"
+   },
+   {
+    "name": "都市住民_再生可能エネルギーへの取組",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "再生可能エネルギーへの取組"
+   },
+   {
+    "name": "いずれかの活動でNPO・学校・企業との連携を行っている",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "いずれかの活動でNPO・学校・企業との連携を行っている"
+   },
+   {
+    "name": "ＮＰＯ・学校・企業_環境美化・自然環境の保全",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "環境美化・自然環境の保全"
+   },
+   {
+    "name": "ＮＰＯ・学校・企業_農業集落行事（祭り・イベントなど）の実施",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "農業集落行事（祭り・イベントなど）の実施"
+   },
+   {
+    "name": "ＮＰＯ・学校・企業_農業集落内の福祉・厚生",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "農業集落内の福祉・厚生"
+   },
+   {
+    "name": "ＮＰＯ・学校・企業_定住を推進する取組",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "定住を推進する取組"
+   },
+   {
+    "name": "ＮＰＯ・学校・企業_グリーン・ツーリズムの取組",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "グリーン・ツーリズムの取組"
+   },
+   {
+    "name": "ＮＰＯ・学校・企業_６次産業化への取組",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "６次産業化への取組"
+   },
+   {
+    "name": "ＮＰＯ・学校・企業_再生可能エネルギーへの取組",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "再生可能エネルギーへの取組"
+   },
+   {
+    "name": "フラグ",
+    "type": "VARCHAR",
+    "unit": "",
+    "note": "2025年のみ",
+    "source_name": "フラグ"
+   }
+  ]
+ },
+ {
+  "code": "SA7005",
+  "slug": "community_resource_conservation",
+  "title_en": "Conservation of local resources in agricultural communities",
+  "title_ja": "地域調査_地域資源の保全",
+  "items": [
+   {
+    "name": "農地_保全している",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "農地_保全している"
+   },
+   {
+    "name": "農地_保全していない",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "農地_保全していない"
+   },
+   {
+    "name": "農地_ない",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "農地_ない"
+   },
+   {
+    "name": "森林_保全している",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "森林_保全している"
+   },
+   {
+    "name": "森林_保全していない",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "森林_保全していない"
+   },
+   {
+    "name": "森林_ない",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "森林_ない"
+   },
+   {
+    "name": "ため池・湖沼_保全している",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "ため池・湖沼_保全している"
+   },
+   {
+    "name": "ため池・湖沼_保全していない",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "ため池・湖沼_保全していない"
+   },
+   {
+    "name": "ため池・湖沼_ない",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "ため池・湖沼_ない"
+   },
+   {
+    "name": "河川・水路_保全している",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "河川・水路_保全している"
+   },
+   {
+    "name": "河川・水路_保全していない",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "河川・水路_保全していない"
+   },
+   {
+    "name": "河川・水路_ない",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "河川・水路_ない"
+   },
+   {
+    "name": "農業用用排水路_保全している",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "農業用用排水路_保全している"
+   },
+   {
+    "name": "農業用用排水路_保全していない",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "農業用用排水路_保全していない"
+   },
+   {
+    "name": "農業用用排水路_ない",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "農業用用排水路_ない"
+   },
+   {
+    "name": "フラグ",
+    "type": "VARCHAR",
+    "unit": "",
+    "note": "2025年のみ",
+    "source_name": "フラグ"
+   }
+  ]
+ },
+ {
+  "code": "SA7009",
+  "slug": "community_conservation_with_partners",
+  "title_en": "Conservation with city residents, NPOs, schools and companies",
+  "title_ja": "地域調査_都市住民、ＮＰＯ・学校・企業と連携して保全",
+  "items": [
+   {
+    "name": "いずれかの地域資源を都市住民と連携して保全している",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "いずれかの地域資源を都市住民と連携して保全している"
+   },
+   {
+    "name": "都市住民_農地",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "農地"
+   },
+   {
+    "name": "都市住民_農業用用排水路",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "農業用用排水路"
+   },
+   {
+    "name": "都市住民_森林",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "森林"
+   },
+   {
+    "name": "都市住民_河川・水路",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "河川・水路"
+   },
+   {
+    "name": "都市住民_ため池・湖沼",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "ため池・湖沼"
+   },
+   {
+    "name": "いずれかの地域資源をＮＰＯ・学校・企業と連携して保全している",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "いずれかの地域資源をＮＰＯ・学校・企業と連携して保全している"
+   },
+   {
+    "name": "ＮＰＯ・学校・企業_農地",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "農地"
+   },
+   {
+    "name": "ＮＰＯ・学校・企業_農業用用排水路",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "農業用用排水路"
+   },
+   {
+    "name": "ＮＰＯ・学校・企業_森林",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "森林"
+   },
+   {
+    "name": "ＮＰＯ・学校・企業_河川・水路",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "河川・水路"
+   },
+   {
+    "name": "ＮＰＯ・学校・企業_ため池・湖沼",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "ため池・湖沼"
+   },
+   {
+    "name": "フラグ",
+    "type": "VARCHAR",
+    "unit": "",
+    "note": "2025年のみ",
+    "source_name": "フラグ"
+   }
+  ]
+ },
+ {
+  "code": "SA7006",
+  "slug": "community_legal_designations",
+  "title_en": "Legal area designations of agricultural communities",
+  "title_ja": "地域調査_法制上の地域指定",
+  "items": [
+   {
+    "name": "振興山村地域",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "振興山村地域"
+   },
+   {
+    "name": "豪雪地帯",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "豪雪地帯"
+   },
+   {
+    "name": "特別豪雪地帯",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "特別豪雪地帯"
+   },
+   {
+    "name": "離島振興対策実施地域",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "離島振興対策実施地域"
+   },
+   {
+    "name": "特定農山村地域",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "特定農山村地域"
+   },
+   {
+    "name": "過疎地域",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "過疎地域"
+   },
+   {
+    "name": "半島振興対策実施地域",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "半島振興対策実施地域"
+   },
+   {
+    "name": "特認地域",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "特認地域"
+   },
+   {
+    "name": "フラグ",
+    "type": "VARCHAR",
+    "unit": "",
+    "note": "2025年のみ",
+    "source_name": "フラグ"
+   }
+  ]
+ },
+ {
+  "code": "SA7012",
+  "slug": "communities_by_farm_households",
+  "title_en": "Agricultural communities by number of farm households",
+  "title_ja": "地域調査_農家数規模別農業集落数",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "５戸以下",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "５戸以下"
+   },
+   {
+    "name": "６～９",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "６～９"
+   },
+   {
+    "name": "10～19",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "10～19"
+   },
+   {
+    "name": "20～29",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "20～29"
+   },
+   {
+    "name": "30～39",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "30～39"
+   },
+   {
+    "name": "40～49",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "40～49"
+   },
+   {
+    "name": "50～69",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "50～69"
+   },
+   {
+    "name": "70～99",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "70～99"
+   },
+   {
+    "name": "100～149",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "100～149"
+   },
+   {
+    "name": "150戸以上",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "150戸以上"
+   },
+   {
+    "name": "フラグ",
+    "type": "VARCHAR",
+    "unit": "",
+    "note": "2025年のみ",
+    "source_name": "フラグ"
+   }
+  ]
+ },
+ {
+  "code": "SA7013",
+  "slug": "communities_by_total_area",
+  "title_en": "Agricultural communities by total land area",
+  "title_ja": "地域調査_総土地面積規模別農業集落数",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "50ha未満",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "50ha未満"
+   },
+   {
+    "name": "50～100",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "50～100"
+   },
+   {
+    "name": "100～150",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "100～150"
+   },
+   {
+    "name": "150～200",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "150～200"
+   },
+   {
+    "name": "200～250",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "200～250"
+   },
+   {
+    "name": "250～300",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "250～300"
+   },
+   {
+    "name": "300～400",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "300～400"
+   },
+   {
+    "name": "400～500",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "400～500"
+   },
+   {
+    "name": "500ha以上",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "500ha以上"
+   },
+   {
+    "name": "フラグ",
+    "type": "VARCHAR",
+    "unit": "",
+    "note": "2025年のみ",
+    "source_name": "フラグ"
+   }
+  ]
+ },
+ {
+  "code": "SA7014",
+  "slug": "communities_by_cultivated_area",
+  "title_en": "Agricultural communities by cultivated land area",
+  "title_ja": "地域調査_耕地面積規模別農業集落数",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "10ha未満",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "10ha未満"
+   },
+   {
+    "name": "10～15",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "10～15"
+   },
+   {
+    "name": "15～20",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "15～20"
+   },
+   {
+    "name": "20～30",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "20～30"
+   },
+   {
+    "name": "30～50",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "30～50"
+   },
+   {
+    "name": "50～100",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "50～100"
+   },
+   {
+    "name": "100～150",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "100～150"
+   },
+   {
+    "name": "150～200",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "150～200"
+   },
+   {
+    "name": "200～300",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "200～300"
+   },
+   {
+    "name": "300～400",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "300～400"
+   },
+   {
+    "name": "400～500",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "400～500"
+   },
+   {
+    "name": "500ha以上",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "500ha以上"
+   },
+   {
+    "name": "フラグ",
+    "type": "VARCHAR",
+    "unit": "",
+    "note": "2025年のみ",
+    "source_name": "フラグ"
+   }
+  ]
+ },
+ {
+  "code": "SA7015",
+  "slug": "communities_by_paddy_area",
+  "title_en": "Agricultural communities by paddy field area",
+  "title_ja": "地域調査_田の耕地面積規模別農業集落数",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "５ha未満",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "５ha未満"
+   },
+   {
+    "name": "５～10",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "５～10"
+   },
+   {
+    "name": "10～15",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "10～15"
+   },
+   {
+    "name": "15～20",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "15～20"
+   },
+   {
+    "name": "20～30",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "20～30"
+   },
+   {
+    "name": "30～50",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "30～50"
+   },
+   {
+    "name": "50～100",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "50～100"
+   },
+   {
+    "name": "100ha以上",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "100ha以上"
+   },
+   {
+    "name": "フラグ",
+    "type": "VARCHAR",
+    "unit": "",
+    "note": "2025年のみ",
+    "source_name": "フラグ"
+   }
+  ]
+ },
+ {
+  "code": "SA7016",
+  "slug": "communities_by_paddy_ratio",
+  "title_en": "Agricultural communities by ratio of paddy fields",
+  "title_ja": "地域調査_水田率別農業集落数",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "水田集落（70％以上）",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "水田集落（70％以上）"
+   },
+   {
+    "name": "田畑集落（30～70）",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "田畑集落（30～70）"
+   },
+   {
+    "name": "畑地集落（30％未満）",
+    "type": "BIGINT",
+    "unit": "集落",
+    "note": "",
+    "source_name": "畑地集落（30％未満）"
+   },
+   {
+    "name": "フラグ",
+    "type": "VARCHAR",
+    "unit": "",
+    "note": "2025年のみ",
+    "source_name": "フラグ"
+   }
+  ]
+ },
+ {
+  "code": "SA8001",
+  "slug": "forestry_entities_by_organization",
+  "title_en": "Forestry management entities by type of organization",
+  "title_ja": "林業経営体_組織形態別経営体数",
+  "items": [
+   {
+    "name": "合計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "合計"
+   },
+   {
+    "name": "法人化している_計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_計"
+   },
+   {
+    "name": "法人化している_農業組合法人",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_農業組合法人"
+   },
+   {
+    "name": "法人化している_会社_小計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_会社_小計"
+   },
+   {
+    "name": "法人化している_会社_株式会社",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_会社_株式会社"
+   },
+   {
+    "name": "法人化している_会社_合名・合資会社",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_会社_合名・合資会社"
+   },
+   {
+    "name": "法人化している_会社_合同会社",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_会社_合同会社"
+   },
+   {
+    "name": "法人化している_会社_相互会社",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_会社_相互会社"
+   },
+   {
+    "name": "法人化している_各種団体_小計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_各種団体_小計"
+   },
+   {
+    "name": "法人化している_各種団体_農協",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_各種団体_農協"
+   },
+   {
+    "name": "法人化している_各種団体_森林組合",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_各種団体_森林組合"
+   },
+   {
+    "name": "法人化している_各種団体_その他の各種団体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_各種団体_その他の各種団体"
+   },
+   {
+    "name": "法人化している_その他の法人",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化している_その他の法人"
+   },
+   {
+    "name": "地方公共団体・財産区",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "地方公共団体・財産区"
+   },
+   {
+    "name": "法人化していない_計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化していない_計"
+   },
+   {
+    "name": "法人化していない_個人経営体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "法人化していない_個人経営体"
+   },
+   {
+    "name": "法人化していない_任意団体",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "2025年のみ",
+    "source_name": "法人化していない_任意団体"
+   }
+  ]
+ },
+ {
+  "code": "SA8002",
+  "slug": "forestry_held_forest",
+  "title_en": "Forest held by forestry management entities",
+  "title_ja": "林業経営体_保有山林の状況",
+  "items": [
+   {
+    "name": "所有山林_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "所有山林_経営体数"
+   },
+   {
+    "name": "所有山林_面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "所有山林_面積"
+   },
+   {
+    "name": "所有山林_貸付山林_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "所有山林_貸付山林_経営体数"
+   },
+   {
+    "name": "所有山林_貸付山林_面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "所有山林_貸付山林_面積"
+   },
+   {
+    "name": "借入山林_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "借入山林_経営体数"
+   },
+   {
+    "name": "借入山林_面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "借入山林_面積"
+   },
+   {
+    "name": "保有山林_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "保有山林_経営体数"
+   },
+   {
+    "name": "保有山林_面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "保有山林_面積"
+   },
+   {
+    "name": "保有山林のうち、他に作業・管理を任せている山林_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "保有山林のうち、他に作業・管理を任せている山林_経営体数"
+   },
+   {
+    "name": "保有山林のうち、他に作業・管理を任せている山林_面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "保有山林のうち、他に作業・管理を任せている山林_面積"
+   },
+   {
+    "name": "保有山林以外で他から作業・管理を任されている山林_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "保有山林以外で他から作業・管理を任されている山林_経営体数"
+   },
+   {
+    "name": "保有山林以外で他から作業・管理を任されている山林_面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "保有山林以外で他から作業・管理を任されている山林_面積"
+   }
+  ]
+ },
+ {
+  "code": "SA8003",
+  "slug": "forestry_entities_by_forest_area",
+  "title_en": "Forestry management entities by size of forest held",
+  "title_ja": "林業経営体_保有山林面積規模別経営体数",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "保有山林なし",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "保有山林なし"
+   },
+   {
+    "name": "３ha未満",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "３ha未満"
+   },
+   {
+    "name": "３～５",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "３～５"
+   },
+   {
+    "name": "５～10",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "５～10"
+   },
+   {
+    "name": "10～20",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "10～20"
+   },
+   {
+    "name": "20～30",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "20～30"
+   },
+   {
+    "name": "30～50",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "30～50"
+   },
+   {
+    "name": "50～100",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "50～100"
+   },
+   {
+    "name": "100～500",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "100～500"
+   },
+   {
+    "name": "500～1,000",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "500～1,000"
+   },
+   {
+    "name": "1,000ha以上",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "1,000ha以上"
+   }
+  ]
+ },
+ {
+  "code": "SA8004",
+  "slug": "forestry_forest_area_by_size",
+  "title_en": "Forest area by size of forest held by forestry management entities",
+  "title_ja": "林業経営体_保有山林面積規模別面積",
+  "items": [
+   {
+    "name": "計",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "３ha未満",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "３ha未満"
+   },
+   {
+    "name": "３～５",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "３～５"
+   },
+   {
+    "name": "５～10",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "５～10"
+   },
+   {
+    "name": "10～20",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "10～20"
+   },
+   {
+    "name": "20～30",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "20～30"
+   },
+   {
+    "name": "30～50",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "30～50"
+   },
+   {
+    "name": "50～100",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "50～100"
+   },
+   {
+    "name": "100～500",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "100～500"
+   },
+   {
+    "name": "500～1,000",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "500～1,000"
+   },
+   {
+    "name": "1,000ha以上",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "1,000ha以上"
+   }
+  ]
+ },
+ {
+  "code": "SA8005",
+  "slug": "forestry_log_production",
+  "title_en": "Forestry management entities producing logs and the volume produced",
+  "title_ja": "林業経営体_素材生産を行った経営体数と素材生産量",
+  "items": [
+   {
+    "name": "計_実経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計_実経営体数"
+   },
+   {
+    "name": "計_素材生産量",
+    "type": "DOUBLE",
+    "unit": "m³",
+    "note": "",
+    "source_name": "計_素材生産量"
+   },
+   {
+    "name": "保有山林の素材生産量_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "保有山林の素材生産量_経営体数"
+   },
+   {
+    "name": "保有山林の素材生産量_素材生産量",
+    "type": "DOUBLE",
+    "unit": "m³",
+    "note": "",
+    "source_name": "保有山林の素材生産量_素材生産量"
+   },
+   {
+    "name": "受託もしくは立木買いによる素材生産量_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "受託もしくは立木買いによる素材生産量_経営体数"
+   },
+   {
+    "name": "受託もしくは立木買いによる素材生産量_素材生産量",
+    "type": "DOUBLE",
+    "unit": "m³",
+    "note": "",
+    "source_name": "受託もしくは立木買いによる素材生産量_素材生産量"
+   },
+   {
+    "name": "受託もしくは立木買いによる素材生産量_うち、立木買い_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "受託もしくは立木買いによる素材生産量_うち、立木買い_経営体数"
+   },
+   {
+    "name": "受託もしくは立木買いによる素材生産量_うち、立木買い_素材生産量",
+    "type": "DOUBLE",
+    "unit": "m³",
+    "note": "",
+    "source_name": "受託もしくは立木買いによる素材生産量_うち、立木買い_素材生産量"
+   }
+  ]
+ },
+ {
+  "code": "SA8006",
+  "slug": "forestry_entities_by_log_production",
+  "title_en": "Forestry management entities by volume of logs produced",
+  "title_ja": "林業経営体_素材生産量規模別経営体数",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "素材生産量なし",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "素材生産量なし"
+   },
+   {
+    "name": "50ｍ3未満",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "50ｍ3未満"
+   },
+   {
+    "name": "50～200",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "50～200"
+   },
+   {
+    "name": "200～500",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "200～500"
+   },
+   {
+    "name": "500～1,000",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "500～1,000"
+   },
+   {
+    "name": "1,000～2,000",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "1,000～2,000"
+   },
+   {
+    "name": "2,000～5,000",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "2,000～5,000"
+   },
+   {
+    "name": "5,000～10,000",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "5,000～10,000"
+   },
+   {
+    "name": "10,000～30,000",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "10,000～30,000"
+   },
+   {
+    "name": "30,000～50,000",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "30,000～50,000"
+   },
+   {
+    "name": "50,000ｍ3以上",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "50,000ｍ3以上"
+   }
+  ]
+ },
+ {
+  "code": "SA8007",
+  "slug": "forestry_work",
+  "title_en": "Forestry management entities that did forestry work in their own forest in the past year, by type of work, and the area",
+  "title_ja": "林業経営体_過去１年間に保有山林で林業作業を行った経営体の作業別経営体数と作業面積",
+  "items": [
+   {
+    "name": "林業作業を行った実経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "林業作業を行った実経営体数"
+   },
+   {
+    "name": "植林_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "植林_経営体数"
+   },
+   {
+    "name": "植林_面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "植林_面積"
+   },
+   {
+    "name": "下刈りなど_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "下刈りなど_経営体数"
+   },
+   {
+    "name": "下刈りなど_面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "下刈りなど_面積"
+   },
+   {
+    "name": "間伐_実経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "間伐_実経営体数"
+   },
+   {
+    "name": "間伐_切捨間伐_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "間伐_切捨間伐_経営体数"
+   },
+   {
+    "name": "間伐_切捨間伐_面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "間伐_切捨間伐_面積"
+   },
+   {
+    "name": "間伐_利用間伐_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "間伐_利用間伐_経営体数"
+   },
+   {
+    "name": "間伐_利用間伐_面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "間伐_利用間伐_面積"
+   },
+   {
+    "name": "主伐_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "主伐_経営体数"
+   },
+   {
+    "name": "主伐_面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "主伐_面積"
+   }
+  ]
+ },
+ {
+  "code": "SA8008",
+  "slug": "forestry_contracted_work",
+  "title_en": "Forestry management entities that took on contracted forestry work and the area",
+  "title_ja": "林業経営体_林業作業の受託を行った経営体数と受託面積",
+  "items": [
+   {
+    "name": "林業作業の受託を行った実経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "林業作業の受託を行った実経営体数"
+   },
+   {
+    "name": "植林_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "植林_経営体数"
+   },
+   {
+    "name": "植林_面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "植林_面積"
+   },
+   {
+    "name": "下刈りなど_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "下刈りなど_経営体数"
+   },
+   {
+    "name": "下刈りなど_面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "下刈りなど_面積"
+   },
+   {
+    "name": "間伐_実経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "間伐_実経営体数"
+   },
+   {
+    "name": "間伐_切捨間伐_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "間伐_切捨間伐_経営体数"
+   },
+   {
+    "name": "間伐_切捨間伐_面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "間伐_切捨間伐_面積"
+   },
+   {
+    "name": "間伐_利用間伐_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "間伐_利用間伐_経営体数"
+   },
+   {
+    "name": "間伐_利用間伐_面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "間伐_利用間伐_面積"
+   },
+   {
+    "name": "主伐（請負）_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "主伐（請負）_経営体数"
+   },
+   {
+    "name": "主伐（請負）_面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "主伐（請負）_面積"
+   },
+   {
+    "name": "主伐（立木買い）_経営体数",
+    "type": "BIGINT",
+    "unit": "経営体",
+    "note": "",
+    "source_name": "主伐（立木買い）_経営体数"
+   },
+   {
+    "name": "主伐（立木買い）_面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "主伐（立木買い）_面積"
+   }
+  ]
+ },
+ {
+  "code": "SA8009",
+  "slug": "forest_households",
+  "title_en": "Forest households and the forest area they hold",
+  "title_ja": "林家_林家数と保有山林面積",
+  "items": [
+   {
+    "name": "林家計_林家数",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "林家計_林家数"
+   },
+   {
+    "name": "林家計_保有山林面積",
+    "type": "DOUBLE",
+    "unit": "ha",
+    "note": "",
+    "source_name": "林家計_保有山林面積"
+   }
+  ]
+ },
+ {
+  "code": "SA8010",
+  "slug": "forest_households_by_forest_area",
+  "title_en": "Forest households by size of forest held",
+  "title_ja": "林家_保有山林面積規模別林家数",
+  "items": [
+   {
+    "name": "計",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "計"
+   },
+   {
+    "name": "１～３ha",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "１～３ha"
+   },
+   {
+    "name": "３～５",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "３～５"
+   },
+   {
+    "name": "５～10",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "５～10"
+   },
+   {
+    "name": "10～20",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "10～20"
+   },
+   {
+    "name": "20～30",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "20～30"
+   },
+   {
+    "name": "30～50",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "30～50"
+   },
+   {
+    "name": "50～100",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "50～100"
+   },
+   {
+    "name": "100～500",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "100～500"
+   },
+   {
+    "name": "500～1,000",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "500～1,000"
+   },
+   {
+    "name": "1,000ha以上",
+    "type": "BIGINT",
+    "unit": "戸",
+    "note": "",
+    "source_name": "1,000ha以上"
+   }
+  ]
+ }
+]

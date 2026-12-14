@@ -1,7 +1,8 @@
 name: Build
 
 # 公開せずにパイプラインと dbt build だけを回す。全国は zip が 5.4GB あるので、
-# 東京都と神奈川県だけ取って形を確かめる
+# 東京都と神奈川県だけ取って形を確かめる。農林業センサスは、形の違う表（平均年齢の小数、
+# 同じ名前の項目がある地域調査）を含む 4 表の 2020・2025 年だけ取る
 on:
   pull_request:
   workflow_dispatch:
@@ -23,5 +24,9 @@ jobs:
       - run: uv run python -c "import main; main.download_fude()"
         env:
           MAFF_PREFECTURES: "13,14"
+      - run: uv run python -c "from pipelines.census import download_census; download_census()"
+        env:
+          MAFF_CENSUS_TABLES: "SA0001,SA1024,SA4004,SA7009"
+          MAFF_CENSUS_YEARS: "2020,2025"
       - run: uv run python -c "from pipelines import plans; plans.download_plans(); plans.build_plans_parquet()"
       - run: uv run dbt build --profiles-dir ci

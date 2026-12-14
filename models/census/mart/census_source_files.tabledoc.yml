@@ -1,0 +1,46 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title:
+  ja: 農林業センサス 農業集落別データの元のファイル
+  en: Source files of the Census of Agriculture and Forestry by agricultural community
+description:
+  ja: |-
+    census の表を作るときに使った元の Excel の一覧です。1 行が 1 ファイルで、表番号・調査年・取得した URL・取得日時・sha256・読んだ行数を持ちます。
+
+    - 大きい表は北海道〜三重県（_01）と滋賀県〜沖縄県（_02）の 2 ファイルに分かれています
+    - ファイル本体は保存していません。source_url から取得できます
+  en: |-
+    A list of the source Excel files used to build the census tables. Each row is one file, with the table code, the census year, the URL it was retrieved from, the retrieval time, the SHA-256, and the number of rows read.
+
+    - Large tables are split into two files, Hokkaido to Mie (_01) and Shiga to Okinawa (_02)
+    - The files themselves are not stored. Download them from source_url
+primary_key: [file]
+sources: [2025-sa]
+columns:
+  - name: table_code
+    title: 表番号
+    description: SA0001 のような原典の表番号
+  - name: census_year
+    title: 調査年
+  - name: file
+    title: ファイル名
+  - name: source_url
+    title: ファイルの URL
+  - name: page_url
+    title: 掲載ページの URL
+  - name: rows
+    title: 読んだ行数
+  - name: sha256
+    title: ファイルの sha256
+  - name: bytes
+    title: バイト数
+  - name: media_type
+    title: メディアタイプ
+  - name: retrieved_at
+    title: 取得した日時
+    description: UTC
+  - name: etag
+    title: ETag
+    description: 取得したときの応答の ETag ヘッダー。無ければ NULL
+  - name: last_modified
+    title: Last-Modified
+    description: 取得したときの応答の Last-Modified ヘッダー。無ければ NULL

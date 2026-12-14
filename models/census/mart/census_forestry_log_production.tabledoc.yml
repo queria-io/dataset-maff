@@ -1,0 +1,73 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title:
+  ja: 農林業センサス 農業集落別 林業経営体 素材生産を行った経営体数と素材生産量
+  en: "Census of Agriculture and Forestry by agricultural community: Forestry management entities producing logs and the volume produced"
+description:
+  ja: |-
+    2005〜2025 年の農林業センサスの農業集落別集計「林業経営体_素材生産を行った経営体数と素材生産量」（SA8005）です。1 行が 1 つの調査年の 1 つの地域で、2025 年の農業集落の区域に組み替えた値です。全国・都道府県・市区町村・旧市区町村の集計の行もあり、area_level で分けられます。
+
+    - 原典の「-」（該当なし・0）は 0、「x」（秘匿）、「…」（その年に調査していない項目）、「@」（地域の範囲が変わって昔の値が分からない）は NULL です。秘匿の値がある行は has_suppressed_values が true です
+    - 項目は調査年によって有無が違います。その年に無い項目は NULL です。項目の列の説明に原典の備考があります
+    - 農業集落の行の agricultural_community_code で、farmland.fields（筆ポリゴン）やほかの census の表と結合できます
+  en: |-
+    The tabulation "Forestry management entities producing logs and the volume produced" (SA8005) of the 2005 to 2025 Census of Agriculture and Forestry by agricultural community. Each row is one area in one census year, with values recompiled to the agricultural community boundaries of 2025. There are also total rows for the nation, prefectures, municipalities and former municipalities, which area_level tells apart.
+
+    - "-" (none, zero) in the source is 0. "x" (suppressed), "…" (not surveyed that year) and "@" (unknown after a boundary change) are NULL. Rows with a suppressed value have has_suppressed_values set to true
+    - Which items exist differs by census year. An item that does not exist in a year is NULL. The column descriptions carry the notes of the source
+    - Join on agricultural_community_code of the community rows to farmland.fields (Fude Polygon) and the other census tables
+primary_key: [census_year, area_code]
+sources: [2025-sa]
+columns:
+  - name: census_year
+    title: 調査年
+    description: 農林業センサスの年（2005・2010・2015・2020・2025）
+    dimension: categorical
+  - name: area_code
+    title: 地域コード
+    description: 原典の key（10 桁）。都道府県 2 桁・市区町村 3 桁・旧市区町村 2 桁・農業集落 3 桁で、集計の行は下の桁が 0
+  - name: area_level
+    title: 地域の単位
+    description: 全国 / 都道府県 / 市区町村 / 旧市区町村 / 農業集落
+    dimension: categorical
+  - name: prefecture_code
+    title: 都道府県コード
+    entity: prefecture
+  - name: city_code
+    title: 市区町村コード（5 桁）
+    description: 検査数字なし。全国と都道府県の行は NULL
+    entity: city
+  - name: local_government_code
+    title: 全国地方公共団体コード
+    description: city_code に検査数字を付けた 6 桁
+    entity: city
+  - name: agricultural_community_code
+    title: 農業集落コード
+    description: 10 桁。農業集落の行だけに入る。farmland.fields の agricultural_community_code と結合できる
+  - name: prefecture_name
+    title: 都道府県名
+  - name: city_name
+    title: 市区町村名
+  - name: old_municipality_name
+    title: 旧市区町村名
+    description: 1950 年 2 月 1 日時点の市区町村
+  - name: agricultural_community_name
+    title: 農業集落名
+  - name: has_suppressed_values
+    title: 秘匿の値がある
+    description: 原典で「x」（秘匿）のセルがある行は true。秘匿のセルは NULL
+  - name: "計_実経営体数"
+    title: "計_実経営体数（経営体）"
+  - name: "計_素材生産量"
+    title: "計_素材生産量（m³）"
+  - name: "保有山林の素材生産量_経営体数"
+    title: "保有山林の素材生産量_経営体数（経営体）"
+  - name: "保有山林の素材生産量_素材生産量"
+    title: "保有山林の素材生産量_素材生産量（m³）"
+  - name: "受託もしくは立木買いによる素材生産量_経営体数"
+    title: "受託もしくは立木買いによる素材生産量_経営体数（経営体）"
+  - name: "受託もしくは立木買いによる素材生産量_素材生産量"
+    title: "受託もしくは立木買いによる素材生産量_素材生産量（m³）"
+  - name: "受託もしくは立木買いによる素材生産量_うち、立木買い_経営体数"
+    title: "受託もしくは立木買いによる素材生産量_うち、立木買い_経営体数（経営体）"
+  - name: "受託もしくは立木買いによる素材生産量_うち、立木買い_素材生産量"
+    title: "受託もしくは立木買いによる素材生産量_うち、立木買い_素材生産量（m³）"

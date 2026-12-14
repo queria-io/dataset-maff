@@ -1,0 +1,77 @@
+SA0001	management_entities	Agricultural and forestry management entities surveyed
+SA0002	management_entities_by_organization	Agricultural and forestry management entities by type of organization
+SA1009	farm_entities_by_organization	Agricultural management entities by type of organization
+SA1011	farm_entities_by_sales	Agricultural management entities by value of agricultural sales
+SA1012	farm_entities_by_main_sales_sector	Agricultural management entities by sector with the largest sales
+SA1014	farm_entities_by_farming_type	Agricultural management entities by type of farming organization
+SA1019	farm_entities_by_related_business	Agricultural management entities by type of agriculture-related business
+SA1024	farm_cultivated_land	Cultivated land of agricultural management entities
+SA1025	farm_entities_by_cultivated_area	Agricultural management entities by size of cultivated land
+SA1026	farm_cultivated_area_by_size	Cultivated land area by size of cultivated land of agricultural management entities
+SA1037	farm_rented_in_land	Agricultural management entities with rented-in land and its area
+SA1040	farm_rented_out_land	Agricultural management entities with rented-out land and its area
+SA1118	farm_entities_by_manager_age	Agricultural management entities by age group of the manager
+SA1053	farm_machinery	Agricultural management entities owning farm machinery and the number of machines
+SA1054	farm_managers_and_officers	Managers and officers of agricultural management entities
+SA1055	farm_household_members_and_officers	Household members, officers and members of agricultural management entities
+SA1059	farm_regular_employees	Regular employees of agricultural management entities
+SA1062	farm_temporary_employees	Temporary employees of agricultural management entities
+SA1065	farm_entities_by_crop	Agricultural management entities by type of crops planted for sale
+SA1066	farm_crop_area	Planted area by type of crops planted for sale
+SA1067	farm_entities_by_rice_area	Agricultural management entities by size of paddy rice planted for sale
+SA1090	farm_livestock	Agricultural management entities raising livestock for sale and the number of animals
+SA1107	farm_contracted_work_by_sector	Agricultural management entities that took on contracted farm work, by sector
+SA1111	farm_contracted_rice_work	Agricultural management entities by type of contracted paddy rice work and its area
+SA1112	farm_organic	Agricultural management entities practicing organic farming, by crop, and their planted area
+SA1113	farm_blue_return	Agricultural management entities filing blue tax returns
+SA1114	farm_data_use	Agricultural management entities using data in farming
+SA1115	farm_entities_by_successor	Agricultural management entities by status of securing a successor
+SA1116	farm_exports	Agricultural management entities exporting agricultural products
+SA1117	farm_processed_exports	Agricultural management entities exporting processed products of agriculture-related businesses
+SA4001	individual_entities_by_income_dependence	Individual management entities by dependence on agricultural income
+SA4002	individual_workers_by_age	Farm workers of individual management entities by age group
+SA4003	individual_core_workers_by_age	Core farm workers of individual management entities by age group
+SA4004	individual_average_age	Average age in individual management entities
+SA4005	individual_regular_employees	Regular employees of individual management entities
+SA4006	individual_temporary_employees	Temporary employees of individual management entities
+SA6001	organization_officers	Officers and members of organized management entities
+SA6002	organization_regular_employees	Regular employees of organized management entities
+SA6003	organization_temporary_employees	Temporary employees of organized management entities
+SA3025	commercial_farms_by_cultivated_area	Commercial farm households by size of cultivated land
+SA3026	commercial_farms_cultivated_area_by_size	Cultivated land area by size of cultivated land of commercial farm households
+SA3043	commercial_farms_abandoned_land	Commercial farm households with abandoned cultivated land and its area
+SA3114	commercial_farms_by_main_side_job	Commercial farm households by main or side business
+SA3115	commercial_farms_by_full_part_time	Commercial farm households by full-time or part-time farming
+SA3119	commercial_farms_by_successor	Commercial farm households by presence of a successor
+SA3120	commercial_farms_cultivated_area_by_successor	Cultivated land area of commercial farm households by presence of a successor
+SA3131	commercial_farms_workers_by_age	Farm workers of commercial farm households by age group
+SA3133	commercial_farms_farming_population_by_age	Farming population of commercial farm households by age group
+SA3135	commercial_farms_core_workers_by_age	Core farm workers of commercial farm households by age group
+SA3137	commercial_farms_average_age	Average age in commercial farm households
+SA5194	farm_households	Total farm households
+SA5200	farm_households_cultivated_land	Farm households with cultivated land and its area (all and self-sufficient farm households)
+SA5201	farm_households_abandoned_land	Households with abandoned cultivated land and its area (all, self-sufficient and land-owning non-farm households)
+SA7001	community_time_to_did	Agricultural communities by travel time to the nearest densely inhabited district
+SA7002	community_cultivated_area	Cultivated land area of agricultural communities
+SA7003	community_meetings	Meetings held in agricultural communities
+SA7007	community_activities	Community activities carried out in agricultural communities
+SA7004	community_farming_associations	Presence of farming associations in agricultural communities
+SA7008	community_activities_with_partners	Community activities with city residents, NPOs, schools and companies
+SA7005	community_resource_conservation	Conservation of local resources in agricultural communities
+SA7009	community_conservation_with_partners	Conservation with city residents, NPOs, schools and companies
+SA7006	community_legal_designations	Legal area designations of agricultural communities
+SA7012	communities_by_farm_households	Agricultural communities by number of farm households
+SA7013	communities_by_total_area	Agricultural communities by total land area
+SA7014	communities_by_cultivated_area	Agricultural communities by cultivated land area
+SA7015	communities_by_paddy_area	Agricultural communities by paddy field area
+SA7016	communities_by_paddy_ratio	Agricultural communities by ratio of paddy fields
+SA8001	forestry_entities_by_organization	Forestry management entities by type of organization
+SA8002	forestry_held_forest	Forest held by forestry management entities
+SA8003	forestry_entities_by_forest_area	Forestry management entities by size of forest held
+SA8004	forestry_forest_area_by_size	Forest area by size of forest held by forestry management entities
+SA8005	forestry_log_production	Forestry management entities producing logs and the volume produced
+SA8006	forestry_entities_by_log_production	Forestry management entities by volume of logs produced
+SA8007	forestry_work	Forestry management entities that did forestry work in their own forest in the past year, by type of work, and the area
+SA8008	forestry_contracted_work	Forestry management entities that took on contracted forestry work and the area
+SA8009	forest_households	Forest households and the forest area they hold
+SA8010	forest_households_by_forest_area	Forest households by size of forest held
