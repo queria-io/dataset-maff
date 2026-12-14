@@ -14,7 +14,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v5
       # 共通のスクリプト (dataset-shared) を main で取得する
@@ -24,9 +24,5 @@ jobs:
       - run: uv run python -c "import main; main.download_fude()"
         env:
           MAFF_PREFECTURES: "13,14"
-      - run: uv run python -c "from pipelines.census import download_census; download_census()"
-        env:
-          MAFF_CENSUS_TABLES: "SA0001,SA1024,SA4004,SA7009"
-          MAFF_CENSUS_YEARS: "2020,2025"
-      - run: uv run python -c "from pipelines import plans; plans.download_plans(); plans.build_plans_parquet()"
-      - run: uv run dbt build --profiles-dir ci
+      # 一時的な確認用のブランチ: センサスの全表・全年を表ごとに通す（main には入れない）
+      - run: PYTHONPATH=. uv run python check/fullcheck.py
