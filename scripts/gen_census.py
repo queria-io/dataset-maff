@@ -90,6 +90,17 @@ def qualify(items: list[dict]) -> list[dict]:
     return out
 
 
+# 仕様に無いが、古い年の Excel にだけある列。SA7001 の 2005〜2015 年の表は交通手段（徒歩・自動車・公共交通機関）の
+# 区別が無い 1 組の列なので、交通手段別の列とは別の列にする
+TIME_TO_DID_UNSPLIT = "2005〜2015 年の表の値。この年の表は交通手段（徒歩・自動車・公共交通機関）の区別が無い"
+EXTRA_ITEMS = {
+    "SA7001": [
+        {"name": f"交通手段の区別なし_{n}", "type": "BIGINT", "unit": "集落", "note": "", "source_name": n, "description": TIME_TO_DID_UNSPLIT}
+        for n in ["計", "15分未満", "15分～30分", "30分～1時間", "1時間～1時間半", "1時間半以上", "計測不能"]
+    ],
+}
+
+
 def read_spec(path: Path) -> dict[str, dict]:
     book = CalamineWorkbook.from_path(str(path))
     spec = {}
@@ -102,7 +113,7 @@ def read_spec(path: Path) -> dict[str, dict]:
             for r in rows
             if r and isinstance(r[0], float) and r[0] > KEYS
         ]
-        spec[sheet] = {"title_ja": re.sub(r"_\s+", "_", title), "items": qualify(items)}
+        spec[sheet] = {"title_ja": re.sub(r"_\s+", "_", title), "items": qualify(items) + EXTRA_ITEMS.get(sheet, [])}
     return spec
 
 
@@ -122,6 +133,7 @@ def tabledoc(t: dict) -> str:
     columns = "".join(
         f"  - name: {yaml_str(i['name'])}\n    title: {yaml_str(i['name'] + (f'（{i['unit']}）' if i['unit'] else ''))}\n"
         + (f"    description: {yaml_str('原典の備考: ' + i['note'])}\n" if i["note"] else "")
+        + (f"    description: {yaml_str(i['description'])}\n" if i.get("description") else "")
         for i in t["items"]
     )
     return f"""\
