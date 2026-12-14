@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 NAMES = ROOT / "scripts" / "census_names.tsv"
 TABLES = ROOT / "pipelines" / "census_tables.json"
 MODELS = ROOT / "models" / "census"
+COUNT_UNITS = {"経営体", "人", "集落", "戸", "人日", "頭", "台", "羽", "回"}
 KEYS = 10  # key … データ年次 までは表に共通の列
 
 AREA_COLUMNS = """\
@@ -63,8 +64,9 @@ AREA_COLUMNS = """\
 def column_type(name: str, kind: str, unit: str) -> str:
     if kind == "文字列":
         return "VARCHAR"
-    # 平均年齢と ha の面積は小数があり得るので、整数でも DOUBLE にする
-    return "DOUBLE" if unit in ("歳", "ha") else "BIGINT"
+    # 数える単位（経営体・人・戸など）だけ整数にする。平均年齢と面積（a・ha）・体積は小数があり得る
+    # （2005 年の SA1066 の作付面積 a に小数がある）
+    return "BIGINT" if unit in COUNT_UNITS else "DOUBLE"
 
 
 def qualify(items: list[dict]) -> list[dict]:

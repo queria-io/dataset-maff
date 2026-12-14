@@ -92,32 +92,43 @@ def cell(value, kind: str) -> tuple[str, bool]:
     return repr(float(value)), False
 
 
+def name_key(value) -> str:
+    """項目名の比べ方: NFKC で揃え、空白を除き、波ダッシュの違い（～ 〜 ~）を無くす。"""
+    return re.sub(r"[〜~]", "～", re.sub(r"\s", "", unicodedata.normalize("NFKC", str(value or ""))))
+
+
 def item_positions(header: list, items: list[dict], name: str) -> list[int]:
     """仕様の項目ごとに、Excel の何列目かを返す（Excel に無い項目は -1）。
 
-    項目名は NFKC で揃え、空白を除いて比べる。同じ名前の項目（地域資源の「農地」が都市住民と
-    ＮＰＯ・学校・企業の 2 回出るなど）があるので、仕様の並びの順に前から探す。Excel の列は
-    すべて仕様のどれかに当たらなければ止める。
+    1. 名前で探す。同じ名前の項目（地域資源の「農地」が都市住民と ＮＰＯ・学校・企業の 2 回出るなど）は、
+       仕様の順に、まだ使っていない列を前から当てる。古い年の表は列が少なく、並びも違うことがある
+    2. 名前で当たらない列が残り、列の数が仕様の項目数と同じで、名前の違う列が少なければ、並びで当てる。
+       仕様（format_sa.xlsx）と Excel で項目名の書き方が違うことがあるため（「農業組合法人」と
+       「農事組合法人」、「100.0～150.0」と「100～150」、「推進」と「促進」など）
+    3. どちらでも当たらなければ止める
     """
     keys = [str(h).strip() for h in header[: len(KEY_COLUMNS) + 1]]
     if keys != [*KEY_COLUMNS, "データ年次"]:
         raise RuntimeError(f"{name}: 先頭の列が仕様と違う: {keys}")
-    norm = lambda v: re.sub(r"\s", "", unicodedata.normalize("NFKC", str(v or "")))
-    columns = [norm(h) for h in header[len(keys):]]
-    positions, used, at = [], set(), 0
-    for item in items:
-        source = norm(item["source_name"])
-        found = next((n for n in range(at, len(columns)) if columns[n] == source and n not in used), None)
-        if found is None:
-            positions.append(-1)
-            continue
-        used.add(found)
-        positions.append(len(keys) + found)
-        at = found + 1
-    unmatched = [header[len(keys) + n] for n, c in enumerate(columns) if c and n not in used]
-    if unmatched:
-        raise RuntimeError(f"{name}: 仕様に当たらない列: {unmatched}（Excel の列: {header[len(keys):]}）")
-    return positions
+    raw = list(header[len(keys):])
+    while raw and name_key(raw[-1]) == "":
+        raw.pop()
+    columns = [name_key(h) for h in raw]
+    sources = [name_key(i["source_name"]) for i in items]
+    positions, used = [], set()
+    for source in sources:
+        found = next((n for n, c in enumerate(columns) if c == source and n not in used), None)
+        if found is not None:
+            used.add(found)
+        positions.append(-1 if found is None else len(keys) + found)
+    unmatched = [n for n, c in enumerate(columns) if c and n not in used]
+    if not unmatched:
+        return positions
+    differ = [(raw[n], items[n]["source_name"]) for n in range(len(columns)) if columns[n] != sources[n]] if len(columns) == len(items) else None
+    if differ is not None and len(differ) <= max(3, len(items) // 5):
+        logger.warning("  %s: 項目名が仕様と違う列を並びで当てた（Excel, 仕様）: %s", name, differ)
+        return [len(keys) + n for n in range(len(items))]
+    raise RuntimeError(f"{name}: 仕様に当たらない列: {[raw[n] for n in unmatched]}（Excel の列: {raw}）")
 
 
 def append_rows(xlsx: Path, year: int, items: list[dict], out, seen: set[str]) -> int:
@@ -161,11 +172,20 @@ def write_parquet(tsv: Path, items: list[dict], path: Path) -> int:
     return con.execute(f"SELECT count(*) FROM '{path.as_posix()}'").fetchone()[0]
 
 
+# 読まない表と年。列が仕様のどの項目か決められないもの
+SKIPPED = {
+    ("SA7001", 2005): "2005 年の表は交通手段（徒歩・自動車・公共交通機関）の区別が無く、仕様のどの列か決められない",
+}
+
+
 def build_table(table: dict, files: dict[int, list[str]], records: list[dict]) -> None:
     WORK.mkdir(parents=True, exist_ok=True)
     tsv = WORK / f"{table['code']}.tsv"
     with tsv.open("w") as out:
         for year, urls in sorted(files.items()):
+            if (table["code"], year) in SKIPPED:
+                logger.info("  %s %d 年は読まない: %s", table["code"], year, SKIPPED[(table["code"], year)])
+                continue
             seen: set[str] = set()
             for url in urls:
                 xlsx = WORK / url.rsplit("/", 1)[1]
