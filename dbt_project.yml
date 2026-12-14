@@ -32,6 +32,14 @@ models:
       # 設定はスキーマに付く (dbt は __dbt_tmp に書いてから改名するので、テーブルに付けても効かない)
       # PR のビルド確認（ci/profiles.yml、target ci）は DuckLake でないので付けない
       +pre-hook: "{{ \"CALL maff.set_option('parquet_row_group_size', 8192, schema => 'farmland')\" if target.name != 'ci' else '' }}"
+    census:
+      # 表ごとに 2005〜2025 年の約 80 万行。raw と stg は mart の中で展開する
+      raw:
+        +materialized: ephemeral
+      stg:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
     plans:
       raw:
         +materialized: ephemeral

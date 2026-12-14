@@ -1,4 +1,4 @@
-# 農林水産省 筆ポリゴン
+# 農林水産省 筆ポリゴンと農林業センサス農業集落別データ
 
 農林水産省の筆ポリゴン（農地の区画情報）を、SQL で集計・地図表示できるテーブルにしたデータセットです。全国の田と畑を 1 枚ずつ区画の形で収録しています。農地の場所と広さを地図で見る、市区町村や農業集落ごとに田畑の数や面積を数える、農林業センサスの農業集落別の数字と結合する、といった使い方ができます。
 
@@ -41,6 +41,42 @@ ORDER BY hectares DESC;
 ## 変換方法
 
 都道府県ごとの分割 zip を取得して結合し、中の FlatGeobuf を DuckDB の spatial 拡張で読んで Parquet にします。全国で zip が 5.4GB あるため、都道府県ごとに Parquet にした直後に zip と FlatGeobuf を削除します。Parquet が既にある都道府県は取得し直しません。都道府県を絞るときは環境変数 `MAFF_PREFECTURES`（都道府県コードのカンマ区切り）を使います。
+
+## 農林業センサス 農業集落別（census）
+
+農林水産省「[地域の農業を見て・知って・活かすDB](https://www.maff.go.jp/j/tokei/census/shuraku_data/2025/sa/2025/sa_2025.html)」の農林業センサス農業集落別データを、原典の表（SA0001 など 77 表）ごとのテーブルにしています。2005・2010・2015・2020・2025 年の値を、2025 年の農業集落の区域に組み替えたもので収録しています。
+
+- 1 行が 1 つの調査年の 1 つの地域です。農業集落の行のほか、都道府県・市区町村・旧市区町村の集計の行があり、`area_level` で分けられます
+- 項目の列名は原典の項目名のままです（例: `経営耕地総面積`）。面積の単位は原典のまま（a か ha）で、列の説明に単位があります
+- 原典の「-」は 0、「x」（秘匿）と「…」（その年に無い項目）は NULL です。秘匿の値がある行は `has_suppressed_values` が true です
+- 表と項目によって収録年が違います（販売農家の表 `commercial_farms_*` は 2025 年に無い、など）。その年に無い表は行が無く、その年に無い項目は NULL です
+- 農業集落の行の `agricultural_community_code` で `farmland.fields` と結合できます
+- 元の Excel の一覧は `census.source_files` にあります
+
+| テーブル | 内容 |
+| --- | --- |
+| `census.farm_cultivated_land` | 農業経営体の経営耕地の状況（田・畑・樹園地の経営体数と面積） |
+| `census.individual_workers_by_age` | 個人経営体の年齢階層別の農業従事者数 |
+| `census.community_*` / `census.communities_*` | 地域調査（DID までの所要時間、寄り合い、地域資源の保全など） |
+| `census.forestry_*` / `census.forest_households*` | 林業経営体と林家 |
+| ほか 70 表 | 表の一覧は `scripts/census_names.tsv` |
+
+農業集落ごとの経営耕地面積（ha）の 2005 年からの変化（北海道の上位）:
+
+```sql
+SELECT agricultural_community_code, city_name, agricultural_community_name,
+       max(経営耕地総面積) FILTER (census_year = 2005) / 100 AS ha_2005,
+       max(経営耕地総面積) FILTER (census_year = 2025) / 100 AS ha_2025
+FROM maff.census.farm_cultivated_land
+WHERE area_level = '農業集落' AND prefecture_code = '01'
+GROUP BY ALL
+ORDER BY ha_2025 DESC NULLS LAST
+LIMIT 20;
+```
+
+表と項目（列名と型）は `pipelines/census_tables.json` にあり、原典の仕様の Excel（format_sa.xlsx）から `scripts/gen_census.py` で作ります。モデルと tabledoc も同じスクリプトが作るので、手で直さず、仕様が変わったらスクリプトを回してください。Excel の列が仕様と合わないときは、パイプラインが止まります。表を絞るときは環境変数 `MAFF_CENSUS_TABLES`（表番号のカンマ区切り）、調査年を絞るときは `MAFF_CENSUS_YEARS` を使います。
+
+- 出典の表記: 「農林業センサス 農業集落別データ」（農林水産省）を加工して作成。農林水産省のサイトの利用規約（公共データ利用規約 第1.0版に準拠）によります
 
 ## 計画・通知等（plans）
 

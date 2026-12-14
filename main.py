@@ -1,7 +1,8 @@
 """農林水産省 筆ポリゴンのデータパイプライン。
 
 1. fude: 都道府県ごとの分割 zip を取り、Parquet にする
-2. dbt: dbt ビルド
+2. census: 農林業センサスの農業集落別データの Excel を取り、表ごとの Parquet にする
+3. dbt: dbt ビルド
 """
 
 import logging
@@ -9,6 +10,7 @@ import logging
 from dbt.cli.main import dbtRunner
 
 from pipelines import plans
+from pipelines.census import download_census
 from pipelines.fude import download_fude
 
 # dbt を読み込むとルートロガーが先に設定されるので、force で上書きする
@@ -25,14 +27,17 @@ def dbt_build():
 
 
 def main():
-    logger.info("1/3: fude (筆ポリゴン)")
+    logger.info("1/4: fude (筆ポリゴン)")
     download_fude()
 
-    logger.info("2/3: plans (行政事業レビューが挙げる計画・通知等)")
+    logger.info("2/4: census (農林業センサス 農業集落別)")
+    download_census()
+
+    logger.info("3/4: plans (行政事業レビューが挙げる計画・通知等)")
     plans.download_plans()
     plans.build_plans_parquet()
 
-    logger.info("3/3: dbt build")
+    logger.info("4/4: dbt build")
     dbt_build()
 
 
