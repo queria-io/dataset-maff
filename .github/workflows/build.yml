@@ -25,4 +25,4 @@ jobs:
         env:
           MAFF_PREFECTURES: "13,14"
       # 一時的な確認用のブランチ: センサスの全表・全年を表ごとに通す（main には入れない）
-      - run: PYTHONPATH=. uv run python check/peek.py
+      - run: FULLCHECK_ONLY=SA7001 PYTHONPATH=. uv run python check/fullcheck.py
