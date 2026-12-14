@@ -20,6 +20,7 @@ import logging
 import os
 import re
 import time
+import unicodedata
 from pathlib import Path
 from urllib.parse import urljoin
 
@@ -92,18 +93,31 @@ def cell(value, kind: str) -> tuple[str, bool]:
 
 
 def item_positions(header: list, items: list[dict], name: str) -> list[int]:
-    """仕様の項目ごとに、Excel の何列目かを返す。並びが仕様どおりでなければ名前で探す。"""
+    """仕様の項目ごとに、Excel の何列目かを返す（Excel に無い項目は -1）。
+
+    項目名は NFKC で揃え、空白を除いて比べる。同じ名前の項目（地域資源の「農地」が都市住民と
+    ＮＰＯ・学校・企業の 2 回出るなど）があるので、仕様の並びの順に前から探す。Excel の列は
+    すべて仕様のどれかに当たらなければ止める。
+    """
     keys = [str(h).strip() for h in header[: len(KEY_COLUMNS) + 1]]
     if keys != [*KEY_COLUMNS, "データ年次"]:
         raise RuntimeError(f"{name}: 先頭の列が仕様と違う: {keys}")
-    columns = [str(h).strip() for h in header[len(keys):]]
-    sources = [i["source_name"] for i in items]
-    if columns == sources:
-        return [len(keys) + n for n in range(len(items))]
-    unknown = [c for c in columns if c and c not in sources]
-    if unknown or any(columns.count(s) != 1 for s in sources if s in columns):
-        raise RuntimeError(f"{name}: 列が仕様と違う: 仕様にない {unknown}")
-    return [len(keys) + columns.index(s) if s in columns else -1 for s in sources]
+    norm = lambda v: re.sub(r"\s", "", unicodedata.normalize("NFKC", str(v or "")))
+    columns = [norm(h) for h in header[len(keys):]]
+    positions, used, at = [], set(), 0
+    for item in items:
+        source = norm(item["source_name"])
+        found = next((n for n in range(at, len(columns)) if columns[n] == source and n not in used), None)
+        if found is None:
+            positions.append(-1)
+            continue
+        used.add(found)
+        positions.append(len(keys) + found)
+        at = found + 1
+    unmatched = [header[len(keys) + n] for n, c in enumerate(columns) if c and n not in used]
+    if unmatched:
+        raise RuntimeError(f"{name}: 仕様に当たらない列: {unmatched}（Excel の列: {header[len(keys):]}）")
+    return positions
 
 
 def append_rows(xlsx: Path, year: int, items: list[dict], out, seen: set[str]) -> int:
