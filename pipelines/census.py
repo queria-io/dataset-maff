@@ -173,20 +173,11 @@ def write_parquet(tsv: Path, items: list[dict], path: Path) -> int:
 
 
 # 読まない表と年。列が仕様のどの項目か決められないもの
-SKIPPED = {
-    ("SA7001", 2005): "2005 年の表は交通手段（徒歩・自動車・公共交通機関）の区別が無く、仕様のどの列か決められない",
-    ("SA7001", 2010): "2010 年の表は交通手段（徒歩・自動車・公共交通機関）の区別が無く、仕様のどの列か決められない",
-}
-
-
 def build_table(table: dict, files: dict[int, list[str]], records: list[dict]) -> None:
     WORK.mkdir(parents=True, exist_ok=True)
     tsv = WORK / f"{table['code']}.tsv"
     with tsv.open("w") as out:
         for year, urls in sorted(files.items()):
-            if (table["code"], year) in SKIPPED:
-                logger.info("  %s %d 年は読まない: %s", table["code"], year, SKIPPED[(table["code"], year)])
-                continue
             seen: set[str] = set()
             for url in urls:
                 xlsx = WORK / url.rsplit("/", 1)[1]
