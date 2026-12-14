@@ -6,13 +6,13 @@ description:
   ja: |-
     2005〜2025 年の農林業センサスの農業集落別集計「農業経営体_販売目的で作付け（栽培）した作物の類別作付（栽培）経営体数」（SA1065）です。1 行が 1 つの調査年の 1 つの地域で、2025 年の農業集落の区域に組み替えた値です。全国・都道府県・市区町村・旧市区町村の集計の行もあり、area_level で分けられます。
 
-    - 原典の「-」（該当なし・0）は 0、「x」（秘匿）と「…」（その年に調査していない項目）は NULL です。秘匿の値がある行は has_suppressed_values が true です
+    - 原典の「-」（該当なし・0）は 0、「x」（秘匿）、「…」（その年に調査していない項目）、「@」（地域の範囲が変わって昔の値が分からない）は NULL です。秘匿の値がある行は has_suppressed_values が true です
     - 項目は調査年によって有無が違います。その年に無い項目は NULL です。項目の列の説明に原典の備考があります
     - 農業集落の行の agricultural_community_code で、farmland.fields（筆ポリゴン）やほかの census の表と結合できます
   en: |-
     The tabulation "Agricultural management entities by type of crops planted for sale" (SA1065) of the 2005 to 2025 Census of Agriculture and Forestry by agricultural community. Each row is one area in one census year, with values recompiled to the agricultural community boundaries of 2025. There are also total rows for the nation, prefectures, municipalities and former municipalities, which area_level tells apart.
 
-    - "-" (none, zero) in the source is 0. "x" (suppressed) and "…" (not surveyed that year) are NULL. Rows with a suppressed value have has_suppressed_values set to true
+    - "-" (none, zero) in the source is 0. "x" (suppressed), "…" (not surveyed that year) and "@" (unknown after a boundary change) are NULL. Rows with a suppressed value have has_suppressed_values set to true
     - Which items exist differs by census year. An item that does not exist in a year is NULL. The column descriptions carry the notes of the source
     - Join on agricultural_community_code of the community rows to farmland.fields (Fude Polygon) and the other census tables
 primary_key: [census_year, area_code]

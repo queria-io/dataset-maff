@@ -48,7 +48,7 @@ ORDER BY hectares DESC;
 
 - 1 行が 1 つの調査年の 1 つの地域です。農業集落の行のほか、都道府県・市区町村・旧市区町村の集計の行があり、`area_level` で分けられます
 - 項目の列名は原典の項目名のままです（例: `経営耕地総面積`）。面積の単位は原典のまま（a か ha）で、列の説明に単位があります
-- 原典の「-」は 0、「x」（秘匿）と「…」（その年に無い項目）は NULL です。秘匿の値がある行は `has_suppressed_values` が true です
+- 原典の「-」は 0、「x」（秘匿）、「…」（その年に無い項目）、「@」（地域の範囲が変わって昔の値が分からない）は NULL です。秘匿の値がある行は `has_suppressed_values` が true です
 - 表と項目によって収録年が違います（販売農家の表 `commercial_farms_*` は 2025 年に無い、など）。その年に無い表は行が無く、その年に無い項目は NULL です
 - 農業集落の行の `agricultural_community_code` で `farmland.fields` と結合できます
 - 元の Excel の一覧は `census.source_files` にあります

@@ -8,7 +8,7 @@
 表と項目（列名・型）は pipelines/census_tables.json（scripts/gen_census.py が仕様の Excel から作る）。
 Excel の列が仕様と合わないときは止める。
 
-- 「-」は 0、「x」（秘匿）と「…」（その年に無い項目）は NULL。秘匿のセルがある行は has_suppressed_values
+- 「-」は 0、「x」（秘匿）と「…」（その年に無い項目）と「@」（地域の範囲が変わって値が分からない）は NULL。秘匿のセルがある行は has_suppressed_values
 - 表を絞るときは MAFF_CENSUS_TABLES（SA0001 のような表番号のカンマ区切り）、
   調査年を絞るときは MAFF_CENSUS_YEARS。絞って外した表は、列だけの空の Parquet を書く
 
@@ -43,7 +43,7 @@ SOURCE_FILES = OUT / "source_file.ndjson"
 KEY_COLUMNS = ["key", "pref", "city", "kcity", "rcom", "pref_name", "city_name", "kcity_name", "rcom_name"]
 CODE_WIDTHS = {"key": 10, "pref": 2, "city": 3, "kcity": 2, "rcom": 3}
 SUPPRESSED = {"x", "X", "ｘ", "Ｘ"}
-NOT_APPLICABLE = {"", "…", "...", "‥"}
+NOT_APPLICABLE = {"", "…", "...", "‥", "@", "＠"}
 NULL = "\\N"
 
 
