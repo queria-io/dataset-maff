@@ -62,8 +62,14 @@ schemas:
       ja: 白書
       en: White papers
   - name: plans
-    title: 計画・通知等
+    title:
+      ja: 計画・通知等
+      en: Plans and notices
   - name: farmland
-    title: 筆ポリゴン
+    title:
+      ja: 筆ポリゴン
+      en: Farmland parcel polygons
   - name: census
-    title: 農林業センサス 農業集落別
+    title:
+      ja: 農林業センサス 農業集落別
+      en: Census of Agriculture and Forestry by rural community
