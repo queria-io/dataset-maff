@@ -29,4 +29,5 @@ jobs:
           MAFF_CENSUS_TABLES: "SA0001,SA1024,SA4004,SA7009"
           MAFF_CENSUS_YEARS: "2020,2025"
       - run: uv run python -c "from pipelines import plans; plans.download_plans(); plans.build_plans_parquet()"
+      - run: uv run python -c "from pipelines import white_papers; white_papers.download_white_papers()"
       - run: uv run dbt build --profiles-dir ci
