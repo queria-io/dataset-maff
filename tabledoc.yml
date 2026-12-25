@@ -34,6 +34,9 @@ language: ja
 licenses:
   - CC-BY-4.0
 sources:
+  - id: white_papers
+    title: 農林水産省の白書
+    url: https://www.maff.go.jp/j/wpaper/
   - id: rssystem
     title: 行政事業レビュー見える化サイト（行政改革推進本部事務局）
     url: https://rssystem.go.jp
@@ -54,6 +57,10 @@ contributors:
 spatial_coverage: [JP]
 update_frequency: yearly
 schemas:
+  - name: white_papers
+    title:
+      ja: 白書
+      en: White papers
   - name: plans
     title: 計画・通知等
   - name: farmland

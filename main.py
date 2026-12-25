@@ -9,7 +9,7 @@ import logging
 
 from dbt.cli.main import dbtRunner
 
-from pipelines import plans
+from pipelines import plans, white_papers
 from pipelines.census import download_census
 from pipelines.fude import download_fude
 
@@ -36,6 +36,8 @@ def main():
     logger.info("3/4: plans (行政事業レビューが挙げる計画・通知等)")
     plans.download_plans()
     plans.build_plans_parquet()
+    logger.info("white_papers (白書)")
+    white_papers.download_white_papers()
 
     logger.info("4/4: dbt build")
     dbt_build()

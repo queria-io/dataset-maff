@@ -20,6 +20,13 @@ vars:
 models:
   maff:
     +database: maff
+    white_papers:
+      raw:
+        +materialized: ephemeral
+      stg:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
     farmland:
       # 2,800 万行あるので、raw と stg はテーブルにせず mart の中で展開する
       raw:
