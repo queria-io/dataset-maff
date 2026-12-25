@@ -19,97 +19,195 @@ primary_key: [census_year, area_code]
 sources: [2025-sa]
 columns:
   - name: census_year
-    title: 調査年
-    description: 農林業センサスの年（2005・2010・2015・2020・2025）
+    title:
+      ja: 調査年
+      en: Survey year
+    description:
+      ja: 農林業センサスの年（2005・2010・2015・2020・2025）
+      en: Year of the Census of Agriculture and Forestry (2005, 2010, 2015, 2020, 2025)
     dimension: categorical
   - name: area_code
-    title: 地域コード
-    description: 原典の key（10 桁）。都道府県 2 桁・市区町村 3 桁・旧市区町村 2 桁・農業集落 3 桁で、集計の行は下の桁が 0
+    title:
+      ja: 地域コード
+      en: Area code
+    description:
+      ja: 原典の key（10 桁）。都道府県 2 桁・市区町村 3 桁・旧市区町村 2 桁・農業集落 3 桁で、集計の行は下の桁が 0
+      en: key in the source (10 digits). 2 digits prefecture, 3 digits municipality, 2 digits former municipality, 3 digits agricultural settlement; lower digits are 0 in aggregate rows
   - name: area_level
-    title: 地域の単位
-    description: 全国 / 都道府県 / 市区町村 / 旧市区町村 / 農業集落
+    title:
+      ja: 地域の単位
+      en: Area unit
+    description:
+      ja: 全国 / 都道府県 / 市区町村 / 旧市区町村 / 農業集落
+      en: Nationwide / prefecture / municipality / former municipality / agricultural settlement
     dimension: categorical
   - name: prefecture_code
-    title: 都道府県コード
+    title:
+      ja: 都道府県コード
+      en: Prefecture code
     entity: prefecture
   - name: city_code
-    title: 市区町村コード（5 桁）
-    description: 検査数字なし。全国と都道府県の行は NULL
+    title:
+      ja: 市区町村コード（5 桁）
+      en: Municipality code (5 digits)
+    description:
+      ja: 検査数字なし。全国と都道府県の行は NULL
+      en: Without check digit. NULL for nationwide and prefecture rows
     entity: city
   - name: local_government_code
-    title: 全国地方公共団体コード
-    description: city_code に検査数字を付けた 6 桁
+    title:
+      ja: 全国地方公共団体コード
+      en: Local government code
+    description:
+      ja: city_code に検査数字を付けた 6 桁
+      en: '6 digits: city_code with a check digit appended'
     entity: city
   - name: agricultural_community_code
-    title: 農業集落コード
-    description: 10 桁。農業集落の行だけに入る。farmland.fields の agricultural_community_code と結合できる
+    title:
+      ja: 農業集落コード
+      en: Agricultural settlement code
+    description:
+      ja: 10 桁。農業集落の行だけに入る。farmland.fields の agricultural_community_code と結合できる
+      en: 10 digits. Filled only in agricultural community rows. Can be joined with agricultural_community_code of farmland.fields
   - name: prefecture_name
-    title: 都道府県名
+    title:
+      ja: 都道府県名
+      en: Prefecture name
   - name: city_name
-    title: 市区町村名
+    title:
+      ja: 市区町村名
+      en: Municipality name
   - name: old_municipality_name
-    title: 旧市区町村名
-    description: 1950 年 2 月 1 日時点の市区町村
+    title:
+      ja: 旧市区町村名
+      en: Old municipality name
+    description:
+      ja: 1950 年 2 月 1 日時点の市区町村
+      en: Municipalities as of February 1, 1950
   - name: agricultural_community_name
-    title: 農業集落名
+    title:
+      ja: 農業集落名
+      en: Agricultural settlement name
   - name: has_suppressed_values
-    title: 秘匿の値がある
-    description: 原典で「x」（秘匿）のセルがある行は true。秘匿のセルは NULL
+    title:
+      ja: 秘匿の値がある
+      en: Has suppressed values
+    description:
+      ja: 原典で「x」（秘匿）のセルがある行は true。秘匿のセルは NULL
+      en: true for rows that have a cell with "x" (suppressed) in the source. Suppressed cells are NULL
   - name: "計"
-    title: "計（経営体）"
+    title:
+      ja: "計（経営体）"
+      en: Total (management entities)
   - name: "有機農業に取り組んでいない"
-    title: "有機農業に取り組んでいない（経営体）"
+    title:
+      ja: "有機農業に取り組んでいない（経営体）"
+      en: Not engaged in organic farming (management entities)
   - name: "有機農業に取り組んでいる_小計"
-    title: "有機農業に取り組んでいる_小計（経営体）"
+    title:
+      ja: "有機農業に取り組んでいる_小計（経営体）"
+      en: 'Engaged in organic farming: subtotal (management entities)'
   - name: "有機農業に取り組んでいる_有機JAS認証を受けている"
-    title: "有機農業に取り組んでいる_有機JAS認証を受けている（経営体）"
+    title:
+      ja: "有機農業に取り組んでいる_有機JAS認証を受けている（経営体）"
+      en: 'Engaged in organic farming: certified under organic JAS (management entities)'
   - name: "有機農業に取り組んでいる_有機JAS認証を受けていない"
-    title: "有機農業に取り組んでいる_有機JAS認証を受けていない（経営体）"
+    title:
+      ja: "有機農業に取り組んでいる_有機JAS認証を受けていない（経営体）"
+      en: 'Engaged in organic farming: not certified under organic JAS (management entities)'
   - name: "有機農業に取り組んでいる耕地がある_経営体数"
-    title: "有機農業に取り組んでいる耕地がある_経営体数（経営体）"
+    title:
+      ja: "有機農業に取り組んでいる耕地がある_経営体数（経営体）"
+      en: 'Has cultivated land under organic farming: number of management entities (management entities)'
   - name: "有機農業に取り組んでいる耕地がある_耕地実面積"
-    title: "有機農業に取り組んでいる耕地がある_耕地実面積（a）"
+    title:
+      ja: "有機農業に取り組んでいる耕地がある_耕地実面積（a）"
+      en: 'Has cultivated land under organic farming: actual cultivated land area (a)'
   - name: "有機農業に取り組んでいる耕地がある_牧草地_経営体数"
-    title: "有機農業に取り組んでいる耕地がある_牧草地_経営体数（経営体）"
+    title:
+      ja: "有機農業に取り組んでいる耕地がある_牧草地_経営体数（経営体）"
+      en: 'Has cultivated land under organic farming: pasture: number of management entities (management entities)'
   - name: "有機農業に取り組んでいる耕地がある_牧草地_面積"
-    title: "有機農業に取り組んでいる耕地がある_牧草地_面積（a）"
+    title:
+      ja: "有機農業に取り組んでいる耕地がある_牧草地_面積（a）"
+      en: 'Has cultivated land under organic farming: pasture: area (a)'
   - name: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_経営体数"
-    title: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_経営体数（経営体）"
+    title:
+      ja: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_経営体数（経営体）"
+      en: 'Has cultivated land under organic farming: certified under organic JAS: number of management entities (management entities)'
   - name: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_耕地実面積"
-    title: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_耕地実面積（a）"
+    title:
+      ja: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_耕地実面積（a）"
+      en: 'Has cultivated land under organic farming: certified under organic JAS: actual cultivated land area (a)'
   - name: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_牧草地_経営体数"
-    title: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_牧草地_経営体数（経営体）"
+    title:
+      ja: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_牧草地_経営体数（経営体）"
+      en: 'Has cultivated land under organic farming: certified under organic JAS: pasture: number of management entities (management entities)'
   - name: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_牧草地_実面積"
-    title: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_牧草地_実面積（a）"
+    title:
+      ja: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けている_牧草地_実面積（a）"
+      en: 'Has cultivated land under organic farming: certified under organic JAS: pasture: actual area (a)'
   - name: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_経営体数"
-    title: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_経営体数（経営体）"
+    title:
+      ja: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_経営体数（経営体）"
+      en: 'Has cultivated land under organic farming: not certified under organic JAS: number of management entities (management entities)'
   - name: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_耕地実面積"
-    title: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_耕地実面積（a）"
+    title:
+      ja: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_耕地実面積（a）"
+      en: 'Has cultivated land under organic farming: not certified under organic JAS: actual cultivated land area (a)'
   - name: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_牧草地_経営体数"
-    title: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_牧草地_経営体数（経営体）"
+    title:
+      ja: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_牧草地_経営体数（経営体）"
+      en: 'Has cultivated land under organic farming: not certified under organic JAS: pasture: number of management entities (management entities)'
   - name: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_牧草地_実面積"
-    title: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_牧草地_実面積（a）"
+    title:
+      ja: "有機農業に取り組んでいる耕地がある_有機JAS認証を受けていない_牧草地_実面積（a）"
+      en: 'Has cultivated land under organic farming: not certified under organic JAS: pasture: actual area (a)'
   - name: "有機農業に取り組んでいる_水稲_作付経営体数"
-    title: "有機農業に取り組んでいる_水稲_作付経営体数（経営体）"
+    title:
+      ja: "有機農業に取り組んでいる_水稲_作付経営体数（経営体）"
+      en: 'Engaged in organic farming: paddy rice: number of management entities planting (management entities)'
   - name: "有機農業に取り組んでいる_水稲_作付面積"
-    title: "有機農業に取り組んでいる_水稲_作付面積（a）"
+    title:
+      ja: "有機農業に取り組んでいる_水稲_作付面積（a）"
+      en: 'Engaged in organic farming: paddy rice: planted area (a)'
   - name: "有機農業に取り組んでいる_大豆_作付経営体数"
-    title: "有機農業に取り組んでいる_大豆_作付経営体数（経営体）"
+    title:
+      ja: "有機農業に取り組んでいる_大豆_作付経営体数（経営体）"
+      en: 'Engaged in organic farming: soybeans: number of management entities planting (management entities)'
   - name: "有機農業に取り組んでいる_大豆_作付面積"
-    title: "有機農業に取り組んでいる_大豆_作付面積（a）"
+    title:
+      ja: "有機農業に取り組んでいる_大豆_作付面積（a）"
+      en: 'Engaged in organic farming: soybeans: planted area (a)'
   - name: "有機農業に取り組んでいる_茶_栽培経営体数"
-    title: "有機農業に取り組んでいる_茶_栽培経営体数（経営体）"
+    title:
+      ja: "有機農業に取り組んでいる_茶_栽培経営体数（経営体）"
+      en: 'Engaged in organic farming: tea: number of management entities cultivating (management entities)'
   - name: "有機農業に取り組んでいる_茶_栽培面積"
-    title: "有機農業に取り組んでいる_茶_栽培面積（a）"
+    title:
+      ja: "有機農業に取り組んでいる_茶_栽培面積（a）"
+      en: 'Engaged in organic farming: tea: cultivated area (a)'
   - name: "有機農業に取り組んでいる_野菜_作付（栽培）経営体数"
-    title: "有機農業に取り組んでいる_野菜_作付（栽培）経営体数（経営体）"
+    title:
+      ja: "有機農業に取り組んでいる_野菜_作付（栽培）経営体数（経営体）"
+      en: 'Engaged in organic farming: vegetables: number of management entities planting (cultivating) (management entities)'
   - name: "有機農業に取り組んでいる_野菜_作付（栽培）面積"
-    title: "有機農業に取り組んでいる_野菜_作付（栽培）面積（a）"
+    title:
+      ja: "有機農業に取り組んでいる_野菜_作付（栽培）面積（a）"
+      en: 'Engaged in organic farming: vegetables: planted (cultivated) area (a)'
   - name: "有機農業に取り組んでいる_果樹_作付経営体数"
-    title: "有機農業に取り組んでいる_果樹_作付経営体数（経営体）"
+    title:
+      ja: "有機農業に取り組んでいる_果樹_作付経営体数（経営体）"
+      en: 'Engaged in organic farming: fruit trees: number of management entities planting (management entities)'
   - name: "有機農業に取り組んでいる_果樹_作付面積"
-    title: "有機農業に取り組んでいる_果樹_作付面積（a）"
+    title:
+      ja: "有機農業に取り組んでいる_果樹_作付面積（a）"
+      en: 'Engaged in organic farming: fruit trees: planted area (a)'
   - name: "有機農業に取り組んでいる_その他_作付（栽培）経営体数"
-    title: "有機農業に取り組んでいる_その他_作付（栽培）経営体数（経営体）"
+    title:
+      ja: "有機農業に取り組んでいる_その他_作付（栽培）経営体数（経営体）"
+      en: 'Engaged in organic farming: other: number of management entities planting (cultivating) (management entities)'
   - name: "有機農業に取り組んでいる_その他_作付（栽培）面積"
-    title: "有機農業に取り組んでいる_その他_作付（栽培）面積（a）"
+    title:
+      ja: "有機農業に取り組んでいる_その他_作付（栽培）面積（a）"
+      en: 'Engaged in organic farming: other: planted (cultivated) area (a)'

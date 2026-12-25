@@ -21,27 +21,51 @@ primary_key: [file]
 sources: [2025-mb]
 columns:
   - name: source_url
-    title: ファイルの URL
-    description: 結合した zip の行は NULL
+    title:
+      ja: ファイルの URL
+      en: File URL
+    description:
+      ja: 結合した zip の行は NULL
+      en: NULL for rows from combined zips
   - name: page_url
-    title: 掲載ページの URL
+    title:
+      ja: 掲載ページの URL
+      en: URL of the posting page
   - name: sha256
-    title: ファイルの sha256
+    title:
+      ja: ファイルの sha256
+      en: File sha256
   - name: bytes
-    title: バイト数
+    title:
+      ja: バイト数
+      en: Number of bytes
   - name: media_type
-    title: メディアタイプ
+    title:
+      ja: メディアタイプ
+      en: Media type
   - name: retrieved_at
-    title: 取得した日時
-    description: UTC。結合した zip の行は結合した日時
+    title:
+      ja: 取得した日時
+      en: Retrieval date and time
+    description:
+      ja: UTC。結合した zip の行は結合した日時
+      en: UTC. For rows of merged zips, the date and time of merging
   - name: etag
     title: ETag
-    description: 取得したときの応答の ETag ヘッダー。無ければ NULL
+    description:
+      ja: 取得したときの応答の ETag ヘッダー。無ければ NULL
+      en: ETag header of the response at retrieval. NULL if none
   - name: last_modified
     title: Last-Modified
-    description: 取得したときの応答の Last-Modified ヘッダー。無ければ NULL
+    description:
+      ja: 取得したときの応答の Last-Modified ヘッダー。無ければ NULL
+      en: Last-Modified header of the response at retrieval. NULL if none
   - name: file
-    title: ファイル名
+    title:
+      ja: ファイル名
+      en: File name
   - name: prefecture_code
-    title: 都道府県コード
+    title:
+      ja: 都道府県コード
+      en: Prefecture code
     entity: prefecture

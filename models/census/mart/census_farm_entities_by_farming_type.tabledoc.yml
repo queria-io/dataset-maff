@@ -19,138 +19,282 @@ primary_key: [census_year, area_code]
 sources: [2025-sa]
 columns:
   - name: census_year
-    title: 調査年
-    description: 農林業センサスの年（2005・2010・2015・2020・2025）
+    title:
+      ja: 調査年
+      en: Survey year
+    description:
+      ja: 農林業センサスの年（2005・2010・2015・2020・2025）
+      en: Year of the Census of Agriculture and Forestry (2005, 2010, 2015, 2020, 2025)
     dimension: categorical
   - name: area_code
-    title: 地域コード
-    description: 原典の key（10 桁）。都道府県 2 桁・市区町村 3 桁・旧市区町村 2 桁・農業集落 3 桁で、集計の行は下の桁が 0
+    title:
+      ja: 地域コード
+      en: Area code
+    description:
+      ja: 原典の key（10 桁）。都道府県 2 桁・市区町村 3 桁・旧市区町村 2 桁・農業集落 3 桁で、集計の行は下の桁が 0
+      en: key in the source (10 digits). 2 digits prefecture, 3 digits municipality, 2 digits former municipality, 3 digits agricultural settlement; lower digits are 0 in aggregate rows
   - name: area_level
-    title: 地域の単位
-    description: 全国 / 都道府県 / 市区町村 / 旧市区町村 / 農業集落
+    title:
+      ja: 地域の単位
+      en: Area unit
+    description:
+      ja: 全国 / 都道府県 / 市区町村 / 旧市区町村 / 農業集落
+      en: Nationwide / prefecture / municipality / former municipality / agricultural settlement
     dimension: categorical
   - name: prefecture_code
-    title: 都道府県コード
+    title:
+      ja: 都道府県コード
+      en: Prefecture code
     entity: prefecture
   - name: city_code
-    title: 市区町村コード（5 桁）
-    description: 検査数字なし。全国と都道府県の行は NULL
+    title:
+      ja: 市区町村コード（5 桁）
+      en: Municipality code (5 digits)
+    description:
+      ja: 検査数字なし。全国と都道府県の行は NULL
+      en: Without check digit. NULL for nationwide and prefecture rows
     entity: city
   - name: local_government_code
-    title: 全国地方公共団体コード
-    description: city_code に検査数字を付けた 6 桁
+    title:
+      ja: 全国地方公共団体コード
+      en: Local government code
+    description:
+      ja: city_code に検査数字を付けた 6 桁
+      en: '6 digits: city_code with a check digit appended'
     entity: city
   - name: agricultural_community_code
-    title: 農業集落コード
-    description: 10 桁。農業集落の行だけに入る。farmland.fields の agricultural_community_code と結合できる
+    title:
+      ja: 農業集落コード
+      en: Agricultural settlement code
+    description:
+      ja: 10 桁。農業集落の行だけに入る。farmland.fields の agricultural_community_code と結合できる
+      en: 10 digits. Filled only in agricultural community rows. Can be joined with agricultural_community_code of farmland.fields
   - name: prefecture_name
-    title: 都道府県名
+    title:
+      ja: 都道府県名
+      en: Prefecture name
   - name: city_name
-    title: 市区町村名
+    title:
+      ja: 市区町村名
+      en: Municipality name
   - name: old_municipality_name
-    title: 旧市区町村名
-    description: 1950 年 2 月 1 日時点の市区町村
+    title:
+      ja: 旧市区町村名
+      en: Old municipality name
+    description:
+      ja: 1950 年 2 月 1 日時点の市区町村
+      en: Municipalities as of February 1, 1950
   - name: agricultural_community_name
-    title: 農業集落名
+    title:
+      ja: 農業集落名
+      en: Agricultural settlement name
   - name: has_suppressed_values
-    title: 秘匿の値がある
-    description: 原典で「x」（秘匿）のセルがある行は true。秘匿のセルは NULL
+    title:
+      ja: 秘匿の値がある
+      en: Has suppressed values
+    description:
+      ja: 原典で「x」（秘匿）のセルがある行は true。秘匿のセルは NULL
+      en: true for rows that have a cell with "x" (suppressed) in the source. Suppressed cells are NULL
   - name: "単一経営_計"
-    title: "単一経営_計（経営体）"
+    title:
+      ja: "単一経営_計（経営体）"
+      en: 'Single-enterprise farming: total (management entities)'
   - name: "単一経営_稲作"
-    title: "単一経営_稲作（経営体）"
+    title:
+      ja: "単一経営_稲作（経営体）"
+      en: 'Single-enterprise farming: rice (management entities)'
   - name: "単一経営_麦類作"
-    title: "単一経営_麦類作（経営体）"
+    title:
+      ja: "単一経営_麦類作（経営体）"
+      en: 'Single-enterprise farming: wheat and barley (management entities)'
   - name: "単一経営_雑穀・いも類・豆類"
-    title: "単一経営_雑穀・いも類・豆類（経営体）"
+    title:
+      ja: "単一経営_雑穀・いも類・豆類（経営体）"
+      en: 'Single-enterprise farming: minor cereals, potatoes and pulses (management entities)'
   - name: "単一経営_工芸農作物"
-    title: "単一経営_工芸農作物（経営体）"
+    title:
+      ja: "単一経営_工芸農作物（経営体）"
+      en: 'Single-enterprise farming: industrial crops (management entities)'
   - name: "単一経営_露地野菜"
-    title: "単一経営_露地野菜（経営体）"
+    title:
+      ja: "単一経営_露地野菜（経営体）"
+      en: 'Single-enterprise farming: open-field vegetables (management entities)'
   - name: "単一経営_施設野菜"
-    title: "単一経営_施設野菜（経営体）"
+    title:
+      ja: "単一経営_施設野菜（経営体）"
+      en: 'Single-enterprise farming: greenhouse vegetables (management entities)'
   - name: "単一経営_果樹類"
-    title: "単一経営_果樹類（経営体）"
+    title:
+      ja: "単一経営_果樹類（経営体）"
+      en: 'Single-enterprise farming: fruit (management entities)'
   - name: "単一経営_花き・花木"
-    title: "単一経営_花き・花木（経営体）"
+    title:
+      ja: "単一経営_花き・花木（経営体）"
+      en: 'Single-enterprise farming: flowers and ornamental trees (management entities)'
   - name: "単一経営_その他の作物"
-    title: "単一経営_その他の作物（経営体）"
+    title:
+      ja: "単一経営_その他の作物（経営体）"
+      en: 'Single-enterprise farming: other crops (management entities)'
   - name: "単一経営_酪農"
-    title: "単一経営_酪農（経営体）"
+    title:
+      ja: "単一経営_酪農（経営体）"
+      en: 'Single-enterprise farming: dairy (management entities)'
   - name: "単一経営_肉用牛"
-    title: "単一経営_肉用牛（経営体）"
+    title:
+      ja: "単一経営_肉用牛（経営体）"
+      en: 'Single-enterprise farming: beef cattle (management entities)'
   - name: "単一経営_養豚"
-    title: "単一経営_養豚（経営体）"
+    title:
+      ja: "単一経営_養豚（経営体）"
+      en: 'Single-enterprise farming: hogs (management entities)'
   - name: "単一経営_養鶏"
-    title: "単一経営_養鶏（経営体）"
+    title:
+      ja: "単一経営_養鶏（経営体）"
+      en: 'Single-enterprise farming: poultry (management entities)'
   - name: "単一経営_養蚕"
-    title: "単一経営_養蚕（経営体）"
+    title:
+      ja: "単一経営_養蚕（経営体）"
+      en: 'Single-enterprise farming: sericulture (management entities)'
   - name: "単一経営_その他の畜産"
-    title: "単一経営_その他の畜産（経営体）"
+    title:
+      ja: "単一経営_その他の畜産（経営体）"
+      en: 'Single-enterprise farming: other livestock (management entities)'
   - name: "準単一複合経営_計"
-    title: "準単一複合経営_計（経営体）"
+    title:
+      ja: "準単一複合経営_計（経営体）"
+      en: Quasi-single-crop combined farming, total (management entities)
   - name: "準単一複合経営_稲作が主位_小計"
-    title: "準単一複合経営_稲作が主位_小計（経営体）"
+    title:
+      ja: "準単一複合経営_稲作が主位_小計（経営体）"
+      en: Quasi-single-crop combined farming, rice ranked 1st, subtotal (management entities)
   - name: "準単一複合経営_稲作が主位_2位が麦類作"
-    title: "準単一複合経営_稲作が主位_2位が麦類作（経営体）"
+    title:
+      ja: "準単一複合経営_稲作が主位_2位が麦類作（経営体）"
+      en: Quasi-single-crop combined farming, rice ranked 1st, wheat and barley ranked 2nd (management entities)
   - name: "準単一複合経営_稲作が主位_2位が雑穀・いも類・豆類"
-    title: "準単一複合経営_稲作が主位_2位が雑穀・いも類・豆類（経営体）"
+    title:
+      ja: "準単一複合経営_稲作が主位_2位が雑穀・いも類・豆類（経営体）"
+      en: Quasi-single-crop combined farming, rice ranked 1st, minor grains, potatoes and beans ranked 2nd (management entities)
   - name: "準単一複合経営_稲作が主位_2位が工芸農作物"
-    title: "準単一複合経営_稲作が主位_2位が工芸農作物（経営体）"
+    title:
+      ja: "準単一複合経営_稲作が主位_2位が工芸農作物（経営体）"
+      en: Quasi-single-crop combined farming, rice ranked 1st, industrial crops ranked 2nd (management entities)
   - name: "準単一複合経営_稲作が主位_2位が露地野菜"
-    title: "準単一複合経営_稲作が主位_2位が露地野菜（経営体）"
+    title:
+      ja: "準単一複合経営_稲作が主位_2位が露地野菜（経営体）"
+      en: Quasi-single-crop combined farming, rice ranked 1st, open-field vegetables ranked 2nd (management entities)
   - name: "準単一複合経営_稲作が主位_2位が施設野菜"
-    title: "準単一複合経営_稲作が主位_2位が施設野菜（経営体）"
+    title:
+      ja: "準単一複合経営_稲作が主位_2位が施設野菜（経営体）"
+      en: Quasi-single-crop combined farming, rice ranked 1st, greenhouse vegetables ranked 2nd (management entities)
   - name: "準単一複合経営_稲作が主位_2位が果樹類"
-    title: "準単一複合経営_稲作が主位_2位が果樹類（経営体）"
+    title:
+      ja: "準単一複合経営_稲作が主位_2位が果樹類（経営体）"
+      en: Quasi-single-crop combined farming, rice ranked 1st, fruit trees ranked 2nd (management entities)
   - name: "準単一複合経営_稲作が主位_2位が花き・花木"
-    title: "準単一複合経営_稲作が主位_2位が花き・花木（経営体）"
+    title:
+      ja: "準単一複合経営_稲作が主位_2位が花き・花木（経営体）"
+      en: Quasi-single-crop combined farming, rice ranked 1st, flowers and ornamental plants ranked 2nd (management entities)
   - name: "準単一複合経営_稲作が主位_2位がその他の作物"
-    title: "準単一複合経営_稲作が主位_2位がその他の作物（経営体）"
+    title:
+      ja: "準単一複合経営_稲作が主位_2位がその他の作物（経営体）"
+      en: Quasi-single-crop combined farming, rice ranked 1st, other crops ranked 2nd (management entities)
   - name: "準単一複合経営_稲作が主位_2位が酪農"
-    title: "準単一複合経営_稲作が主位_2位が酪農（経営体）"
+    title:
+      ja: "準単一複合経営_稲作が主位_2位が酪農（経営体）"
+      en: Quasi-single-crop combined farming, rice ranked 1st, dairy ranked 2nd (management entities)
   - name: "準単一複合経営_稲作が主位_2位が肉用牛"
-    title: "準単一複合経営_稲作が主位_2位が肉用牛（経営体）"
+    title:
+      ja: "準単一複合経営_稲作が主位_2位が肉用牛（経営体）"
+      en: Quasi-single-crop combined farming, rice ranked 1st, beef cattle ranked 2nd (management entities)
   - name: "準単一複合経営_稲作が主位_2位が養豚"
-    title: "準単一複合経営_稲作が主位_2位が養豚（経営体）"
+    title:
+      ja: "準単一複合経営_稲作が主位_2位が養豚（経営体）"
+      en: Quasi-single-crop combined farming, rice ranked 1st, pig farming ranked 2nd (management entities)
   - name: "準単一複合経営_稲作が主位_2位が養鶏"
-    title: "準単一複合経営_稲作が主位_2位が養鶏（経営体）"
+    title:
+      ja: "準単一複合経営_稲作が主位_2位が養鶏（経営体）"
+      en: Quasi-single-crop combined farming, rice ranked 1st, poultry farming ranked 2nd (management entities)
   - name: "準単一複合経営_稲作が主位_2位が養蚕"
-    title: "準単一複合経営_稲作が主位_2位が養蚕（経営体）"
+    title:
+      ja: "準単一複合経営_稲作が主位_2位が養蚕（経営体）"
+      en: Quasi-single-crop combined farming, rice ranked 1st, sericulture ranked 2nd (management entities)
   - name: "準単一複合経営_稲作が主位_2位がその他の畜産"
-    title: "準単一複合経営_稲作が主位_2位がその他の畜産（経営体）"
+    title:
+      ja: "準単一複合経営_稲作が主位_2位がその他の畜産（経営体）"
+      en: Quasi-single-crop combined farming, rice ranked 1st, other livestock ranked 2nd (management entities)
   - name: "準単一複合経営_麦類作が主位"
-    title: "準単一複合経営_麦類作が主位（経営体）"
-    description: "原典の備考: 2005～2015はその他が主位に含む"
+    title:
+      ja: "準単一複合経営_麦類作が主位（経営体）"
+      en: Quasi-single-crop combined farming, wheat and barley ranked 1st (management entities)
+    description:
+      ja: "原典の備考: 2005～2015はその他が主位に含む"
+      en: 'Remark in the source: in 2005-2015, other is included in the principal position'
   - name: "準単一複合経営_雑穀・いも類・豆類が主位"
-    title: "準単一複合経営_雑穀・いも類・豆類が主位（経営体）"
-    description: "原典の備考: 2005～2015はその他が主位に含む"
+    title:
+      ja: "準単一複合経営_雑穀・いも類・豆類が主位（経営体）"
+      en: Quasi-single-crop combined farming, minor grains, potatoes and beans ranked 1st (management entities)
+    description:
+      ja: "原典の備考: 2005～2015はその他が主位に含む"
+      en: 'Remark in the source: in 2005-2015, other is included in the principal position'
   - name: "準単一複合経営_工芸作物が主位"
-    title: "準単一複合経営_工芸作物が主位（経営体）"
-    description: "原典の備考: 2005～2015はその他が主位に含む"
+    title:
+      ja: "準単一複合経営_工芸作物が主位（経営体）"
+      en: Quasi-single-crop combined farming, industrial crops ranked 1st (management entities)
+    description:
+      ja: "原典の備考: 2005～2015はその他が主位に含む"
+      en: 'Remark in the source: in 2005-2015, other is included in the principal position'
   - name: "準単一複合経営_露地野菜が主位"
-    title: "準単一複合経営_露地野菜が主位（経営体）"
+    title:
+      ja: "準単一複合経営_露地野菜が主位（経営体）"
+      en: Quasi-single-crop combined farming, open-field vegetables ranked 1st (management entities)
   - name: "準単一複合経営_施設野菜が主位"
-    title: "準単一複合経営_施設野菜が主位（経営体）"
+    title:
+      ja: "準単一複合経営_施設野菜が主位（経営体）"
+      en: Quasi-single-crop combined farming, greenhouse vegetables ranked 1st (management entities)
   - name: "準単一複合経営_果樹類が主位"
-    title: "準単一複合経営_果樹類が主位（経営体）"
+    title:
+      ja: "準単一複合経営_果樹類が主位（経営体）"
+      en: Quasi-single-crop combined farming, fruit trees ranked 1st (management entities)
   - name: "準単一複合経営_花き・花木が主位"
-    title: "準単一複合経営_花き・花木が主位（経営体）"
+    title:
+      ja: "準単一複合経営_花き・花木が主位（経営体）"
+      en: Quasi-single-crop combined farming, flowers and ornamental plants ranked 1st (management entities)
   - name: "準単一複合経営_酪農が主位"
-    title: "準単一複合経営_酪農が主位（経営体）"
+    title:
+      ja: "準単一複合経営_酪農が主位（経営体）"
+      en: Quasi-single-crop combined farming, dairy ranked 1st (management entities)
   - name: "準単一複合経営_肉用牛が主位"
-    title: "準単一複合経営_肉用牛が主位（経営体）"
+    title:
+      ja: "準単一複合経営_肉用牛が主位（経営体）"
+      en: Quasi-single-crop combined farming, beef cattle ranked 1st (management entities)
   - name: "準単一複合経営_養豚が主位"
-    title: "準単一複合経営_養豚が主位（経営体）"
-    description: "原典の備考: 2005～2015はその他の畜産が主位に含む"
+    title:
+      ja: "準単一複合経営_養豚が主位（経営体）"
+      en: Quasi-single-crop combined farming, pig farming ranked 1st (management entities)
+    description:
+      ja: "原典の備考: 2005～2015はその他の畜産が主位に含む"
+      en: 'Remark in the source: in 2005-2015, other livestock is included in the principal position'
   - name: "準単一複合経営_養鶏が主位"
-    title: "準単一複合経営_養鶏が主位（経営体）"
+    title:
+      ja: "準単一複合経営_養鶏が主位（経営体）"
+      en: Quasi-single-crop combined farming, poultry farming ranked 1st (management entities)
   - name: "準単一複合経営_養蚕が主位"
-    title: "準単一複合経営_養蚕が主位（経営体）"
-    description: "原典の備考: 2005年なし"
+    title:
+      ja: "準単一複合経営_養蚕が主位（経営体）"
+      en: Quasi-single-crop combined farming, sericulture ranked 1st (management entities)
+    description:
+      ja: "原典の備考: 2005年なし"
+      en: 'Remark in the source: none in 2005'
   - name: "準単一複合経営_その他の畜産が主位"
-    title: "準単一複合経営_その他の畜産が主位（経営体）"
+    title:
+      ja: "準単一複合経営_その他の畜産が主位（経営体）"
+      en: Quasi-single-crop combined farming, other livestock ranked 1st (management entities)
   - name: "準単一複合経営_その他が主位"
-    title: "準単一複合経営_その他が主位（経営体）"
+    title:
+      ja: "準単一複合経営_その他が主位（経営体）"
+      en: Quasi-single-crop combined farming, other ranked 1st (management entities)
   - name: "主位部門の販売金額が６割未満"
-    title: "主位部門の販売金額が６割未満（経営体）"
+    title:
+      ja: "主位部門の販売金額が６割未満（経営体）"
+      en: Sales from the top sector are under 60% (entities)

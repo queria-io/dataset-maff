@@ -19,101 +19,217 @@ primary_key: [census_year, area_code]
 sources: [2025-sa]
 columns:
   - name: census_year
-    title: 調査年
-    description: 農林業センサスの年（2005・2010・2015・2020・2025）
+    title:
+      ja: 調査年
+      en: Survey year
+    description:
+      ja: 農林業センサスの年（2005・2010・2015・2020・2025）
+      en: Year of the Census of Agriculture and Forestry (2005, 2010, 2015, 2020, 2025)
     dimension: categorical
   - name: area_code
-    title: 地域コード
-    description: 原典の key（10 桁）。都道府県 2 桁・市区町村 3 桁・旧市区町村 2 桁・農業集落 3 桁で、集計の行は下の桁が 0
+    title:
+      ja: 地域コード
+      en: Area code
+    description:
+      ja: 原典の key（10 桁）。都道府県 2 桁・市区町村 3 桁・旧市区町村 2 桁・農業集落 3 桁で、集計の行は下の桁が 0
+      en: key in the source (10 digits). 2 digits prefecture, 3 digits municipality, 2 digits former municipality, 3 digits agricultural settlement; lower digits are 0 in aggregate rows
   - name: area_level
-    title: 地域の単位
-    description: 全国 / 都道府県 / 市区町村 / 旧市区町村 / 農業集落
+    title:
+      ja: 地域の単位
+      en: Area unit
+    description:
+      ja: 全国 / 都道府県 / 市区町村 / 旧市区町村 / 農業集落
+      en: Nationwide / prefecture / municipality / former municipality / agricultural settlement
     dimension: categorical
   - name: prefecture_code
-    title: 都道府県コード
+    title:
+      ja: 都道府県コード
+      en: Prefecture code
     entity: prefecture
   - name: city_code
-    title: 市区町村コード（5 桁）
-    description: 検査数字なし。全国と都道府県の行は NULL
+    title:
+      ja: 市区町村コード（5 桁）
+      en: Municipality code (5 digits)
+    description:
+      ja: 検査数字なし。全国と都道府県の行は NULL
+      en: Without check digit. NULL for nationwide and prefecture rows
     entity: city
   - name: local_government_code
-    title: 全国地方公共団体コード
-    description: city_code に検査数字を付けた 6 桁
+    title:
+      ja: 全国地方公共団体コード
+      en: Local government code
+    description:
+      ja: city_code に検査数字を付けた 6 桁
+      en: '6 digits: city_code with a check digit appended'
     entity: city
   - name: agricultural_community_code
-    title: 農業集落コード
-    description: 10 桁。農業集落の行だけに入る。farmland.fields の agricultural_community_code と結合できる
+    title:
+      ja: 農業集落コード
+      en: Agricultural settlement code
+    description:
+      ja: 10 桁。農業集落の行だけに入る。farmland.fields の agricultural_community_code と結合できる
+      en: 10 digits. Filled only in agricultural community rows. Can be joined with agricultural_community_code of farmland.fields
   - name: prefecture_name
-    title: 都道府県名
+    title:
+      ja: 都道府県名
+      en: Prefecture name
   - name: city_name
-    title: 市区町村名
+    title:
+      ja: 市区町村名
+      en: Municipality name
   - name: old_municipality_name
-    title: 旧市区町村名
-    description: 1950 年 2 月 1 日時点の市区町村
+    title:
+      ja: 旧市区町村名
+      en: Old municipality name
+    description:
+      ja: 1950 年 2 月 1 日時点の市区町村
+      en: Municipalities as of February 1, 1950
   - name: agricultural_community_name
-    title: 農業集落名
+    title:
+      ja: 農業集落名
+      en: Agricultural settlement name
   - name: has_suppressed_values
-    title: 秘匿の値がある
-    description: 原典で「x」（秘匿）のセルがある行は true。秘匿のセルは NULL
+    title:
+      ja: 秘匿の値がある
+      en: Has suppressed values
+    description:
+      ja: 原典で「x」（秘匿）のセルがある行は true。秘匿のセルは NULL
+      en: true for rows that have a cell with "x" (suppressed) in the source. Suppressed cells are NULL
   - name: "経営耕地のある経営体数"
-    title: "経営耕地のある経営体数（経営体）"
+    title:
+      ja: "経営耕地のある経営体数（経営体）"
+      en: Number of management entities with cultivated land (management entities)
   - name: "経営耕地総面積"
-    title: "経営耕地総面積（a）"
+    title:
+      ja: "経営耕地総面積（a）"
+      en: Total cultivated land under management (a)
   - name: "田_田のある経営体数"
-    title: "田_田のある経営体数（経営体）"
+    title:
+      ja: "田_田のある経営体数（経営体）"
+      en: Paddy fields, number of management entities with paddy fields (management entities)
   - name: "田_面積計"
-    title: "田_面積計（a）"
+    title:
+      ja: "田_面積計（a）"
+      en: Paddy fields, total area (a)
   - name: "畑（樹園地を除く）_畑のある経営体数"
-    title: "畑（樹園地を除く）_畑のある経営体数（経営体）"
+    title:
+      ja: "畑（樹園地を除く）_畑のある経営体数（経営体）"
+      en: Upland fields (excluding orchards), number of management entities with upland fields (management entities)
   - name: "畑（樹園地を除く）_面積計"
-    title: "畑（樹園地を除く）_面積計（a）"
+    title:
+      ja: "畑（樹園地を除く）_面積計（a）"
+      en: Upland fields (excluding orchards), total area (a)
   - name: "畑（樹園地を除く）_牧草専用地_経営体数"
-    title: "畑（樹園地を除く）_牧草専用地_経営体数（経営体）"
+    title:
+      ja: "畑（樹園地を除く）_牧草専用地_経営体数（経営体）"
+      en: Upland fields (excluding orchards), land used exclusively for pasture, number of management entities (management entities)
   - name: "畑（樹園地を除く）_牧草専用地_面積"
-    title: "畑（樹園地を除く）_牧草専用地_面積（a）"
+    title:
+      ja: "畑（樹園地を除く）_牧草専用地_面積（a）"
+      en: Upland fields (excluding orchards), land used exclusively for pasture, area (a)
   - name: "樹園地_樹園地のある経営体数"
-    title: "樹園地_樹園地のある経営体数（経営体）"
+    title:
+      ja: "樹園地_樹園地のある経営体数（経営体）"
+      en: 'Orchards: number of management entities with orchards (management entities)'
   - name: "樹園地_面積"
-    title: "樹園地_面積（a）"
+    title:
+      ja: "樹園地_面積（a）"
+      en: 'Orchards: area (a)'
   - name: "田_稲を作った田_経営体数"
-    title: "田_稲を作った田_経営体数（経営体）"
-    description: "原典の備考: 2005年､2020年、2025年なし"
+    title:
+      ja: "田_稲を作った田_経営体数（経営体）"
+      en: Paddy fields, paddy fields planted with rice, number of management entities (management entities)
+    description:
+      ja: "原典の備考: 2005年､2020年、2025年なし"
+      en: 'Remark in the source: none in 2005, 2020 and 2025'
   - name: "田_稲を作った田_面積"
-    title: "田_稲を作った田_面積（a）"
-    description: "原典の備考: 2005年､2020年、2025年なし"
+    title:
+      ja: "田_稲を作った田_面積（a）"
+      en: Paddy fields, paddy fields planted with rice, area (a)
+    description:
+      ja: "原典の備考: 2005年､2020年、2025年なし"
+      en: 'Remark in the source: none in 2005, 2020 and 2025'
   - name: "田_稲を作った田_二毛作した田_経営体数"
-    title: "田_稲を作った田_二毛作した田_経営体数（経営体）"
-    description: "原典の備考: 2020年、2025年なし"
+    title:
+      ja: "田_稲を作った田_二毛作した田_経営体数（経営体）"
+      en: Paddy fields, paddy fields planted with rice, double-cropped paddy fields, number of management entities (management entities)
+    description:
+      ja: "原典の備考: 2020年、2025年なし"
+      en: 'Remark in the source: none in 2020 and 2025'
   - name: "田_稲を作った田_二毛作した田_面積"
-    title: "田_稲を作った田_二毛作した田_面積（a）"
-    description: "原典の備考: 2020年、2025年なし"
+    title:
+      ja: "田_稲を作った田_二毛作した田_面積（a）"
+      en: Paddy fields, paddy fields planted with rice, double-cropped paddy fields, area (a)
+    description:
+      ja: "原典の備考: 2020年、2025年なし"
+      en: 'Remark in the source: none in 2020 and 2025'
   - name: "田_稲以外の作物だけを作った田_経営体数"
-    title: "田_稲以外の作物だけを作った田_経営体数（経営体）"
-    description: "原典の備考: 2020年、2025年なし"
+    title:
+      ja: "田_稲以外の作物だけを作った田_経営体数（経営体）"
+      en: Paddy fields, paddy fields planted only with non-rice crops, number of management entities (management entities)
+    description:
+      ja: "原典の備考: 2020年、2025年なし"
+      en: 'Remark in the source: none in 2020 and 2025'
   - name: "田_稲以外の作物だけを作った田_面積"
-    title: "田_稲以外の作物だけを作った田_面積（a）"
-    description: "原典の備考: 2020年、2025年なし"
+    title:
+      ja: "田_稲以外の作物だけを作った田_面積（a）"
+      en: Paddy fields, paddy fields planted only with non-rice crops, area (a)
+    description:
+      ja: "原典の備考: 2020年、2025年なし"
+      en: 'Remark in the source: none in 2020 and 2025'
   - name: "田_何も作らなかった田_経営体数"
-    title: "田_何も作らなかった田_経営体数（経営体）"
-    description: "原典の備考: 2020年、2025年なし"
+    title:
+      ja: "田_何も作らなかった田_経営体数（経営体）"
+      en: Paddy fields, paddy fields with nothing planted, number of management entities (management entities)
+    description:
+      ja: "原典の備考: 2020年、2025年なし"
+      en: 'Remark in the source: none in 2020 and 2025'
   - name: "田_何も作らなかった田_面積"
-    title: "田_何も作らなかった田_面積（a）"
-    description: "原典の備考: 2020年、2025年なし"
+    title:
+      ja: "田_何も作らなかった田_面積（a）"
+      en: Paddy fields, paddy fields with nothing planted, area (a)
+    description:
+      ja: "原典の備考: 2020年、2025年なし"
+      en: 'Remark in the source: none in 2020 and 2025'
   - name: "畑（樹園地を除く）_普通作物を作った畑_経営体数"
-    title: "畑（樹園地を除く）_普通作物を作った畑_経営体数（経営体）"
-    description: "原典の備考: 2020年、2025年なし"
+    title:
+      ja: "畑（樹園地を除く）_普通作物を作った畑_経営体数（経営体）"
+      en: Upland fields (excluding orchards), fields planted with ordinary crops, number of management entities (management entities)
+    description:
+      ja: "原典の備考: 2020年、2025年なし"
+      en: 'Remark in the source: none in 2020 and 2025'
   - name: "畑（樹園地を除く）_普通作物を作った畑_面積"
-    title: "畑（樹園地を除く）_普通作物を作った畑_面積（a）"
-    description: "原典の備考: 2020年、2025年なし"
+    title:
+      ja: "畑（樹園地を除く）_普通作物を作った畑_面積（a）"
+      en: Upland fields (excluding orchards), fields planted with ordinary crops, area (a)
+    description:
+      ja: "原典の備考: 2020年、2025年なし"
+      en: 'Remark in the source: none in 2020 and 2025'
   - name: "畑（樹園地を除く）_飼料用作物だけを作った畑_経営体数"
-    title: "畑（樹園地を除く）_飼料用作物だけを作った畑_経営体数（経営体）"
-    description: "原典の備考: 2020年、2025年なし"
+    title:
+      ja: "畑（樹園地を除く）_飼料用作物だけを作った畑_経営体数（経営体）"
+      en: Upland fields (excluding orchards), fields planted only with feed crops, number of management entities (management entities)
+    description:
+      ja: "原典の備考: 2020年、2025年なし"
+      en: 'Remark in the source: none in 2020 and 2025'
   - name: "畑（樹園地を除く）_飼料用作物だけを作った畑_面積"
-    title: "畑（樹園地を除く）_飼料用作物だけを作った畑_面積（a）"
-    description: "原典の備考: 2020年、2025年なし"
+    title:
+      ja: "畑（樹園地を除く）_飼料用作物だけを作った畑_面積（a）"
+      en: Upland fields (excluding orchards), fields planted only with feed crops, area (a)
+    description:
+      ja: "原典の備考: 2020年、2025年なし"
+      en: 'Remark in the source: none in 2020 and 2025'
   - name: "畑（樹園地を除く）_何も作らなかった畑_経営体数"
-    title: "畑（樹園地を除く）_何も作らなかった畑_経営体数（経営体）"
-    description: "原典の備考: 2020年、2025年なし"
+    title:
+      ja: "畑（樹園地を除く）_何も作らなかった畑_経営体数（経営体）"
+      en: Upland fields (excluding orchards), fields with nothing planted, number of management entities (management entities)
+    description:
+      ja: "原典の備考: 2020年、2025年なし"
+      en: 'Remark in the source: none in 2020 and 2025'
   - name: "畑（樹園地を除く）_何も作らなかった畑_面積"
-    title: "畑（樹園地を除く）_何も作らなかった畑_面積（a）"
-    description: "原典の備考: 2020年、2025年なし"
+    title:
+      ja: "畑（樹園地を除く）_何も作らなかった畑_面積（a）"
+      en: Upland fields (excluding orchards), fields with nothing planted, area (a)
+    description:
+      ja: "原典の備考: 2020年、2025年なし"
+      en: 'Remark in the source: none in 2020 and 2025'
