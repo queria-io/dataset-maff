@@ -14,22 +14,40 @@ description:
     Source: "Fude Polygon Data (published in fiscal 2026)" and "Census of Agriculture and Forestry Data by Agricultural Community" (Ministry of Agriculture, Forestry and Fisheries). Processed by Queria.
 image: cover.png
 topics:
-  - 筆ポリゴン
-  - 農地
-  - 耕地
-  - 田
-  - 畑
-  - 区画
-  - 農業集落
-  - 農林業センサス
-  - 農業経営体
-  - 経営耕地
-  - 農業従事者
-  - 林業経営体
-  - 長期変化
-  - 農林水産省
-  - 行政事業レビュー
-  - 計画・通知等
+  ja:
+    - 筆ポリゴン
+    - 農地
+    - 耕地
+    - 田
+    - 畑
+    - 区画
+    - 農業集落
+    - 農林業センサス
+    - 農業経営体
+    - 経営耕地
+    - 農業従事者
+    - 林業経営体
+    - 長期変化
+    - 農林水産省
+    - 行政事業レビュー
+    - 計画・通知等
+  en:
+    - farmland parcel polygons
+    - farmland
+    - cultivated land
+    - paddy fields
+    - dry fields
+    - parcels
+    - rural communities
+    - Census of Agriculture and Forestry
+    - agricultural management entities
+    - cultivated land under management
+    - farmers
+    - forestry management entities
+    - long-term trends
+    - Ministry of Agriculture, Forestry and Fisheries
+    - administrative project review
+    - plans and notices
 language: ja
 licenses:
   - CC-BY-4.0
