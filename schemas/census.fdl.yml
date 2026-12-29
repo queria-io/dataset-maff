@@ -1,0 +1,5 @@
+$schema: https://fdl.queria.io/schemas/schema/v1.json
+schema: census
+title:
+  ja: 農林業センサス 農業集落別
+  en: Census of Agriculture and Forestry by rural community
