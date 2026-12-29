@@ -1,0 +1,178 @@
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: census.individual_entities_by_income_dependence
+title:
+  ja: 農林業センサス 農業集落別 個人経営体 農業所得依存度別経営体数（旧主副業別経営体数）
+  en: 'Census of Agriculture and Forestry by agricultural community: Individual management
+    entities by dependence on agricultural income'
+description:
+  ja: '2005〜2025 年の農林業センサスの農業集落別集計「個人経営体_農業所得依存度別経営体数（旧主副業別経営体数）」（SA4001）です。1 行が 1
+    つの調査年の 1 つの地域で、2025 年の農業集落の区域に組み替えた値です。全国・都道府県・市区町村・旧市区町村の集計の行もあり、area_level で分けられます。
+
+
+    - 原典の「-」（該当なし・0）は 0、「x」（秘匿）、「…」（その年に調査していない項目）、「@」（地域の範囲が変わって昔の値が分からない）は NULL
+    です。秘匿の値がある行は has_suppressed_values が true です
+
+    - 項目は調査年によって有無が違います。その年に無い項目は NULL です。項目の列の説明に原典の備考があります
+
+    - 農業集落の行の agricultural_community_code で、farmland.fields（筆ポリゴン）やほかの census の表と結合できます'
+  en: 'The tabulation "Individual management entities by dependence on agricultural
+    income" (SA4001) of the 2005 to 2025 Census of Agriculture and Forestry by agricultural
+    community. Each row is one area in one census year, with values recompiled to
+    the agricultural community boundaries of 2025. There are also total rows for the
+    nation, prefectures, municipalities and former municipalities, which area_level
+    tells apart.
+
+
+    - "-" (none, zero) in the source is 0. "x" (suppressed), "…" (not surveyed that
+    year) and "@" (unknown after a boundary change) are NULL. Rows with a suppressed
+    value have has_suppressed_values set to true
+
+    - Which items exist differs by census year. An item that does not exist in a year
+    is NULL. The column descriptions carry the notes of the source
+
+    - Join on agricultural_community_code of the community rows to farmland.fields
+    (Fude Polygon) and the other census tables'
+primary_key:
+- census_year
+- area_code
+sources:
+- 2025-sa
+columns:
+- name: census_year
+  title:
+    ja: 調査年
+    en: Survey year
+  description:
+    ja: 農林業センサスの年（2005・2010・2015・2020・2025）
+    en: Year of the Census of Agriculture and Forestry (2005, 2010, 2015, 2020, 2025)
+  dimension: categorical
+- name: area_code
+  title:
+    ja: 地域コード
+    en: Area code
+  description:
+    ja: 原典の key（10 桁）。都道府県 2 桁・市区町村 3 桁・旧市区町村 2 桁・農業集落 3 桁で、集計の行は下の桁が 0
+    en: key in the source (10 digits). 2 digits prefecture, 3 digits municipality,
+      2 digits former municipality, 3 digits agricultural settlement; lower digits
+      are 0 in aggregate rows
+- name: area_level
+  title:
+    ja: 地域の単位
+    en: Area unit
+  description:
+    ja: 全国 / 都道府県 / 市区町村 / 旧市区町村 / 農業集落
+    en: Nationwide / prefecture / municipality / former municipality / agricultural
+      settlement
+  dimension: categorical
+- name: prefecture_code
+  title:
+    ja: 都道府県コード
+    en: Prefecture code
+  entity: jp.prefecture
+- name: city_code
+  title:
+    ja: 市区町村コード（5 桁）
+    en: Municipality code (5 digits)
+  description:
+    ja: 検査数字なし。全国と都道府県の行は NULL
+    en: Without check digit. NULL for nationwide and prefecture rows
+  entity: jp.city
+- name: local_government_code
+  title:
+    ja: 全国地方公共団体コード
+    en: Local government code
+  description:
+    ja: city_code に検査数字を付けた 6 桁
+    en: '6 digits: city_code with a check digit appended'
+  entity: jp.city
+- name: agricultural_community_code
+  title:
+    ja: 農業集落コード
+    en: Agricultural settlement code
+  description:
+    ja: 10 桁。農業集落の行だけに入る。farmland.fields の agricultural_community_code と結合できる
+    en: 10 digits. Filled only in agricultural community rows. Can be joined with
+      agricultural_community_code of farmland.fields
+- name: prefecture_name
+  title:
+    ja: 都道府県名
+    en: Prefecture name
+- name: city_name
+  title:
+    ja: 市区町村名
+    en: Municipality name
+- name: old_municipality_name
+  title:
+    ja: 旧市区町村名
+    en: Old municipality name
+  description:
+    ja: 1950 年 2 月 1 日時点の市区町村
+    en: Municipalities as of February 1, 1950
+- name: agricultural_community_name
+  title:
+    ja: 農業集落名
+    en: Agricultural settlement name
+- name: has_suppressed_values
+  title:
+    ja: 秘匿の値がある
+    en: Has suppressed values
+  description:
+    ja: 原典で「x」（秘匿）のセルがある行は true。秘匿のセルは NULL
+    en: true for rows that have a cell with "x" (suppressed) in the source. Suppressed
+      cells are NULL
+- name: 計
+  title:
+    ja: 計（経営体）
+    en: Total (management entities)
+- name: 農業所得主経営体_小計
+  title:
+    ja: 農業所得主経営体_小計（経営体）
+    en: 'Mainly farm income management entities: subtotal (entities)'
+  description:
+    ja: '原典の備考: 2020年なし'
+    en: 'Remark in the source: none in 2020'
+- name: 農業所得主経営体_主業経営体
+  title:
+    ja: 農業所得主経営体_主業経営体（経営体）
+    en: 'Mainly farm income management entities: business farm entities (entities)'
+- name: 農業所得主経営体_主業経営体_65歳未満の農業専従者がいる
+  title:
+    ja: 農業所得主経営体_主業経営体_65歳未満の農業専従者がいる（経営体）
+    en: 'Mainly farm income management entities: business farm entities with a core
+      farm worker under 65 (entities)'
+- name: 農業所得主経営体_主業経営体以外
+  title:
+    ja: 農業所得主経営体_主業経営体以外（経営体）
+    en: 'Mainly farm income management entities: other than business farm entities
+      (entities)'
+  description:
+    ja: '原典の備考: 2020年なし'
+    en: 'Remark in the source: none in 2020'
+- name: 農外所得主経営体_小計
+  title:
+    ja: 農外所得主経営体_小計（経営体）
+    en: 'Mainly non-farm income management entities: subtotal (entities)'
+  description:
+    ja: '原典の備考: 2020年なし'
+    en: 'Remark in the source: none in 2020'
+- name: 農外所得主経営体_準主業経営体
+  title:
+    ja: 農外所得主経営体_準主業経営体（経営体）
+    en: 'Mainly non-farm income management entities: semi-business entities (entities)'
+- name: 農外所得主経営体_準主業経営体_65歳未満の農業専従者がいる
+  title:
+    ja: 農外所得主経営体_準主業経営体_65歳未満の農業専従者がいる（経営体）
+    en: 'Mainly non-farm income management entities: semi-business entities with a
+      core farm worker under 65 (entities)'
+- name: 農外所得主経営体_準主業経営体以外
+  title:
+    ja: 農外所得主経営体_準主業経営体以外（経営体）
+    en: 'Mainly non-farm income management entities: other than semi-business entities
+      (entities)'
+  description:
+    ja: '原典の備考: 2020年なし'
+    en: 'Remark in the source: none in 2020'
+- name: 副業的経営体
+  title:
+    ja: 副業的経営体（経営体）
+    en: Sideline management entities (management entities)

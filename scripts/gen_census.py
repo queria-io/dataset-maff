@@ -1,6 +1,6 @@
 """農林業センサスの農業集落別データの表を、仕様（format_sa.xlsx）から作る。
 
-pipelines/census_tables.json と、表ごとの dbt モデル（raw・stg・mart）と tabledoc を書き直す。
+pipelines/census_tables.json と、表ごとの dbt モデル（raw・stg・mart）と説明（*.fdl.yml）を書き直す。
 原典の仕様が変わったら、format_sa.xlsx を取り直してこのスクリプトを回す。
 
 使い方: uv run --with python-calamine python scripts/gen_census.py <format_sa.xlsx>
@@ -129,7 +129,7 @@ def yaml_str(text: str) -> str:
     return json.dumps(text, ensure_ascii=False)
 
 
-def tabledoc(t: dict) -> str:
+def description(t: dict) -> str:
     columns = "".join(
         f"  - name: {yaml_str(i['name'])}\n    title: {yaml_str(i['name'] + (f'（{i['unit']}）' if i['unit'] else ''))}\n"
         + (f"    description: {yaml_str('原典の備考: ' + i['note'])}\n" if i["note"] else "")
@@ -137,7 +137,8 @@ def tabledoc(t: dict) -> str:
         for i in t["items"]
     )
     return f"""\
-$schema: https://tabledoc.queria.io/schemas/table/v1.json
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: census.{t['slug']}
 title:
   ja: 農林業センサス 農業集落別 {t['title_ja'].replace('_', ' ')}
   en: "Census of Agriculture and Forestry by agricultural community: {t['title_en']}"
@@ -181,7 +182,7 @@ def main(argv: list[str]) -> None:
         )
         write(MODELS / "stg" / f"stg_{name}.sql", f"{{{{ census_area_columns(ref('raw_{name}')) }}}}\n")
         write(MODELS / "mart" / f"{name}.sql", f"select * from {{{{ ref('stg_{name}') }}}}\norder by census_year, area_code\n")
-        write(MODELS / "mart" / f"{name}.tabledoc.yml", tabledoc(t))
+        write(MODELS / "mart" / f"{name}.fdl.yml", description(t))
     print(f"{len(found)} tables")
 
 

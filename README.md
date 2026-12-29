@@ -90,7 +90,7 @@ ORDER BY ha_2025 DESC NULLS LAST
 LIMIT 20;
 ```
 
-表と項目（列名と型）は `pipelines/census_tables.json` にあり、原典の仕様の Excel（format_sa.xlsx）から `scripts/gen_census.py` で作ります。モデルと tabledoc も同じスクリプトが作るので、手で直さず、仕様が変わったらスクリプトを回してください。Excel の列が仕様と合わないときは、パイプラインが止まります。表を絞るときは環境変数 `MAFF_CENSUS_TABLES`（表番号のカンマ区切り）、調査年を絞るときは `MAFF_CENSUS_YEARS` を使います。
+表と項目（列名と型）は `pipelines/census_tables.json` にあり、原典の仕様の Excel（format_sa.xlsx）から `scripts/gen_census.py` で作ります。モデルと説明（`*.fdl.yml`）も同じスクリプトが作るので、手で直さず、仕様が変わったらスクリプトを回してください。Excel の列が仕様と合わないときは、パイプラインが止まります。表を絞るときは環境変数 `MAFF_CENSUS_TABLES`（表番号のカンマ区切り）、調査年を絞るときは `MAFF_CENSUS_YEARS` を使います。
 
 - 出典の表記: 「農林業センサス 農業集落別データ」（農林水産省）を加工して作成。農林水産省のサイトの利用規約（公共データ利用規約 第1.0版に準拠）によります
 
